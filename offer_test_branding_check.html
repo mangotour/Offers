@@ -1,0 +1,1951 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Фукуок — MANGO TOUR</title>
+  
+  <style>:root {
+  --bg: #FFFDF9;
+  --surface: #FFFFFF;
+  --surface-warm: #FFF7EE;
+  --mango: #FF7A00;
+  --mango-dark: #E06600;
+  --mango-gold: #FFB000;
+  --mango-soft: #FFEAD5;
+  --ink: #1F1A17;
+  --ink-secondary: #575049;
+  --muted: #78716C;
+  --border: #F1E6D8;
+  --shadow-sm: 0 2px 10px rgba(31, 26, 23, 0.05);
+  --shadow-md: 0 8px 28px rgba(255, 122, 0, 0.10);
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+  font-size: 15px;
+  padding-bottom: 48px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Header */
+.topbar {
+  background: rgba(255, 253, 249, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--mango) 0%, var(--mango-gold) 100%);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-weight: 900;
+  font-size: 16px;
+  box-shadow: 0 4px 12px rgba(255, 122, 0, 0.28);
+}
+
+.topbar-badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--mango-dark);
+  background: var(--mango-soft);
+  padding: 5px 11px;
+  border-radius: 999px;
+}
+
+/* Hero */
+.hero {
+  margin-top: 18px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: linear-gradient(135deg, #FFF1DF 0%, #FFE2C2 55%, #FFD199 100%);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+  position: relative;
+}
+
+.hero.has-image {
+  color: #FFFFFF;
+  min-height: 260px;
+  display: flex;
+  align-items: flex-end;
+  background: #2C221B;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero.has-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(20, 15, 10, 0.15) 0%, rgba(20, 15, 10, 0.72) 100%);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 26px 22px;
+  width: 100%;
+}
+
+.hero-kicker {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--mango-dark);
+  background: rgba(255, 255, 255, 0.85);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  font-size: clamp(28px, 5vw, 40px);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.meta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--ink);
+  padding: 8px 13px;
+  border-radius: 12px;
+  font-size: 13.5px;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* Sections */
+.section {
+  margin-top: 28px;
+}
+
+.section-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.section-subtitle {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Flights */
+.flights-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 720px) {
+  .flights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.flight-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+.flight-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.flight-dir {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #fff;
+  background: var(--mango);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.flight-date {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.flight-route {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.flight-time {
+  font-size: 21px;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.flight-time small {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mango-dark);
+  vertical-align: super;
+}
+
+.flight-airport {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.flight-line {
+  flex: 1;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  border-bottom: 2px dashed var(--mango-soft);
+  padding-bottom: 4px;
+}
+
+.flight-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+}
+
+.flight-details .pending {
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Hotels */
+.hotels-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.hotel-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 760px) {
+  .hotel-card {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+  }
+}
+
+.hotel-media {
+  position: relative;
+  background: var(--surface-warm);
+  min-height: 210px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hotel-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hotel-media-placeholder {
+  text-align: center;
+  padding: 24px 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.hotel-media-placeholder strong {
+  display: block;
+  color: var(--ink-secondary);
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.photo-count-btn {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background: rgba(24, 20, 17, 0.78);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 7px 13px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+}
+
+.hotel-body {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.hotel-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hotel-name {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.hotel-stars {
+  color: var(--mango-gold);
+  font-size: 15px;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.hotel-room-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 8px;
+  background: var(--surface-warm);
+  color: var(--ink);
+  border: 1px solid var(--border);
+}
+
+.badge-room {
+  background: var(--mango-soft);
+  color: var(--mango-dark);
+  border-color: transparent;
+}
+
+.hotel-desc {
+  font-size: 14px;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+}
+
+.reviews-cta-btn {
+  margin-top: 14px;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 15px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--mango);
+  background: linear-gradient(135deg, #FFF7EE 0%, #FFEAD5 100%);
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.12s ease, box-shadow 0.15s ease;
+  box-shadow: 0 4px 14px rgba(255, 122, 0, 0.14);
+}
+
+.reviews-cta-btn:hover {
+  box-shadow: 0 6px 20px rgba(255, 122, 0, 0.24);
+}
+
+.reviews-cta-btn:active {
+  transform: scale(0.99);
+}
+
+.reviews-cta-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reviews-cta-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.reviews-cta-text strong {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.reviews-cta-text small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.reviews-cta-action {
+  background: var(--mango);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 8px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Reviews Modal */
+.reviews-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 15, 10, 0.68);
+  backdrop-filter: blur(4px);
+  z-index: 1100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.reviews-modal.open {
+  display: flex;
+}
+
+.reviews-modal-card {
+  width: 100%;
+  max-width: 640px;
+  max-height: 88vh;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.reviews-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px;
+  background: linear-gradient(135deg, #FFF7EE 0%, #FFEAD5 100%);
+  border-bottom: 1px solid var(--border);
+}
+
+.reviews-modal-kicker {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--mango-dark);
+}
+
+.reviews-modal-title {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--ink);
+  margin-top: 2px;
+}
+
+.reviews-modal-close {
+  background: rgba(31, 26, 23, 0.08);
+  border: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+
+.reviews-modal-body {
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.reviews-hero-score {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background: var(--surface-warm);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.reviews-hero-num {
+  font-size: 28px;
+  font-weight: 900;
+  color: #fff;
+  background: var(--mango);
+  padding: 8px 14px;
+  border-radius: 12px;
+  line-height: 1;
+}
+
+.reviews-hero-meta strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.reviews-hero-meta span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.review-score-badge {
+  background: var(--mango);
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 3px 8px;
+  border-radius: 7px;
+}
+
+.review-label {
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+.review-count {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.reviews-details {
+  margin-top: 8px;
+}
+
+.reviews-details summary {
+  cursor: pointer;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--mango-dark);
+  user-select: none;
+}
+
+.subscores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 8px 14px;
+  margin-top: 10px;
+}
+
+.subscore-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin-bottom: 3px;
+}
+
+.subscore-bar {
+  height: 6px;
+  background: var(--mango-soft);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.subscore-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--mango) 0%, var(--mango-gold) 100%);
+  border-radius: 999px;
+}
+
+.ai-highlights {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+}
+
+.ai-highlights-title {
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.ai-highlights ul {
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+}
+
+.hotel-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.price-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.price-label {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.price-total {
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--mango-dark);
+  line-height: 1.2;
+}
+
+.price-per-person {
+  font-size: 13px;
+  color: var(--ink-secondary);
+  font-weight: 500;
+}
+
+.hotel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 15px;
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.12s ease, background-color 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background: var(--mango);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background: var(--mango-dark);
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: #FFFFFF;
+  box-shadow: 0 3px 10px rgba(37, 211, 102, 0.25);
+}
+
+.btn-whatsapp:hover {
+  background: #1EBE5D;
+}
+
+.btn-outline {
+  background: #FFFFFF;
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+.btn-outline:hover {
+  background: var(--surface-warm);
+}
+
+/* Included & Terms */
+.info-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background: var(--surface-warm);
+  border: 1px solid var(--border);
+  color: var(--ink);
+  padding: 7px 13px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.terms-text {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  white-space: pre-line;
+}
+
+/* Contacts */
+.contacts-card {
+  background: linear-gradient(135deg, #FFF7EE 0%, #FFEAD5 100%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  text-align: center;
+}
+
+.contacts-title {
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.contacts-sub {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  margin-bottom: 16px;
+}
+
+.contacts-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Gallery Modal */
+.gallery-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 12, 10, 0.94);
+  z-index: 1000;
+  display: none;
+  flex-direction: column;
+  color: #FFFFFF;
+}
+
+.gallery-modal.open {
+  display: flex;
+}
+
+.gallery-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.gallery-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.gallery-close {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.gallery-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+}
+
+.gallery-tab {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.8);
+  border: none;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gallery-tab.active {
+  background: var(--mango);
+  color: #fff;
+}
+
+.gallery-track {
+  flex: 1;
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.gallery-track::-webkit-scrollbar {
+  display: none;
+}
+
+.gallery-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  scroll-snap-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.gallery-slide img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.gallery-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px 20px;
+}
+
+.gallery-nav-btn {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gallery-counter {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.footer {
+  margin-top: 36px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Branded Mango Tour Header (transferred from original template) */
+.mango-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #ffffff;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.mango-header-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 88px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.mango-logo-box {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #ffffff;
+  border: 1px solid #f3f4f6;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.mango-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mango-header-title {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  color: #facc15;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+}
+
+.mango-social-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.mango-social-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.mango-social-btn:hover {
+  opacity: 0.92;
+}
+
+.mango-social-btn:active {
+  transform: scale(0.95);
+}
+
+.mango-social-ig {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.mango-social-fb {
+  background: #1877f2;
+}
+
+.mango-social-icon-ig {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.mango-social-icon-fb {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+@media (max-width: 420px) {
+  .mango-header-inner {
+    min-height: 76px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .mango-logo-box {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+  }
+
+  .mango-header-title {
+    font-size: 14px;
+    letter-spacing: 0.08em;
+  }
+
+  .mango-social-group {
+    gap: 6px;
+  }
+
+  .mango-social-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 13px;
+  }
+
+  .mango-social-icon-ig {
+    width: 21px;
+    height: 21px;
+  }
+
+  .mango-social-icon-fb {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+/* Branded Client Reviews Footer (Instagram Reels Highlights) */
+.mango-reviews-card {
+  background: #ffffff;
+  border: 1px solid #f3f4f6;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.mango-reviews-title {
+  font-size: 20px;
+  font-weight: 900;
+  color: #111827;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.mango-reviews-track {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.mango-reviews-track::-webkit-scrollbar {
+  display: none;
+}
+
+.mango-reel-card {
+  position: relative;
+  flex: 0 0 auto;
+  width: 128px;
+  height: 224px;
+  border-radius: 16px;
+  overflow: hidden;
+  display: block;
+  background: #111827;
+  scroll-snap-align: start;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.10);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mango-reel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.mango-reel-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.mango-reel-play {
+  width: 32px;
+  height: 32px;
+  color: #ffffff;
+  opacity: 0.9;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35));
+}
+
+.mango-reel-card:hover .mango-reel-img {
+  transform: scale(1.03);
+}
+
+.mango-reel-card:hover .mango-reel-overlay {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.mango-reel-card:active {
+  transform: scale(0.98);
+}
+
+@media (min-width: 640px) {
+  .mango-reviews-card {
+    padding: 24px;
+  }
+
+  .mango-reviews-track {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    overflow: visible;
+    padding-bottom: 0;
+  }
+
+  .mango-reel-card {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 16;
+  }
+}
+</style>
+  
+</head>
+<body>
+  
+
+
+
+
+
+<header class="mango-header">
+  <div class="container mango-header-inner">
+    <div class="mango-logo-box">
+      <img src="assets/brand/brand/logo.png" alt="Mango Tour" class="mango-logo-img">
+    </div>
+    <div class="mango-header-title">MANGO TOUR</div>
+    <div class="mango-social-group">
+      
+      <a href="https://www.instagram.com/mango.tour_?utm_source=qr&amp;igsh=MWoyZDZ6NnZrcXg3cA==" target="_blank" rel="noopener noreferrer" class="mango-social-btn mango-social-ig" aria-label="Instagram Mango Tour">
+        <svg viewBox="0 0 24 24" fill="currentColor" class="mango-social-icon-ig" aria-hidden="true">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+        </svg>
+      </a>
+      
+      
+      <a href="https://www.facebook.com/share/1FHwMCpMCN/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="mango-social-btn mango-social-fb" aria-label="Facebook Mango Tour">
+        <svg viewBox="0 0 32 32" fill="currentColor" class="mango-social-icon-fb" aria-hidden="true">
+          <path d="M21.95 5.005l-3.306-.004c-3.206 0-5.277 2.124-5.277 5.415v2.815h-3.328v3.95h3.328v10.584h4.091v-10.584h3.332l.532-3.95h-3.864v-2.316c0-1.12.31-1.884 1.916-1.884h2.054v-3.535c-.354-.047-1.574-.153-2.992-.153z"/>
+        </svg>
+      </a>
+      
+    </div>
+  </div>
+</header>
+
+  <main class="container">
+    <!-- Верхний блок -->
+    <section class="hero ">
+      
+      <div class="hero-content">
+        <span class="hero-kicker">Подбор тура</span>
+        <h1 class="hero-title">Фукуок</h1>
+        <div class="hero-meta">
+          
+            <span class="meta-pill">
+              📅 07.01.2027 — 13.01.2027
+            </span>
+          
+          
+            <span class="meta-pill">
+              🌙 6 ноч. / 7 дн.
+            </span>
+          
+          <span class="meta-pill">
+            👥 2 взр.
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Информация о перелетах -->
+    
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Перелеты</h2>
+        <span class="section-subtitle">Предварительное расписание</span>
+      </div>
+      <div class="flights-grid">
+        
+        <article class="flight-card">
+          <div class="flight-top">
+            <span class="flight-dir">ТУДА</span>
+            
+              <span class="flight-date">07.01.2027</span>
+            
+          </div>
+          <div class="flight-route">
+            <div>
+              <div class="flight-time">06:25</div>
+              <div class="flight-airport">Сеул Инчхон (ICN)</div>
+            </div>
+            <div class="flight-line">
+              6 ч.
+            </div>
+            <div style="text-align: right;">
+              <div class="flight-time">
+                10:25
+              </div>
+              <div class="flight-airport">Фукуок (PQC)</div>
+            </div>
+          </div>
+          <div class="flight-details">
+            <span>Авиакомпания: <span class="pending">уточняется</span></span>
+            <span>Рейс: <span class="pending">уточняется</span></span>
+            <span>Багаж: <span class="pending">уточняется</span></span>
+          </div>
+        </article>
+        
+        <article class="flight-card">
+          <div class="flight-top">
+            <span class="flight-dir">ОБРАТНО</span>
+            
+              <span class="flight-date">13.01.2027</span>
+            
+          </div>
+          <div class="flight-route">
+            <div>
+              <div class="flight-time">21:40</div>
+              <div class="flight-airport">Фукуок (PQC)</div>
+            </div>
+            <div class="flight-line">
+              5 ч. 15 мин.
+            </div>
+            <div style="text-align: right;">
+              <div class="flight-time">
+                04:55<small>+1</small>
+              </div>
+              <div class="flight-airport">Сеул Инчхон (ICN)</div>
+            </div>
+          </div>
+          <div class="flight-details">
+            <span>Авиакомпания: <span class="pending">уточняется</span></span>
+            <span>Рейс: <span class="pending">уточняется</span></span>
+            <span>Багаж: <span class="pending">уточняется</span></span>
+          </div>
+        </article>
+        
+      </div>
+    </section>
+    
+
+    <!-- Варианты размещения -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Варианты проживания</h2>
+        <span class="section-subtitle">4 вар.</span>
+      </div>
+      <div class="hotels-list">
+        
+        
+        <article class="hotel-card">
+          <div class="hotel-media">
+            
+              <div class="hotel-media-placeholder">
+                <strong>Фотографии номера</strong>
+                <span>Ожидают подтверждения и загрузки</span>
+              </div>
+            
+            
+          </div>
+
+          <div class="hotel-body">
+            <div>
+              <div class="hotel-header">
+                <h3 class="hotel-name">Crystal House</h3>
+                
+                  <div class="hotel-stars" aria-label="3 звезд">
+                    ★★★
+                  </div>
+                
+              </div>
+              <div class="hotel-room-badges">
+                <span class="badge badge-room">🛏 Room with Balcony</span>
+                
+                  <span class="badge">🍽 Завтрак не включен</span>
+                
+              </div>
+              
+                <p class="hotel-desc" style="margin-top: 10px;">Уютный мини-отель на острове Фукуок в районе Зыонгдонг, недалеко от пляжа и ночного рынка. Гостям предлагаются светлые номера с балконом, кондиционером и бесплатным Wi-Fi. Отличный выбор для спокойного и бюджетного отдыха рядом с кафе и магазинами.</p>
+              
+
+              
+            </div>
+
+            <div class="hotel-footer">
+              <div class="price-block">
+                <span class="price-label">Итого за тур</span>
+                <span class="price-total">1 750 000 KRW</span>
+                
+                  <span class="price-per-person">875 000 KRW на одного</span>
+                
+              </div>
+
+              <div class="hotel-actions">
+                <a class="btn btn-whatsapp" href="https://wa.me/821099752550?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%82%D1%83%D1%80%20%D0%B2%20%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA%0A%D0%94%D0%B0%D1%82%D1%8B%3A%2007.01.2027%E2%80%9313.01.2027%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%A2%D0%A3%D0%94%D0%90%3A%2007.01.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2006%3A25%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2010%3A25%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%9E%D0%91%D0%A0%D0%90%D0%A2%D0%9D%D0%9E%3A%2013.01.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2021%3A40%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2004%3A55%2B1%0A%D0%A2%D1%83%D1%80%D0%B8%D1%81%D1%82%D1%8B%3A%202%20%D0%B2%D0%B7%D1%80.%0A%D0%9E%D1%82%D0%B5%D0%BB%D1%8C%3A%20Crystal%20House%0A%D0%9D%D0%BE%D0%BC%D0%B5%D1%80%3A%20Room%20with%20Balcony%0A%D0%9F%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5%3A%20%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA%20%D0%BD%D0%B5%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%0A%D0%A1%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3A%201%20750%20000%20KRW%0A%0Ahttps%3A%2F%2Fmangotour.top%2Foffer_test_branding_check.html" target="_blank" rel="noopener noreferrer">
+                  💬 Заказать в WhatsApp
+                </a>
+                
+                
+                  <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Crystal+House" target="_blank" rel="noopener noreferrer">
+                    📍 На карте
+                  </a>
+                
+              </div>
+            </div>
+          </div>
+
+          <script type="application/json" id="hotel-gallery-0">
+            {"name": "Crystal House", "reviews": null, "room_category": "Room with Balcony", "room_photos": [], "territory_photos": []}
+          </script>
+        </article>
+        
+        
+        <article class="hotel-card">
+          <div class="hotel-media">
+            
+              <div class="hotel-media-placeholder">
+                <strong>Фотографии номера</strong>
+                <span>Ожидают подтверждения и загрузки</span>
+              </div>
+            
+            
+          </div>
+
+          <div class="hotel-body">
+            <div>
+              <div class="hotel-header">
+                <h3 class="hotel-name">Kosmos Apart Hotel Phu Quoc</h3>
+                
+                  <div class="hotel-stars" aria-label="3 звезд">
+                    ★★★
+                  </div>
+                
+              </div>
+              <div class="hotel-room-badges">
+                <span class="badge badge-room">🛏 Apartment - 1-Bedroom</span>
+                
+                  <span class="badge">🍽 Завтрак не включен</span>
+                
+              </div>
+              
+                <p class="hotel-desc" style="margin-top: 10px;">Апарт-отель на острове Фукуок в пешей доступности от пляжа и ночного рынка. Просторные апартаменты оборудованы собственной мини-кухней, гостиной зоной, балконом и бесплатным Wi-Fi. Удобный вариант для семейного отдыха с детьми на длительный срок.</p>
+              
+
+              
+            </div>
+
+            <div class="hotel-footer">
+              <div class="price-block">
+                <span class="price-label">Итого за тур</span>
+                <span class="price-total">1 950 000 KRW</span>
+                
+                  <span class="price-per-person">975 000 KRW на одного</span>
+                
+              </div>
+
+              <div class="hotel-actions">
+                <a class="btn btn-whatsapp" href="https://wa.me/821099752550?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%82%D1%83%D1%80%20%D0%B2%20%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA%0A%D0%94%D0%B0%D1%82%D1%8B%3A%2007.01.2027%E2%80%9313.01.2027%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%A2%D0%A3%D0%94%D0%90%3A%2007.01.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2006%3A25%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2010%3A25%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%9E%D0%91%D0%A0%D0%90%D0%A2%D0%9D%D0%9E%3A%2013.01.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2021%3A40%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2004%3A55%2B1%0A%D0%A2%D1%83%D1%80%D0%B8%D1%81%D1%82%D1%8B%3A%202%20%D0%B2%D0%B7%D1%80.%0A%D0%9E%D1%82%D0%B5%D0%BB%D1%8C%3A%20Kosmos%20Apart%20Hotel%20Phu%20Quoc%0A%D0%9D%D0%BE%D0%BC%D0%B5%D1%80%3A%20Apartment%20-%201-Bedroom%0A%D0%9F%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5%3A%20%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA%20%D0%BD%D0%B5%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%0A%D0%A1%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3A%201%20950%20000%20KRW%0A%0Ahttps%3A%2F%2Fmangotour.top%2Foffer_test_branding_check.html" target="_blank" rel="noopener noreferrer">
+                  💬 Заказать в WhatsApp
+                </a>
+                
+                
+                  <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Kosmos+Apart+Hotel+Phu+Quoc" target="_blank" rel="noopener noreferrer">
+                    📍 На карте
+                  </a>
+                
+              </div>
+            </div>
+          </div>
+
+          <script type="application/json" id="hotel-gallery-1">
+            {"name": "Kosmos Apart Hotel Phu Quoc", "reviews": null, "room_category": "Apartment - 1-Bedroom", "room_photos": [], "territory_photos": []}
+          </script>
+        </article>
+        
+        
+        <article class="hotel-card">
+          <div class="hotel-media">
+            
+              <div class="hotel-media-placeholder">
+                <strong>Фотографии номера</strong>
+                <span>Ожидают подтверждения и загрузки</span>
+              </div>
+            
+            
+          </div>
+
+          <div class="hotel-body">
+            <div>
+              <div class="hotel-header">
+                <h3 class="hotel-name">Tuana Hotels Sonaga Beach Resort</h3>
+                
+                  <div class="hotel-stars" aria-label="4 звезд">
+                    ★★★★
+                  </div>
+                
+              </div>
+              <div class="hotel-room-badges">
+                <span class="badge badge-room">🛏 Deluxe Mountain View Room</span>
+                
+                  <span class="badge">🍽 Завтрак включен</span>
+                
+              </div>
+              
+                <p class="hotel-desc" style="margin-top: 10px;">Курортный отель на первой береговой линии пляжа Бай Чыонг на острове Фукуок. К услугам гостей собственный песчаный пляж, открытый бассейн, фитнес-центр, ресторан и просторные номера с балконом. Отлично подходит для комфортного семейного отдыха у моря.</p>
+              
+
+              
+            </div>
+
+            <div class="hotel-footer">
+              <div class="price-block">
+                <span class="price-label">Итого за тур</span>
+                <span class="price-total">2 600 000 KRW</span>
+                
+                  <span class="price-per-person">1 300 000 KRW на одного</span>
+                
+              </div>
+
+              <div class="hotel-actions">
+                <a class="btn btn-whatsapp" href="https://wa.me/821099752550?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%82%D1%83%D1%80%20%D0%B2%20%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA%0A%D0%94%D0%B0%D1%82%D1%8B%3A%2007.01.2027%E2%80%9313.01.2027%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%A2%D0%A3%D0%94%D0%90%3A%2007.01.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2006%3A25%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2010%3A25%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%9E%D0%91%D0%A0%D0%90%D0%A2%D0%9D%D0%9E%3A%2013.01.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2021%3A40%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2004%3A55%2B1%0A%D0%A2%D1%83%D1%80%D0%B8%D1%81%D1%82%D1%8B%3A%202%20%D0%B2%D0%B7%D1%80.%0A%D0%9E%D1%82%D0%B5%D0%BB%D1%8C%3A%20Tuana%20Hotels%20Sonaga%20Beach%20Resort%0A%D0%9D%D0%BE%D0%BC%D0%B5%D1%80%3A%20Deluxe%20Mountain%20View%20Room%0A%D0%9F%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5%3A%20%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%0A%D0%A1%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3A%202%20600%20000%20KRW%0A%0Ahttps%3A%2F%2Fmangotour.top%2Foffer_test_branding_check.html" target="_blank" rel="noopener noreferrer">
+                  💬 Заказать в WhatsApp
+                </a>
+                
+                
+                  <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Tuana+Hotels+Sonaga+Beach+Resort" target="_blank" rel="noopener noreferrer">
+                    📍 На карте
+                  </a>
+                
+              </div>
+            </div>
+          </div>
+
+          <script type="application/json" id="hotel-gallery-2">
+            {"name": "Tuana Hotels Sonaga Beach Resort", "reviews": null, "room_category": "Deluxe Mountain View Room", "room_photos": [], "territory_photos": []}
+          </script>
+        </article>
+        
+        
+        <article class="hotel-card">
+          <div class="hotel-media">
+            
+              <div class="hotel-media-placeholder">
+                <strong>Фотографии номера</strong>
+                <span>Ожидают подтверждения и загрузки</span>
+              </div>
+            
+            
+          </div>
+
+          <div class="hotel-body">
+            <div>
+              <div class="hotel-header">
+                <h3 class="hotel-name">Vinholidays Fiesta Phu Quoc</h3>
+                
+                  <div class="hotel-stars" aria-label="3 звезд">
+                    ★★★
+                  </div>
+                
+              </div>
+              <div class="hotel-room-badges">
+                <span class="badge badge-room">🛏 Standard Double Room</span>
+                
+                  <span class="badge">🍽 Завтрак включен</span>
+                
+              </div>
+              
+                <p class="hotel-desc" style="margin-top: 10px;">Современный отель в центре развлекательного комплекса Grand World на севере острова Фукуок. На территории есть большой открытый бассейн, ресторан и фитнес-центр, а рядом находятся пляж, кафе, магазины и тематические парки VinWonders и Safari.</p>
+              
+
+              
+            </div>
+
+            <div class="hotel-footer">
+              <div class="price-block">
+                <span class="price-label">Итого за тур</span>
+                <span class="price-total">2 750 000 KRW</span>
+                
+                  <span class="price-per-person">1 375 000 KRW на одного</span>
+                
+              </div>
+
+              <div class="hotel-actions">
+                <a class="btn btn-whatsapp" href="https://wa.me/821099752550?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%82%D1%83%D1%80%20%D0%B2%20%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA%0A%D0%94%D0%B0%D1%82%D1%8B%3A%2007.01.2027%E2%80%9313.01.2027%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%A2%D0%A3%D0%94%D0%90%3A%2007.01.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2006%3A25%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2010%3A25%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%9E%D0%91%D0%A0%D0%90%D0%A2%D0%9D%D0%9E%3A%2013.01.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2021%3A40%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2004%3A55%2B1%0A%D0%A2%D1%83%D1%80%D0%B8%D1%81%D1%82%D1%8B%3A%202%20%D0%B2%D0%B7%D1%80.%0A%D0%9E%D1%82%D0%B5%D0%BB%D1%8C%3A%20Vinholidays%20Fiesta%20Phu%20Quoc%0A%D0%9D%D0%BE%D0%BC%D0%B5%D1%80%3A%20Standard%20Double%20Room%0A%D0%9F%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5%3A%20%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%0A%D0%A1%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3A%202%20750%20000%20KRW%0A%0Ahttps%3A%2F%2Fmangotour.top%2Foffer_test_branding_check.html" target="_blank" rel="noopener noreferrer">
+                  💬 Заказать в WhatsApp
+                </a>
+                
+                
+                  <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Vinholidays+Fiesta+Phu+Quoc" target="_blank" rel="noopener noreferrer">
+                    📍 На карте
+                  </a>
+                
+              </div>
+            </div>
+          </div>
+
+          <script type="application/json" id="hotel-gallery-3">
+            {"name": "Vinholidays Fiesta Phu Quoc", "reviews": null, "room_category": "Standard Double Room", "room_photos": [], "territory_photos": []}
+          </script>
+        </article>
+        
+      </div>
+    </section>
+
+    <!-- Включенные услуги -->
+    
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Включено в стоимость</h2>
+      </div>
+      <div class="info-card">
+        <div class="chips">
+          
+            <span class="chip">✓ Перелет</span>
+          
+            <span class="chip">✓ Проживание</span>
+          
+            <span class="chip">✓ Трансфер</span>
+          
+            <span class="chip">✓ Страховка</span>
+          
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- Условия -->
+    
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Условия и примечания</h2>
+      </div>
+      <div class="info-card">
+        <p class="terms-text">После покупки тура любые изменения или отмена поездки производятся со штрафами. Размер штрафов зависит от условий авиакомпании, отеля и сроков отказа.</p>
+      </div>
+    </section>
+    
+
+    <!-- Контактный блок -->
+    <section class="section">
+      <div class="contacts-card">
+        <h2 class="contacts-title">Готовы забронировать или есть вопросы?</h2>
+        <p class="contacts-sub">Свяжитесь с менеджером MANGO TOUR удобным способом</p>
+        <div class="contacts-buttons">
+          <a class="btn btn-whatsapp" href="https://wa.me/821099752550?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%82%D1%83%D1%80%20%D0%B2%20%D0%A4%D1%83%D0%BA%D1%83%D0%BE%D0%BA%0A%D0%94%D0%B0%D1%82%D1%8B%3A%2007.01.2027%E2%80%9313.01.2027%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%A2%D0%A3%D0%94%D0%90%3A%2007.01.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2006%3A25%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2010%3A25%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%9E%D0%91%D0%A0%D0%90%D0%A2%D0%9D%D0%9E%3A%2013.01.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2021%3A40%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2004%3A55%2B1%0A%D0%A2%D1%83%D1%80%D0%B8%D1%81%D1%82%D1%8B%3A%202%20%D0%B2%D0%B7%D1%80.%0A%0Ahttps%3A%2F%2Fmangotour.top%2Foffer_test_branding_check.html" target="_blank" rel="noopener noreferrer">
+            💬 Заказать в WhatsApp
+          </a>
+          
+          
+          
+        </div>
+      </div>
+    </section>
+
+    
+
+
+
+<section class="section mango-reviews-section" aria-label="Отзывы наших туристов">
+  <div class="mango-reviews-card">
+    <h3 class="mango-reviews-title">Отзывы наших туристов</h3>
+    <div class="mango-reviews-track">
+      
+      <a href="https://www.instagram.com/stories/highlights/18404039212150167/" target="_blank" rel="noopener noreferrer" class="mango-reel-card" aria-label="Видео отзыв туристов Mango Tour 1">
+        <img src="assets/brand/reviews/reel_1.png" alt="Видео отзыв туристов Mango Tour 1" class="mango-reel-img" loading="lazy">
+        <span class="mango-reel-overlay" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mango-reel-play">
+            <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+        </span>
+      </a>
+      
+      <a href="https://www.instagram.com/stories/highlights/18073118810103351/" target="_blank" rel="noopener noreferrer" class="mango-reel-card" aria-label="Видео отзыв туристов Mango Tour 2">
+        <img src="assets/brand/reviews/reel_2.png" alt="Видео отзыв туристов Mango Tour 2" class="mango-reel-img" loading="lazy">
+        <span class="mango-reel-overlay" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mango-reel-play">
+            <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+        </span>
+      </a>
+      
+      <a href="https://www.instagram.com/stories/highlights/18207003232316313/" target="_blank" rel="noopener noreferrer" class="mango-reel-card" aria-label="Видео отзыв туристов Mango Tour 3">
+        <img src="assets/brand/reviews/reel_3.png" alt="Видео отзыв туристов Mango Tour 3" class="mango-reel-img" loading="lazy">
+        <span class="mango-reel-overlay" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mango-reel-play">
+            <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+        </span>
+      </a>
+      
+      <a href="https://www.instagram.com/stories/highlights/18098414977586720/" target="_blank" rel="noopener noreferrer" class="mango-reel-card" aria-label="Видео отзыв туристов Mango Tour 4">
+        <img src="assets/brand/reviews/reel_4.png" alt="Видео отзыв туристов Mango Tour 4" class="mango-reel-img" loading="lazy">
+        <span class="mango-reel-overlay" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mango-reel-play">
+            <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+        </span>
+      </a>
+      
+    </div>
+  </div>
+</section>
+
+
+    <footer class="footer">
+      MANGO TOUR • Персональная страница предложения
+    </footer>
+  </main>
+
+  <!-- Полноэкранная фотогалерея -->
+  <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="Фотогалерея">
+    <div class="gallery-header">
+      <div class="gallery-title" id="galleryTitle">Фотографии</div>
+      <button type="button" class="gallery-close" id="galleryClose" aria-label="Закрыть">&times;</button>
+    </div>
+    <div class="gallery-track" id="galleryTrack"></div>
+    <div class="gallery-footer">
+      <button type="button" class="gallery-nav-btn" id="galleryPrev">← Назад</button>
+      <span class="gallery-counter" id="galleryCounter">0 / 0</span>
+      <button type="button" class="gallery-nav-btn" id="galleryNext">Вперед →</button>
+    </div>
+  </div>
+
+  <!-- Модальное окно отзывов и ИИ-сводки -->
+  <div class="reviews-modal" id="reviewsModal" role="dialog" aria-modal="true" aria-label="Отзывы об отеле">
+    <div class="reviews-modal-card">
+      <div class="reviews-modal-header">
+        <div>
+          <div class="reviews-modal-kicker">Оценки и впечатления гостей</div>
+          <h3 class="reviews-modal-title" id="reviewsModalTitle">Отель</h3>
+        </div>
+        <button type="button" class="reviews-modal-close" id="reviewsModalClose" aria-label="Закрыть">&times;</button>
+      </div>
+      <div class="reviews-modal-body" id="reviewsModalBody"></div>
+    </div>
+  </div>
+
+  
+  <script>(function () {
+  const modal = document.getElementById("galleryModal");
+  if (!modal) return;
+
+  const titleEl = document.getElementById("galleryTitle");
+  const trackEl = document.getElementById("galleryTrack");
+  const counterEl = document.getElementById("galleryCounter");
+  const closeBtn = document.getElementById("galleryClose");
+  const prevBtn = document.getElementById("galleryPrev");
+  const nextBtn = document.getElementById("galleryNext");
+
+  let currentPhotos = [];
+
+  function renderSlides(photos) {
+    currentPhotos = photos || [];
+    trackEl.innerHTML = "";
+    if (currentPhotos.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "gallery-slide";
+      empty.textContent = "Фотографии в этом разделе отсутствуют";
+      trackEl.appendChild(empty);
+      counterEl.textContent = "0 / 0";
+      return;
+    }
+
+    currentPhotos.forEach((p, idx) => {
+      const slide = document.createElement("div");
+      slide.className = "gallery-slide";
+      const img = document.createElement("img");
+      img.src = p.url;
+      img.alt = p.caption || `Фото ${idx + 1}`;
+      img.loading = idx === 0 ? "eager" : "lazy";
+      slide.appendChild(img);
+      trackEl.appendChild(slide);
+    });
+
+    trackEl.scrollLeft = 0;
+    updateCounter();
+  }
+
+  function updateCounter() {
+    if (currentPhotos.length === 0) {
+      counterEl.textContent = "0 / 0";
+      return;
+    }
+    const slideWidth = trackEl.clientWidth || 1;
+    const index = Math.round(trackEl.scrollLeft / slideWidth) + 1;
+    const clamped = Math.max(1, Math.min(index, currentPhotos.length));
+    counterEl.textContent = `${clamped} / ${currentPhotos.length}`;
+  }
+
+  function openGallery(hotelData) {
+    const allPhotos = [
+      ...(hotelData.territory_photos || []),
+      ...(hotelData.room_photos || []),
+    ];
+    titleEl.textContent = `${hotelData.name} — ${hotelData.room_category}`;
+    renderSlides(allPhotos);
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeGallery() {
+    modal.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll("[data-open-gallery]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const idx = Number(btn.getAttribute("data-hotel-index"));
+      const dataScript = document.getElementById(`hotel-gallery-${idx}`);
+      if (!dataScript) return;
+      try {
+        const hotelData = JSON.parse(dataScript.textContent);
+        openGallery(hotelData);
+      } catch (e) {
+        console.error("Failed to parse gallery data", e);
+      }
+    });
+  });
+
+  closeBtn.addEventListener("click", closeGallery);
+
+  prevBtn.addEventListener("click", () => {
+    const w = trackEl.clientWidth || 300;
+    trackEl.scrollBy({ left: -w, behavior: "smooth" });
+  });
+
+  nextBtn.addEventListener("click", () => {
+    const w = trackEl.clientWidth || 300;
+    trackEl.scrollBy({ left: w, behavior: "smooth" });
+  });
+
+  trackEl.addEventListener("scroll", () => {
+    window.requestAnimationFrame(updateCounter);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (!modal.classList.contains("open")) return;
+    if (e.key === "Escape") closeGallery();
+    if (e.key === "ArrowLeft") prevBtn.click();
+    if (e.key === "ArrowRight") nextBtn.click();
+  });
+
+  // Модальное окно отзывов и ИИ-сводки
+  const revModal = document.getElementById("reviewsModal");
+  const revTitle = document.getElementById("reviewsModalTitle");
+  const revBody = document.getElementById("reviewsModalBody");
+  const revClose = document.getElementById("reviewsModalClose");
+
+  function openReviewsModal(hotelData) {
+    if (!revModal || !hotelData || !hotelData.reviews) return;
+    const rev = hotelData.reviews;
+    revTitle.textContent = hotelData.name || "Отзывы об отеле";
+    revBody.innerHTML = "";
+
+    const hero = document.createElement("div");
+    hero.className = "reviews-hero-score";
+    const num = document.createElement("div");
+    num.className = "reviews-hero-num";
+    num.textContent = `${rev.score} / ${Math.round(rev.max_score || 10)}`;
+    const meta = document.createElement("div");
+    meta.className = "reviews-hero-meta";
+    const lbl = document.createElement("strong");
+    lbl.textContent = rev.score_label || "Оценка гостей";
+    const cnt = document.createElement("span");
+    cnt.textContent = rev.review_count
+      ? `На основе ${Number(rev.review_count).toLocaleString("ru-RU")} отзывов`
+      : "Оценка гостей";
+    meta.appendChild(lbl);
+    meta.appendChild(cnt);
+    hero.appendChild(num);
+    hero.appendChild(meta);
+    revBody.appendChild(hero);
+
+    if (rev.subscores && Object.keys(rev.subscores).length > 0) {
+      const grid = document.createElement("div");
+      grid.className = "subscores-grid";
+      Object.entries(rev.subscores).forEach(([k, v]) => {
+        const item = document.createElement("div");
+        item.className = "subscore-item";
+        const head = document.createElement("div");
+        head.className = "subscore-head";
+        const s1 = document.createElement("span");
+        s1.textContent = k;
+        const s2 = document.createElement("strong");
+        s2.textContent = String(v);
+        head.appendChild(s1);
+        head.appendChild(s2);
+        const bar = document.createElement("div");
+        bar.className = "subscore-bar";
+        const fill = document.createElement("div");
+        fill.className = "subscore-fill";
+        fill.style.width = `${Math.min(100, Math.round((Number(v) / (rev.max_score || 10)) * 100))}%`;
+        bar.appendChild(fill);
+        item.appendChild(head);
+        item.appendChild(bar);
+        grid.appendChild(item);
+      });
+      revBody.appendChild(grid);
+    }
+
+    if (rev.ai_summary_items && rev.ai_summary_items.length > 0) {
+      const box = document.createElement("div");
+      box.className = "ai-highlights";
+      const title = document.createElement("div");
+      title.className = "ai-highlights-title";
+      title.textContent = "✨ Что нравится гостям (сводка отзывов)";
+      const ul = document.createElement("ul");
+      rev.ai_summary_items.forEach((txt) => {
+        const li = document.createElement("li");
+        li.textContent = txt;
+        ul.appendChild(li);
+      });
+      box.appendChild(title);
+      box.appendChild(ul);
+      revBody.appendChild(box);
+    }
+
+    revModal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeReviewsModal() {
+    if (!revModal) return;
+    revModal.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll("[data-open-reviews]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const idx = Number(btn.getAttribute("data-hotel-index"));
+      const dataScript = document.getElementById(`hotel-gallery-${idx}`);
+      if (!dataScript) return;
+      try {
+        const hotelData = JSON.parse(dataScript.textContent);
+        openReviewsModal(hotelData);
+      } catch (e) {
+        console.error("Failed to parse reviews data", e);
+      }
+    });
+  });
+
+  if (revClose) revClose.addEventListener("click", closeReviewsModal);
+  if (revModal) {
+    revModal.addEventListener("click", (e) => {
+      if (e.target === revModal) closeReviewsModal();
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && revModal && revModal.classList.contains("open")) {
+      closeReviewsModal();
+    }
+  });
+})();
+</script>
+  
+</body>
+</html>
