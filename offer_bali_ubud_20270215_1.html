@@ -1,0 +1,3088 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Бали, Убуд — MANGO TOUR</title>
+  
+  <style>:root {
+  --bg: #FFFDF9;
+  --surface: #FFFFFF;
+  --surface-warm: #FFF7EE;
+  --mango: #FF7A00;
+  --mango-dark: #E06600;
+  --mango-gold: #FFB000;
+  --mango-soft: #FFEAD5;
+  --ink: #1F1A17;
+  --ink-secondary: #575049;
+  --muted: #78716C;
+  --border: #F1E6D8;
+  --shadow-sm: 0 2px 10px rgba(31, 26, 23, 0.05);
+  --shadow-md: 0 8px 28px rgba(255, 122, 0, 0.10);
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+  font-size: 15px;
+  padding-bottom: 48px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Header */
+.topbar {
+  background: rgba(255, 253, 249, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--mango) 0%, var(--mango-gold) 100%);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-weight: 900;
+  font-size: 16px;
+  box-shadow: 0 4px 12px rgba(255, 122, 0, 0.28);
+}
+
+.topbar-badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--mango-dark);
+  background: var(--mango-soft);
+  padding: 5px 11px;
+  border-radius: 999px;
+}
+
+/* Hero */
+.hero {
+  margin-top: 18px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: linear-gradient(135deg, #FFF1DF 0%, #FFE2C2 55%, #FFD199 100%);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+  position: relative;
+}
+
+.hero.has-image {
+  color: #FFFFFF;
+  min-height: 260px;
+  display: flex;
+  align-items: flex-end;
+  background: #2C221B;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero.has-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(20, 15, 10, 0.15) 0%, rgba(20, 15, 10, 0.72) 100%);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 26px 22px;
+  width: 100%;
+}
+
+.hero-kicker {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--mango-dark);
+  background: rgba(255, 255, 255, 0.85);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  font-size: clamp(28px, 5vw, 40px);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.meta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--ink);
+  padding: 8px 13px;
+  border-radius: 12px;
+  font-size: 13.5px;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* Sections */
+.section {
+  margin-top: 28px;
+}
+
+.section-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.section-subtitle {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Flights */
+.flights-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 720px) {
+  .flights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.flight-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+.flight-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.flight-dir {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #fff;
+  background: var(--mango);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.flight-date {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.flight-route {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.flight-time {
+  font-size: 21px;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.flight-time small {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mango-dark);
+  vertical-align: super;
+}
+
+.flight-airport {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.flight-line {
+  flex: 1;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  border-bottom: 2px dashed var(--mango-soft);
+  padding-bottom: 4px;
+}
+
+.flight-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+}
+
+.flight-details .pending {
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Hotels */
+.hotels-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.hotel-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 760px) {
+  .hotel-card {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+  }
+}
+
+.hotel-media {
+  position: relative;
+  background: var(--surface-warm);
+  min-height: 210px;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hotel-media-trigger {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  width: 100%;
+  flex: 1 1 auto;
+  min-height: 210px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  overflow: hidden;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hotel-media-trigger:focus-visible {
+  outline: 3px solid var(--mango);
+  outline-offset: -3px;
+}
+
+.hotel-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.28s ease;
+}
+
+.hotel-media-trigger:hover img {
+  transform: scale(1.03);
+}
+
+.hotel-media-placeholder {
+  text-align: center;
+  padding: 24px 18px;
+  color: var(--muted);
+  font-size: 13px;
+  margin: auto;
+}
+
+.hotel-media-placeholder strong {
+  display: block;
+  color: var(--ink-secondary);
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.photo-count-btn {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background: rgba(24, 20, 17, 0.78);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 7px 13px;
+  font-size: 12.5px;
+  font-weight: 600;
+  pointer-events: none;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.hotel-media-trigger:hover .photo-count-btn {
+  background: rgba(24, 20, 17, 0.92);
+  transform: translateY(-1px);
+}
+
+.hotel-body {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.hotel-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hotel-name {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.hotel-stars {
+  color: var(--mango-gold);
+  font-size: 15px;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.hotel-room-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 8px;
+  background: var(--surface-warm);
+  color: var(--ink);
+  border: 1px solid var(--border);
+}
+
+.badge-room {
+  background: var(--mango-soft);
+  color: var(--mango-dark);
+  border-color: transparent;
+}
+
+.hotel-desc {
+  font-size: 14px;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+}
+
+.reviews-cta-btn {
+  margin-top: 14px;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 15px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--mango);
+  background: linear-gradient(135deg, #FFF7EE 0%, #FFEAD5 100%);
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.12s ease, box-shadow 0.15s ease;
+  box-shadow: 0 4px 14px rgba(255, 122, 0, 0.14);
+}
+
+.reviews-cta-btn:hover {
+  box-shadow: 0 6px 20px rgba(255, 122, 0, 0.24);
+}
+
+.reviews-cta-btn:active {
+  transform: scale(0.99);
+}
+
+.reviews-cta-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reviews-cta-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.reviews-cta-text strong {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.reviews-cta-text small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.reviews-cta-action {
+  background: var(--mango);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 8px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Reviews Modal */
+.reviews-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 15, 10, 0.68);
+  backdrop-filter: blur(4px);
+  z-index: 1100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.reviews-modal.open {
+  display: flex;
+}
+
+/* Map Modal */
+.map-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 15, 10, 0.72);
+  backdrop-filter: blur(4px);
+  z-index: 1120;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.map-modal.open {
+  display: flex;
+}
+
+.map-modal-card {
+  width: 100%;
+  max-width: 960px;
+  max-height: 92vh;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.map-modal-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 18px;
+  background: linear-gradient(135deg, #FFF7EE 0%, #FFEAD5 100%);
+  border-bottom: 1px solid var(--border);
+}
+
+.map-modal-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.map-zoom-controls {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 2px 4px;
+  gap: 2px;
+}
+
+.map-zoom-btn,
+.map-zoom-level {
+  background: transparent;
+  border: none;
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.map-zoom-btn:hover,
+.map-zoom-level:hover {
+  background: var(--mango-soft);
+}
+
+.map-modal-viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: calc(92vh - 76px);
+  background: #E8EAED;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.map-modal-viewport.dragging {
+  cursor: grabbing;
+}
+
+.map-modal-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform-origin: center center;
+  will-change: transform;
+  pointer-events: none;
+}
+
+.reviews-modal-card {
+  width: 100%;
+  max-width: 640px;
+  max-height: 88vh;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.reviews-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px;
+  background: linear-gradient(135deg, #FFF7EE 0%, #FFEAD5 100%);
+  border-bottom: 1px solid var(--border);
+}
+
+.reviews-modal-kicker {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--mango-dark);
+}
+
+.reviews-modal-title {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--ink);
+  margin-top: 2px;
+}
+
+.reviews-modal-close {
+  background: rgba(31, 26, 23, 0.08);
+  border: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+
+.reviews-modal-body {
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.reviews-hero-score {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background: var(--surface-warm);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.reviews-hero-num {
+  font-size: 28px;
+  font-weight: 900;
+  color: #fff;
+  background: var(--mango);
+  padding: 8px 14px;
+  border-radius: 12px;
+  line-height: 1;
+}
+
+.reviews-hero-meta strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.reviews-hero-meta span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.review-score-badge {
+  background: var(--mango);
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 3px 8px;
+  border-radius: 7px;
+}
+
+.review-label {
+  font-weight: 700;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+.review-count {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.reviews-details {
+  margin-top: 8px;
+}
+
+.reviews-details summary {
+  cursor: pointer;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--mango-dark);
+  user-select: none;
+}
+
+.subscores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 8px 14px;
+  margin-top: 10px;
+}
+
+.subscore-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin-bottom: 3px;
+}
+
+.subscore-bar {
+  height: 6px;
+  background: var(--mango-soft);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.subscore-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--mango) 0%, var(--mango-gold) 100%);
+  border-radius: 999px;
+}
+
+.ai-highlights {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+}
+
+.ai-highlights-title {
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.ai-highlights ul {
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+}
+
+.hotel-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.price-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.price-label {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.price-total {
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--mango-dark);
+  line-height: 1.2;
+}
+
+.price-per-person {
+  font-size: 13px;
+  color: var(--ink-secondary);
+  font-weight: 500;
+}
+
+.hotel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 15px;
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.12s ease, background-color 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background: var(--mango);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background: var(--mango-dark);
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: #FFFFFF;
+  box-shadow: 0 3px 10px rgba(37, 211, 102, 0.25);
+}
+
+.btn-whatsapp:hover {
+  background: #1EBE5D;
+}
+
+.btn-outline {
+  background: #FFFFFF;
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+.btn-outline:hover {
+  background: var(--surface-warm);
+}
+
+/* Included & Terms */
+.info-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background: var(--surface-warm);
+  border: 1px solid var(--border);
+  color: var(--ink);
+  padding: 7px 13px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.terms-text {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  white-space: pre-line;
+}
+
+/* Important Information Warning Block */
+.important-info-card {
+  background: linear-gradient(135deg, #FFFBEB 0%, #FFF2D6 100%);
+  border: 2px solid #FF8A00;
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: 0 6px 20px rgba(255, 138, 0, 0.14);
+}
+
+.important-info-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.important-info-icon {
+  font-size: 22px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.important-info-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #9A3412;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.important-info-text {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #3D2B1F;
+}
+
+.important-info-lead {
+  font-weight: 700;
+  color: #1F1A17;
+}
+
+@media (max-width: 540px) {
+  .important-info-card {
+    padding: 16px;
+  }
+
+  .important-info-icon {
+    font-size: 20px;
+  }
+
+  .important-info-title {
+    font-size: 17px;
+  }
+
+  .important-info-text {
+    font-size: 14px;
+  }
+}
+
+/* Contacts */
+.contacts-card {
+  background: linear-gradient(135deg, #FFF7EE 0%, #FFEAD5 100%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  text-align: center;
+}
+
+.contacts-title {
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.contacts-sub {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  margin-bottom: 16px;
+}
+
+.contacts-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Gallery Modal */
+.gallery-modal {
+  position: fixed;
+  inset: 0;
+  background: #0C0A08;
+  z-index: 1000;
+  display: none;
+  flex-direction: column;
+  color: #FFFFFF;
+  overscroll-behavior: contain;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.gallery-modal.open {
+  display: flex;
+}
+
+.gallery-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) 16px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+.gallery-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gallery-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.gallery-zoom-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  padding: 3px;
+}
+
+.gallery-icon-btn {
+  background: transparent;
+  color: #fff;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.gallery-icon-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.gallery-icon-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.gallery-zoom-level {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.9);
+  border: none;
+  min-width: 46px;
+  height: 32px;
+  padding: 0 6px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+}
+
+.gallery-zoom-level:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.gallery-close {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  border: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-size: 24px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.gallery-close:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.gallery-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.gallery-viewport {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.gallery-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  will-change: transform;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gallery-track.is-dragging {
+  transition: none;
+}
+
+.gallery-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 16px;
+  overflow: hidden;
+}
+
+.gallery-slide img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  cursor: zoom-in;
+  transform-origin: center center;
+  will-change: transform;
+  transition: transform 0.2s ease;
+  -webkit-user-drag: none;
+  user-drag: none;
+}
+
+.gallery-slide img.is-zoomed {
+  cursor: grab;
+  border-radius: 0;
+}
+
+.gallery-slide img.is-panning {
+  cursor: grabbing;
+  transition: none;
+}
+
+.gallery-side-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(20, 16, 13, 0.62);
+  color: #FFFFFF;
+  font-size: 32px;
+  line-height: 1;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: background-color 0.15s ease, opacity 0.15s ease, transform 0.15s ease;
+}
+
+.gallery-side-btn:hover:not(:disabled) {
+  background: rgba(255, 122, 0, 0.85);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.gallery-side-btn:focus {
+  outline: none;
+}
+
+.gallery-side-btn:focus-visible {
+  outline: 2px solid var(--mango);
+  outline-offset: 2px;
+}
+
+.gallery-side-btn:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.gallery-side-prev {
+  left: 18px;
+}
+
+.gallery-side-next {
+  right: 18px;
+}
+
+@media (min-width: 768px) {
+  .gallery-side-btn {
+    display: inline-flex;
+  }
+
+  .gallery-slide {
+    padding: 16px 80px;
+  }
+}
+
+.gallery-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px calc(16px + env(safe-area-inset-bottom, 0px));
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+.gallery-nav-btn {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+
+.gallery-nav-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.gallery-nav-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.gallery-counter {
+  font-size: 14px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.92);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 480px) {
+  .gallery-header {
+    padding: calc(10px + env(safe-area-inset-top, 0px)) 12px 10px;
+    gap: 8px;
+  }
+
+  .gallery-title {
+    font-size: 13.5px;
+  }
+
+  .gallery-zoom-level {
+    min-width: 40px;
+    font-size: 11.5px;
+    padding: 0 3px;
+  }
+
+  .gallery-icon-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+  }
+
+  .gallery-close {
+    width: 34px;
+    height: 34px;
+    font-size: 22px;
+  }
+
+  .gallery-nav-btn {
+    padding: 8px 13px;
+    font-size: 13px;
+  }
+}
+
+.footer {
+  margin-top: 36px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Branded Mango Tour Header (transferred from original template) */
+.mango-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #ffffff;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.mango-header-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 88px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.mango-logo-box {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #ffffff;
+  border: 1px solid #f3f4f6;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.mango-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mango-header-title {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  color: #facc15;
+  text-transform: uppercase;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+}
+
+.mango-social-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.mango-social-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.mango-social-btn:hover {
+  opacity: 0.92;
+}
+
+.mango-social-btn:active {
+  transform: scale(0.95);
+}
+
+.mango-social-ig {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.mango-social-fb {
+  background: #1877f2;
+}
+
+.mango-social-icon-ig {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.mango-social-icon-fb {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+@media (max-width: 420px) {
+  .mango-header-inner {
+    min-height: 76px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .mango-logo-box {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+  }
+
+  .mango-header-title {
+    font-size: 14px;
+    letter-spacing: 0.08em;
+  }
+
+  .mango-social-group {
+    gap: 6px;
+  }
+
+  .mango-social-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 13px;
+  }
+
+  .mango-social-icon-ig {
+    width: 21px;
+    height: 21px;
+  }
+
+  .mango-social-icon-fb {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+/* Branded Client Reviews Footer (Instagram Reels Highlights) */
+.mango-reviews-card {
+  background: #ffffff;
+  border: 1px solid #f3f4f6;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.mango-reviews-title {
+  font-size: 20px;
+  font-weight: 900;
+  color: #111827;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.mango-reviews-track {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.mango-reviews-track::-webkit-scrollbar {
+  display: none;
+}
+
+.mango-reel-card {
+  position: relative;
+  flex: 0 0 auto;
+  width: 128px;
+  height: 224px;
+  border-radius: 16px;
+  overflow: hidden;
+  display: block;
+  background: #111827;
+  scroll-snap-align: start;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.10);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mango-reel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.mango-reel-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.mango-reel-play {
+  width: 32px;
+  height: 32px;
+  color: #ffffff;
+  opacity: 0.9;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35));
+}
+
+.mango-reel-card:hover .mango-reel-img {
+  transform: scale(1.03);
+}
+
+.mango-reel-card:hover .mango-reel-overlay {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.mango-reel-card:active {
+  transform: scale(0.98);
+}
+
+@media (min-width: 640px) {
+  .mango-reviews-card {
+    padding: 24px;
+  }
+
+  .mango-reviews-track {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    overflow: visible;
+    padding-bottom: 0;
+  }
+
+  .mango-reel-card {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 16;
+  }
+}
+</style>
+  
+</head>
+<body>
+  
+
+
+
+
+
+<header class="mango-header">
+  <div class="container mango-header-inner">
+    <div class="mango-logo-box">
+      <img src="assets/brand/brand/logo.png" alt="Mango Tour" class="mango-logo-img">
+    </div>
+    <div class="mango-header-title">MANGO TOUR</div>
+    <div class="mango-social-group">
+      
+      <a href="https://www.instagram.com/mango.tour_?utm_source=qr&amp;igsh=MWoyZDZ6NnZrcXg3cA==" target="_blank" rel="noopener noreferrer" class="mango-social-btn mango-social-ig" aria-label="Instagram Mango Tour">
+        <svg viewBox="0 0 24 24" fill="currentColor" class="mango-social-icon-ig" aria-hidden="true">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+        </svg>
+      </a>
+      
+      
+      <a href="https://www.facebook.com/share/1FHwMCpMCN/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="mango-social-btn mango-social-fb" aria-label="Facebook Mango Tour">
+        <svg viewBox="0 0 32 32" fill="currentColor" class="mango-social-icon-fb" aria-hidden="true">
+          <path d="M21.95 5.005l-3.306-.004c-3.206 0-5.277 2.124-5.277 5.415v2.815h-3.328v3.95h3.328v10.584h4.091v-10.584h3.332l.532-3.95h-3.864v-2.316c0-1.12.31-1.884 1.916-1.884h2.054v-3.535c-.354-.047-1.574-.153-2.992-.153z"/>
+        </svg>
+      </a>
+      
+    </div>
+  </div>
+</header>
+
+  <main class="container">
+    <!-- Верхний блок -->
+    <section class="hero ">
+      
+      <div class="hero-content">
+        <span class="hero-kicker">Подбор тура</span>
+        <h1 class="hero-title">Бали, Убуд</h1>
+        <div class="hero-meta">
+          
+            <span class="meta-pill">
+              📅 15.02.2027 — 23.02.2027
+            </span>
+          
+          
+            <span class="meta-pill">
+              🌙 8 ноч. / 9 дн.
+            </span>
+          
+          <span class="meta-pill">
+            👥 1 взр.
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Информация о перелетах -->
+    
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Перелеты</h2>
+        <span class="section-subtitle">Предварительное расписание</span>
+      </div>
+      <div class="flights-grid">
+        
+        <article class="flight-card">
+          <div class="flight-top">
+            <span class="flight-dir">ТУДА</span>
+            
+              <span class="flight-date">15.02.2027</span>
+            
+          </div>
+          <div class="flight-route">
+            <div>
+              <div class="flight-time">15:10</div>
+              <div class="flight-airport">ICN</div>
+            </div>
+            <div class="flight-line">
+              7 ч. 40 мин.
+            </div>
+            <div style="text-align: right;">
+              <div class="flight-time">
+                21:50
+              </div>
+              <div class="flight-airport">DPS</div>
+            </div>
+          </div>
+          <div class="flight-details">
+            <span>Авиакомпания: Jeju Air</span>
+            <span>Рейс: 7C5303</span>
+            <span>Багаж: 15 кг</span>
+          </div>
+        </article>
+        
+        <article class="flight-card">
+          <div class="flight-top">
+            <span class="flight-dir">ОБРАТНО</span>
+            
+              <span class="flight-date">23.02.2027</span>
+            
+          </div>
+          <div class="flight-route">
+            <div>
+              <div class="flight-time">23:05</div>
+              <div class="flight-airport">DPS</div>
+            </div>
+            <div class="flight-line">
+              7 ч. 05 мин.
+            </div>
+            <div style="text-align: right;">
+              <div class="flight-time">
+                07:10<small>+1</small>
+              </div>
+              <div class="flight-airport">ICN</div>
+            </div>
+          </div>
+          <div class="flight-details">
+            <span>Авиакомпания: Jeju Air</span>
+            <span>Рейс: 7C5304</span>
+            <span>Багаж: 15 кг</span>
+          </div>
+        </article>
+        
+      </div>
+    </section>
+    
+
+    <!-- Варианты размещения -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Варианты проживания</h2>
+        <span class="section-subtitle">3 вар.</span>
+      </div>
+      <div class="hotels-list">
+        
+        
+        <article class="hotel-card">
+          <div class="hotel-media">
+            
+              <button
+                type="button"
+                class="hotel-media-trigger"
+                data-open-gallery
+                data-hotel-index="0"
+                aria-label="Открыть фотогалерею отеля Edge of Ubud by GenuineHost (31 фото)"
+              >
+                
+                  <img src="assets/offer_bali_ubud_20270215_1/h0_t_0_5779591183bb.webp" alt="Edge of Ubud by GenuineHost" loading="lazy">
+                
+                <span class="photo-count-btn" aria-hidden="true">
+                  📷 Фото (31)
+                </span>
+              </button>
+            
+          </div>
+
+          <div class="hotel-body">
+            <div>
+              <div class="hotel-header">
+                <h3 class="hotel-name">Edge of Ubud by GenuineHost</h3>
+                
+                  <div class="hotel-stars" aria-label="3 звезд">
+                    ★★★
+                  </div>
+                
+              </div>
+              <div class="hotel-room-badges">
+                <span class="badge badge-room">🛏 Люкс с 1 спальней в деревянном стиле (One Bedroom Wooden Suite)</span>
+                
+                  <span class="badge">🍽 Завтрак включен</span>
+                
+              </div>
+              
+                <p class="hotel-desc" style="margin-top: 10px;">Уютный комплекс в стиле балийского гостеприимства среди зеленых рисовых полей недалеко от центра Убуда. Номера выполнены из натурального дерева с террасой или балконом, кондиционером, бесплатным Wi-Fi и доступом к открытому бассейну и саду для спокойного отдыха.</p>
+              
+
+              
+              <button type="button" class="reviews-cta-btn" data-open-reviews data-hotel-index="0">
+                <span class="reviews-cta-left">
+                  <span class="review-score-badge">9.7 / 10</span>
+                  <span class="reviews-cta-text">
+                    <strong>Великолепно</strong>
+                    
+                      <small>240 отзывов</small>
+                    
+                  </span>
+                </span>
+                <span class="reviews-cta-action">✨ Смотреть отзывы подробнее →</span>
+              </button>
+              
+            </div>
+
+            <div class="hotel-footer">
+              <div class="price-block">
+                <span class="price-label">Итого за тур</span>
+                <span class="price-total">1 450 000 KRW</span>
+                
+                  <span class="price-per-person">1 450 000 KRW на одного</span>
+                
+              </div>
+
+              <div class="hotel-actions">
+                <a class="btn btn-whatsapp" href="https://wa.me/821099752550?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%82%D1%83%D1%80%20%D0%B2%20%D0%91%D0%B0%D0%BB%D0%B8%2C%20%D0%A3%D0%B1%D1%83%D0%B4%0A%D0%94%D0%B0%D1%82%D1%8B%3A%2015.02.2027%E2%80%9323.02.2027%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%A2%D0%A3%D0%94%D0%90%3A%2015.02.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2015%3A10%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2021%3A50%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%9E%D0%91%D0%A0%D0%90%D0%A2%D0%9D%D0%9E%3A%2023.02.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2023%3A05%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2007%3A10%2B1%0A%D0%A2%D1%83%D1%80%D0%B8%D1%81%D1%82%D1%8B%3A%201%20%D0%B2%D0%B7%D1%80.%0A%D0%9E%D1%82%D0%B5%D0%BB%D1%8C%3A%20Edge%20of%20Ubud%20by%20GenuineHost%0A%D0%9D%D0%BE%D0%BC%D0%B5%D1%80%3A%20%D0%9B%D1%8E%D0%BA%D1%81%20%D1%81%201%20%D1%81%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D0%B5%D0%B9%20%D0%B2%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%BD%D0%BE%D0%BC%20%D1%81%D1%82%D0%B8%D0%BB%D0%B5%20%28One%20Bedroom%20Wooden%20Suite%29%0A%D0%9F%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5%3A%20%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%0A%D0%A1%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3A%201%20450%20000%20KRW%0A%0Ahttps%3A%2F%2Fmangotour.top%2Foffer_bali_ubud_20270215_1.html" target="_blank" rel="noopener noreferrer">
+                  💬 Заказать в WhatsApp
+                </a>
+                
+                  <button type="button" class="btn btn-primary" data-open-gallery data-hotel-index="0">
+                    Смотреть фото
+                  </button>
+                
+                
+              </div>
+            </div>
+          </div>
+
+          <script type="application/json" id="hotel-gallery-0">
+            {"map_image_url": null, "name": "Edge of Ubud by GenuineHost", "reviews": {"ai_summary_items": [], "max_score": 10.0, "review_count": 240, "score": 9.7, "score_label": "\u0412\u0435\u043b\u0438\u043a\u043e\u043b\u0435\u043f\u043d\u043e", "subscores": {"\u0420\u0430\u0441\u043f\u043e\u043b\u043e\u0436\u0435\u043d\u0438\u0435": 8.8, "\u0423\u0441\u043b\u0443\u0433\u0438": 9.4, "\u0426\u0435\u043d\u0430 \u2013 \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u043e": 9.7, "\u0427\u0438\u0441\u0442\u043e\u0442\u0430": 9.7}}, "room_category": "\u041b\u044e\u043a\u0441 \u0441 1 \u0441\u043f\u0430\u043b\u044c\u043d\u0435\u0439 \u0432 \u0434\u0435\u0440\u0435\u0432\u044f\u043d\u043d\u043e\u043c \u0441\u0442\u0438\u043b\u0435 (One Bedroom Wooden Suite)", "room_photos": [{"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_0_1a3b88c058d0.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_1_f84771cf38c5.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_2_edd8b40b4069.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_3_06dcc4b2e46f.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_4_5e15ca29b94f.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_5_feeb701cb274.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_6_204ee13fa178.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_7_4986c7b0a6a6.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_8_6534bb7a0d87.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_9_c4d916ed24f7.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_10_42bf3a31a14e.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_11_a245decb12c3.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_12_11ae211da024.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_13_e3e264dd952b.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_14_cccb0fe8138c.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_15_d3005e5101f5.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_16_61561ba28ad5.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h0_r_17_509ce05b6d8d.webp"}], "territory_photos": [{"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_0_5779591183bb.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_1_44adb0a1bb39.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_2_ec7c9d2457b9.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_3_220ff41b9e29.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_4_9be1485e1952.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_5_0f9bb91bb07d.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_6_b128e8f36930.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_7_940a75377939.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_8_e82bf02c73cc.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_9_1f4adcb28b66.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_10_5e8321863d9c.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_11_8178de38903f.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h0_t_12_d2654dcbc0a6.webp"}]}
+          </script>
+        </article>
+        
+        
+        <article class="hotel-card">
+          <div class="hotel-media">
+            
+              <div class="hotel-media-placeholder">
+                <strong>Фотографии номера</strong>
+                <span>Ожидают подтверждения и загрузки</span>
+              </div>
+            
+          </div>
+
+          <div class="hotel-body">
+            <div>
+              <div class="hotel-header">
+                <h3 class="hotel-name">Wana Karsa The Villas Ubud</h3>
+                
+                  <div class="hotel-stars" aria-label="4 звезд">
+                    ★★★★
+                  </div>
+                
+              </div>
+              <div class="hotel-room-badges">
+                <span class="badge badge-room">🛏 Suite Villa with Private Pool</span>
+                
+                  <span class="badge">🍽 Завтрак включен</span>
+                
+              </div>
+              
+                <p class="hotel-desc" style="margin-top: 10px;">Виллы с личным бассейном и садом расположены в центре Убуда недалеко от Леса обезьян и художественных рынков. Гостям доступны приватная терраса, кондиционер, мини-кухня и бесплатный Wi-Fi для спокойного отдыха среди тропической природы Бали.</p>
+              
+
+              
+            </div>
+
+            <div class="hotel-footer">
+              <div class="price-block">
+                <span class="price-label">Итого за тур</span>
+                <span class="price-total">1 550 000 KRW</span>
+                
+                  <span class="price-per-person">1 550 000 KRW на одного</span>
+                
+              </div>
+
+              <div class="hotel-actions">
+                <a class="btn btn-whatsapp" href="https://wa.me/821099752550?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%82%D1%83%D1%80%20%D0%B2%20%D0%91%D0%B0%D0%BB%D0%B8%2C%20%D0%A3%D0%B1%D1%83%D0%B4%0A%D0%94%D0%B0%D1%82%D1%8B%3A%2015.02.2027%E2%80%9323.02.2027%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%A2%D0%A3%D0%94%D0%90%3A%2015.02.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2015%3A10%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2021%3A50%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%9E%D0%91%D0%A0%D0%90%D0%A2%D0%9D%D0%9E%3A%2023.02.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2023%3A05%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2007%3A10%2B1%0A%D0%A2%D1%83%D1%80%D0%B8%D1%81%D1%82%D1%8B%3A%201%20%D0%B2%D0%B7%D1%80.%0A%D0%9E%D1%82%D0%B5%D0%BB%D1%8C%3A%20Wana%20Karsa%20The%20Villas%20Ubud%0A%D0%9D%D0%BE%D0%BC%D0%B5%D1%80%3A%20Suite%20Villa%20with%20Private%20Pool%0A%D0%9F%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5%3A%20%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%0A%D0%A1%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3A%201%20550%20000%20KRW%0A%0Ahttps%3A%2F%2Fmangotour.top%2Foffer_bali_ubud_20270215_1.html" target="_blank" rel="noopener noreferrer">
+                  💬 Заказать в WhatsApp
+                </a>
+                
+                
+                  <button type="button" class="btn btn-outline" data-open-map data-hotel-index="1">
+                    📍 На карте
+                  </button>
+                
+              </div>
+            </div>
+          </div>
+
+          <script type="application/json" id="hotel-gallery-1">
+            {"map_image_url": "assets/offer_bali_ubud_20270215_1/h1_map.webp", "name": "Wana Karsa The Villas Ubud", "reviews": null, "room_category": "Suite Villa with Private Pool", "room_photos": [], "territory_photos": []}
+          </script>
+        </article>
+        
+        
+        <article class="hotel-card">
+          <div class="hotel-media">
+            
+              <button
+                type="button"
+                class="hotel-media-trigger"
+                data-open-gallery
+                data-hotel-index="2"
+                aria-label="Открыть фотогалерею отеля The Bija Villas by GenuineHost (21 фото)"
+              >
+                
+                  <img src="assets/offer_bali_ubud_20270215_1/h2_t_0_8a21c9d04d45.webp" alt="The Bija Villas by GenuineHost" loading="lazy">
+                
+                <span class="photo-count-btn" aria-hidden="true">
+                  📷 Фото (21)
+                </span>
+              </button>
+            
+          </div>
+
+          <div class="hotel-body">
+            <div>
+              <div class="hotel-header">
+                <h3 class="hotel-name">The Bija Villas by GenuineHost</h3>
+                
+                  <div class="hotel-stars" aria-label="3 звезд">
+                    ★★★
+                  </div>
+                
+              </div>
+              <div class="hotel-room-badges">
+                <span class="badge badge-room">🛏 Вилла с собственным бассейном (Villa with Private Pool)</span>
+                
+                  <span class="badge">🍽 Завтрак включен</span>
+                
+              </div>
+              
+                <p class="hotel-desc" style="margin-top: 10px;">Камерные виллы с собственным бассейном и террасой в спокойном районе недалеко от Убуда среди зеленых полей. В распоряжении гостей кондиционер, ванная комната, мини-кухня, обеденная зона, бесплатный Wi-Fi и уединенная атмосфера для отдыха.</p>
+              
+
+              
+              <button type="button" class="reviews-cta-btn" data-open-reviews data-hotel-index="2">
+                <span class="reviews-cta-left">
+                  <span class="review-score-badge">9.6 / 10</span>
+                  <span class="reviews-cta-text">
+                    <strong>Великолепно</strong>
+                    
+                      <small>32 отзывов</small>
+                    
+                  </span>
+                </span>
+                <span class="reviews-cta-action">✨ Смотреть отзывы подробнее →</span>
+              </button>
+              
+            </div>
+
+            <div class="hotel-footer">
+              <div class="price-block">
+                <span class="price-label">Итого за тур</span>
+                <span class="price-total">1 800 000 KRW</span>
+                
+                  <span class="price-per-person">1 800 000 KRW на одного</span>
+                
+              </div>
+
+              <div class="hotel-actions">
+                <a class="btn btn-whatsapp" href="https://wa.me/821099752550?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%82%D1%83%D1%80%20%D0%B2%20%D0%91%D0%B0%D0%BB%D0%B8%2C%20%D0%A3%D0%B1%D1%83%D0%B4%0A%D0%94%D0%B0%D1%82%D1%8B%3A%2015.02.2027%E2%80%9323.02.2027%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%A2%D0%A3%D0%94%D0%90%3A%2015.02.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2015%3A10%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2021%3A50%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%9E%D0%91%D0%A0%D0%90%D0%A2%D0%9D%D0%9E%3A%2023.02.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2023%3A05%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2007%3A10%2B1%0A%D0%A2%D1%83%D1%80%D0%B8%D1%81%D1%82%D1%8B%3A%201%20%D0%B2%D0%B7%D1%80.%0A%D0%9E%D1%82%D0%B5%D0%BB%D1%8C%3A%20The%20Bija%20Villas%20by%20GenuineHost%0A%D0%9D%D0%BE%D0%BC%D0%B5%D1%80%3A%20%D0%92%D0%B8%D0%BB%D0%BB%D0%B0%20%D1%81%20%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC%20%D0%B1%D0%B0%D1%81%D1%81%D0%B5%D0%B9%D0%BD%D0%BE%D0%BC%20%28Villa%20with%20Private%20Pool%29%0A%D0%9F%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5%3A%20%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA%20%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%0A%D0%A1%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%3A%201%20800%20000%20KRW%0A%0Ahttps%3A%2F%2Fmangotour.top%2Foffer_bali_ubud_20270215_1.html" target="_blank" rel="noopener noreferrer">
+                  💬 Заказать в WhatsApp
+                </a>
+                
+                  <button type="button" class="btn btn-primary" data-open-gallery data-hotel-index="2">
+                    Смотреть фото
+                  </button>
+                
+                
+                  <button type="button" class="btn btn-outline" data-open-map data-hotel-index="2">
+                    📍 На карте
+                  </button>
+                
+              </div>
+            </div>
+          </div>
+
+          <script type="application/json" id="hotel-gallery-2">
+            {"map_image_url": "assets/offer_bali_ubud_20270215_1/h2_map.webp", "name": "The Bija Villas by GenuineHost", "reviews": {"ai_summary_items": [], "max_score": 10.0, "review_count": 32, "score": 9.6, "score_label": "\u0412\u0435\u043b\u0438\u043a\u043e\u043b\u0435\u043f\u043d\u043e", "subscores": {"\u0420\u0430\u0441\u043f\u043e\u043b\u043e\u0436\u0435\u043d\u0438\u0435": 8.0, "\u0423\u0441\u043b\u0443\u0433\u0438": 10.0, "\u0426\u0435\u043d\u0430 \u2013 \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u043e": 10.0, "\u0427\u0438\u0441\u0442\u043e\u0442\u0430": 10.0}}, "room_category": "\u0412\u0438\u043b\u043b\u0430 \u0441 \u0441\u043e\u0431\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u043c \u0431\u0430\u0441\u0441\u0435\u0439\u043d\u043e\u043c (Villa with Private Pool)", "room_photos": [{"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_0_1a6c08619ca7.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_1_8c53745432c2.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_2_e6f5c586b134.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_3_65bec73a42f7.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_4_6e2b1da45771.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_5_d9ab3512b580.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_6_27cbc96eb682.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_7_c14b844d08b3.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_8_0165b90f1dd2.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_9_151f297ac64c.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_10_0df255ae4c21.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_11_fc8bc1ce8280.webp"}, {"caption": null, "category": "room", "url": "assets/offer_bali_ubud_20270215_1/h2_r_12_9d15e98a7266.webp"}], "territory_photos": [{"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h2_t_0_8a21c9d04d45.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h2_t_1_9696269ef086.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h2_t_2_e97b4f611da3.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h2_t_3_c9204419ed79.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h2_t_4_16064bc0234c.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h2_t_5_aab0acaa3ba4.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h2_t_6_0d9088587beb.webp"}, {"caption": null, "category": "territory", "url": "assets/offer_bali_ubud_20270215_1/h2_t_7_f07155d08c7c.webp"}]}
+          </script>
+        </article>
+        
+      </div>
+    </section>
+
+    <!-- Включенные услуги -->
+    
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Включено в стоимость</h2>
+      </div>
+      <div class="info-card">
+        <div class="chips">
+          
+            <span class="chip">✓ Перелет</span>
+          
+            <span class="chip">✓ проживание</span>
+          
+            <span class="chip">✓ Трансфер</span>
+          
+            <span class="chip">✓ Страховка</span>
+          
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- Важная информация -->
+    
+    <section class="section">
+      <div class="important-info-card" role="note" aria-label="Важная информация">
+        <div class="important-info-header">
+          <span class="important-info-icon" aria-hidden="true">⚠️</span>
+          <h2 class="important-info-title">Важная информация</h2>
+        </div>
+        <p class="terms-text important-info-text"><strong class="important-info-lead">После покупки тура любые изменения или отмена поездки производятся со штрафами.</strong> Размер штрафов зависит от условий авиакомпании, отеля и сроков отказа (за сколько дней до поездки).</p>
+      </div>
+    </section>
+    
+
+    <!-- Контактный блок -->
+    <section class="section">
+      <div class="contacts-card">
+        <h2 class="contacts-title">Готовы забронировать или есть вопросы?</h2>
+        <p class="contacts-sub">Свяжитесь с менеджером MANGO TOUR удобным способом</p>
+        <div class="contacts-buttons">
+          <a class="btn btn-whatsapp" href="https://wa.me/821099752550?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%82%D1%83%D1%80%20%D0%B2%20%D0%91%D0%B0%D0%BB%D0%B8%2C%20%D0%A3%D0%B1%D1%83%D0%B4%0A%D0%94%D0%B0%D1%82%D1%8B%3A%2015.02.2027%E2%80%9323.02.2027%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%A2%D0%A3%D0%94%D0%90%3A%2015.02.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2015%3A10%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2021%3A50%0A%D0%A0%D0%B5%D0%B9%D1%81%20%D0%9E%D0%91%D0%A0%D0%90%D0%A2%D0%9D%D0%9E%3A%2023.02.2027%2C%20%D0%B2%D1%8B%D0%BB%D0%B5%D1%82%2023%3A05%20%E2%80%93%20%D0%BF%D1%80%D0%B8%D0%BB%D0%B5%D1%82%2007%3A10%2B1%0A%D0%A2%D1%83%D1%80%D0%B8%D1%81%D1%82%D1%8B%3A%201%20%D0%B2%D0%B7%D1%80.%0A%0Ahttps%3A%2F%2Fmangotour.top%2Foffer_bali_ubud_20270215_1.html" target="_blank" rel="noopener noreferrer">
+            💬 Заказать в WhatsApp
+          </a>
+          
+          
+          
+        </div>
+      </div>
+    </section>
+
+    
+
+
+
+<section class="section mango-reviews-section" aria-label="Отзывы наших туристов">
+  <div class="mango-reviews-card">
+    <h3 class="mango-reviews-title">Отзывы наших туристов</h3>
+    <div class="mango-reviews-track">
+      
+      <a href="https://www.instagram.com/stories/highlights/18404039212150167/" target="_blank" rel="noopener noreferrer" class="mango-reel-card" aria-label="Видео отзыв туристов Mango Tour 1">
+        <img src="assets/brand/reviews/reel_1.png" alt="Видео отзыв туристов Mango Tour 1" class="mango-reel-img" loading="lazy">
+        <span class="mango-reel-overlay" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mango-reel-play">
+            <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+        </span>
+      </a>
+      
+      <a href="https://www.instagram.com/stories/highlights/18073118810103351/" target="_blank" rel="noopener noreferrer" class="mango-reel-card" aria-label="Видео отзыв туристов Mango Tour 2">
+        <img src="assets/brand/reviews/reel_2.png" alt="Видео отзыв туристов Mango Tour 2" class="mango-reel-img" loading="lazy">
+        <span class="mango-reel-overlay" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mango-reel-play">
+            <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+        </span>
+      </a>
+      
+      <a href="https://www.instagram.com/stories/highlights/18207003232316313/" target="_blank" rel="noopener noreferrer" class="mango-reel-card" aria-label="Видео отзыв туристов Mango Tour 3">
+        <img src="assets/brand/reviews/reel_3.png" alt="Видео отзыв туристов Mango Tour 3" class="mango-reel-img" loading="lazy">
+        <span class="mango-reel-overlay" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mango-reel-play">
+            <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+        </span>
+      </a>
+      
+      <a href="https://www.instagram.com/stories/highlights/18098414977586720/" target="_blank" rel="noopener noreferrer" class="mango-reel-card" aria-label="Видео отзыв туристов Mango Tour 4">
+        <img src="assets/brand/reviews/reel_4.png" alt="Видео отзыв туристов Mango Tour 4" class="mango-reel-img" loading="lazy">
+        <span class="mango-reel-overlay" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mango-reel-play">
+            <polygon points="6 3 20 12 6 21 6 3"></polygon>
+          </svg>
+        </span>
+      </a>
+      
+    </div>
+  </div>
+</section>
+
+
+    <footer class="footer">
+      MANGO TOUR • Персональная страница предложения
+    </footer>
+  </main>
+
+  <!-- Полноэкранная фотогалерея -->
+  <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="Фотогалерея" aria-hidden="true">
+    <div class="gallery-header">
+      <div class="gallery-title" id="galleryTitle">Фотографии</div>
+      <div class="gallery-controls">
+        <div class="gallery-zoom-controls" aria-label="Масштаб фотографии">
+          <button type="button" class="gallery-icon-btn" id="galleryZoomOut" aria-label="Уменьшить" title="Уменьшить">−</button>
+          <button type="button" class="gallery-zoom-level" id="galleryZoomReset" aria-label="Сбросить масштаб" title="Сбросить масштаб">100%</button>
+          <button type="button" class="gallery-icon-btn" id="galleryZoomIn" aria-label="Увеличить" title="Увеличить">+</button>
+        </div>
+        <button type="button" class="gallery-close" id="galleryClose" aria-label="Закрыть галерею" title="Закрыть (Esc)">&times;</button>
+      </div>
+    </div>
+    <div class="gallery-stage" id="galleryStage">
+      <button type="button" class="gallery-side-btn gallery-side-prev" id="gallerySidePrev" aria-label="Предыдущее фото">&#8249;</button>
+      <div class="gallery-viewport" id="galleryViewport">
+        <div class="gallery-track" id="galleryTrack"></div>
+      </div>
+      <button type="button" class="gallery-side-btn gallery-side-next" id="gallerySideNext" aria-label="Следующее фото">&#8250;</button>
+    </div>
+    <div class="gallery-footer">
+      <button type="button" class="gallery-nav-btn" id="galleryPrev">← Назад</button>
+      <span class="gallery-counter" id="galleryCounter">0/0</span>
+      <button type="button" class="gallery-nav-btn" id="galleryNext">Вперед →</button>
+    </div>
+  </div>
+
+  <!-- Модальное окно отзывов и ИИ-сводки -->
+  <div class="reviews-modal" id="reviewsModal" role="dialog" aria-modal="true" aria-label="Отзывы об отеле">
+    <div class="reviews-modal-card">
+      <div class="reviews-modal-header">
+        <div>
+          <div class="reviews-modal-kicker">Оценки и впечатления гостей</div>
+          <h3 class="reviews-modal-title" id="reviewsModalTitle">Отель</h3>
+        </div>
+        <button type="button" class="reviews-modal-close" id="reviewsModalClose" aria-label="Закрыть">&times;</button>
+      </div>
+      <div class="reviews-modal-body" id="reviewsModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Модальное окно карты отеля -->
+  <div class="map-modal" id="mapModal" role="dialog" aria-modal="true" aria-label="Расположение отеля на карте" aria-hidden="true">
+    <div class="map-modal-card">
+      <div class="map-modal-header">
+        <div>
+          <div class="reviews-modal-kicker">Расположение на карте</div>
+          <h3 class="reviews-modal-title" id="mapModalTitle">Отель</h3>
+        </div>
+        <div class="map-modal-controls">
+          <div class="map-zoom-controls" aria-label="Масштаб карты">
+            <button type="button" class="map-zoom-btn" id="mapZoomOut" aria-label="Уменьшить" title="Уменьшить">−</button>
+            <button type="button" class="map-zoom-level" id="mapZoomReset" aria-label="Сбросить масштаб" title="Сбросить масштаб">100%</button>
+            <button type="button" class="map-zoom-btn" id="mapZoomIn" aria-label="Увеличить" title="Увеличить">+</button>
+          </div>
+          <button type="button" class="reviews-modal-close" id="mapModalClose" aria-label="Закрыть карту" title="Закрыть (Esc)">&times;</button>
+        </div>
+      </div>
+      <div class="map-modal-viewport" id="mapModalViewport">
+        <img class="map-modal-img" id="mapModalImg" src="" alt="Карта расположения отеля" draggable="false">
+      </div>
+    </div>
+  </div>
+
+  
+  <script>(function () {
+  const modal = document.getElementById("galleryModal");
+  if (!modal) return;
+
+  const titleEl = document.getElementById("galleryTitle");
+  const viewportEl = document.getElementById("galleryViewport");
+  const trackEl = document.getElementById("galleryTrack");
+  const counterEl = document.getElementById("galleryCounter");
+  const closeBtn = document.getElementById("galleryClose");
+  const prevBtn = document.getElementById("galleryPrev");
+  const nextBtn = document.getElementById("galleryNext");
+  const sidePrevBtn = document.getElementById("gallerySidePrev");
+  const sideNextBtn = document.getElementById("gallerySideNext");
+  const zoomInBtn = document.getElementById("galleryZoomIn");
+  const zoomOutBtn = document.getElementById("galleryZoomOut");
+  const zoomResetBtn = document.getElementById("galleryZoomReset");
+
+  const MIN_ZOOM = 1;
+  const MAX_ZOOM = 4;
+  const ZOOM_STEP = 0.5;
+  const TOGGLE_ZOOM = 2.25;
+
+  let currentPhotos = [];
+  let currentIndex = 0;
+  let scale = 1;
+  let panX = 0;
+  let panY = 0;
+
+  let scrollLocked = false;
+  let savedScrollX = 0;
+  let savedScrollY = 0;
+  let lastTriggerEl = null;
+
+  function lockPageScroll(triggerEl) {
+    if (scrollLocked) return;
+    savedScrollX = window.scrollX || window.pageXOffset || document.documentElement.scrollLeft || 0;
+    savedScrollY = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0;
+    lastTriggerEl = triggerEl || document.activeElement;
+    document.body.style.position = "fixed";
+    document.body.style.top = `-${savedScrollY}px`;
+    document.body.style.left = "0";
+    document.body.style.right = "0";
+    document.body.style.width = "100%";
+    document.body.style.overflow = "hidden";
+    scrollLocked = true;
+  }
+
+  function unlockPageScroll() {
+    if (!scrollLocked) return;
+    document.body.style.position = "";
+    document.body.style.top = "";
+    document.body.style.left = "";
+    document.body.style.right = "";
+    document.body.style.width = "";
+    document.body.style.overflow = "";
+    scrollLocked = false;
+
+    const htmlEl = document.documentElement;
+    const prevScrollBehavior = htmlEl.style.scrollBehavior;
+    htmlEl.style.scrollBehavior = "auto";
+    window.scrollTo(savedScrollX, savedScrollY);
+    htmlEl.style.scrollBehavior = prevScrollBehavior;
+
+    if (lastTriggerEl && typeof lastTriggerEl.focus === "function") {
+      try {
+        lastTriggerEl.focus({ preventScroll: true });
+      } catch (_) {}
+    }
+    lastTriggerEl = null;
+  }
+
+  function getActiveImage() {
+    const slide = trackEl.children[currentIndex];
+    return slide ? slide.querySelector("img") : null;
+  }
+
+  function clampPan(nextX, nextY, targetScale) {
+    if (targetScale <= MIN_ZOOM) return { x: 0, y: 0 };
+    const img = getActiveImage();
+    if (!img || !viewportEl) return { x: 0, y: 0 };
+    const baseW = img.offsetWidth || 0;
+    const baseH = img.offsetHeight || 0;
+    const vpW = viewportEl.clientWidth || window.innerWidth;
+    const vpH = viewportEl.clientHeight || window.innerHeight;
+    const maxX = Math.max(0, (baseW * targetScale - vpW) / 2);
+    const maxY = Math.max(0, (baseH * targetScale - vpH) / 2);
+    return {
+      x: Math.max(-maxX, Math.min(maxX, nextX)),
+      y: Math.max(-maxY, Math.min(maxY, nextY)),
+    };
+  }
+
+  function updateZoomUI() {
+    if (zoomResetBtn) {
+      zoomResetBtn.textContent = `${Math.round(scale * 100)}%`;
+    }
+    if (zoomOutBtn) {
+      zoomOutBtn.disabled = currentPhotos.length === 0 || scale <= MIN_ZOOM + 0.01;
+    }
+    if (zoomInBtn) {
+      zoomInBtn.disabled = currentPhotos.length === 0 || scale >= MAX_ZOOM - 0.01;
+    }
+  }
+
+  function applyZoom(nextScale, nextX, nextY, animate) {
+    const img = getActiveImage();
+    const clampedScale = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, nextScale));
+    if (clampedScale <= MIN_ZOOM + 0.01) {
+      scale = MIN_ZOOM;
+      panX = 0;
+      panY = 0;
+    } else {
+      scale = clampedScale;
+      const clamped = clampPan(nextX, nextY, scale);
+      panX = clamped.x;
+      panY = clamped.y;
+    }
+
+    if (img) {
+      if (animate === false) {
+        img.classList.add("is-panning");
+      } else {
+        img.classList.remove("is-panning");
+      }
+      if (scale > MIN_ZOOM) {
+        img.classList.add("is-zoomed");
+        img.style.transform = `translate3d(${panX}px, ${panY}px, 0) scale(${scale})`;
+      } else {
+        img.classList.remove("is-zoomed");
+        img.style.transform = "";
+      }
+    }
+    updateZoomUI();
+  }
+
+  function resetZoom(animate) {
+    applyZoom(MIN_ZOOM, 0, 0, animate);
+  }
+
+  function zoomTowardPoint(targetScale, clientX, clientY, animate) {
+    const img = getActiveImage();
+    const clampedTarget = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, targetScale));
+    if (!img || clampedTarget <= MIN_ZOOM + 0.01) {
+      resetZoom(animate);
+      return;
+    }
+    if (typeof clientX === "number" && typeof clientY === "number" && viewportEl) {
+      const rect = viewportEl.getBoundingClientRect();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      const offsetX = clientX - cx;
+      const offsetY = clientY - cy;
+      const ratio = clampedTarget / scale;
+      const nextX = offsetX - (offsetX - panX) * ratio;
+      const nextY = offsetY - (offsetY - panY) * ratio;
+      applyZoom(clampedTarget, nextX, nextY, animate);
+    } else {
+      const ratio = clampedTarget / scale;
+      applyZoom(clampedTarget, panX * ratio, panY * ratio, animate);
+    }
+  }
+
+  function toggleZoomAt(clientX, clientY) {
+    if (currentPhotos.length === 0) return;
+    if (scale > MIN_ZOOM + 0.05) {
+      resetZoom(true);
+    } else {
+      zoomTowardPoint(TOGGLE_ZOOM, clientX, clientY, true);
+    }
+  }
+
+  function preloadNeighbors(idx) {
+    [idx - 1, idx, idx + 1].forEach((i) => {
+      if (i < 0 || i >= trackEl.children.length) return;
+      const img = trackEl.children[i].querySelector("img");
+      if (img && img.loading === "lazy") {
+        img.loading = "eager";
+      }
+    });
+  }
+
+  function updateNavState() {
+    const total = currentPhotos.length;
+    if (total === 0) {
+      counterEl.textContent = "0/0";
+    } else {
+      counterEl.textContent = `${currentIndex + 1}/${total}`;
+    }
+    const atStart = total <= 1 || currentIndex <= 0;
+    const atEnd = total <= 1 || currentIndex >= total - 1;
+    if (prevBtn) prevBtn.disabled = atStart;
+    if (nextBtn) nextBtn.disabled = atEnd;
+    if (sidePrevBtn) sidePrevBtn.disabled = atStart;
+    if (sideNextBtn) sideNextBtn.disabled = atEnd;
+  }
+
+  function goToSlide(index, animate) {
+    if (currentPhotos.length === 0) {
+      updateNavState();
+      updateZoomUI();
+      return;
+    }
+    const clamped = Math.max(0, Math.min(index, currentPhotos.length - 1));
+    if (clamped !== currentIndex || scale > MIN_ZOOM) {
+      resetZoom(false);
+    }
+    currentIndex = clamped;
+    if (animate === false) {
+      trackEl.classList.add("is-dragging");
+    } else {
+      trackEl.classList.remove("is-dragging");
+    }
+    trackEl.style.transform = `translate3d(${-currentIndex * 100}%, 0, 0)`;
+    if (animate === false) {
+      // Force layout flush so subsequent animated transitions work smoothly
+      void trackEl.offsetWidth;
+      trackEl.classList.remove("is-dragging");
+    }
+    preloadNeighbors(currentIndex);
+    updateNavState();
+    updateZoomUI();
+  }
+
+  function renderSlides(photos) {
+    currentPhotos = photos || [];
+    currentIndex = 0;
+    scale = MIN_ZOOM;
+    panX = 0;
+    panY = 0;
+    trackEl.innerHTML = "";
+
+    if (currentPhotos.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "gallery-slide";
+      empty.textContent = "Фотографии в этом разделе отсутствуют";
+      trackEl.appendChild(empty);
+      trackEl.style.transform = "translate3d(0, 0, 0)";
+      updateNavState();
+      updateZoomUI();
+      return;
+    }
+
+    currentPhotos.forEach((p, idx) => {
+      const slide = document.createElement("div");
+      slide.className = "gallery-slide";
+      const img = document.createElement("img");
+      img.src = p.url;
+      img.alt = p.caption || `Фото ${idx + 1}`;
+      img.loading = idx <= 1 ? "eager" : "lazy";
+      img.draggable = false;
+      slide.appendChild(img);
+      trackEl.appendChild(slide);
+    });
+
+    goToSlide(0, false);
+  }
+
+  function openGallery(hotelData, triggerEl) {
+    const allPhotos = [
+      ...(hotelData.territory_photos || []),
+      ...(hotelData.room_photos || []),
+    ];
+    titleEl.textContent = hotelData.room_category
+      ? `${hotelData.name} — ${hotelData.room_category}`
+      : hotelData.name || "Фотографии";
+    renderSlides(allPhotos);
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    lockPageScroll(triggerEl);
+  }
+
+  function closeGallery() {
+    if (!modal.classList.contains("open")) return;
+    resetZoom(false);
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+    unlockPageScroll();
+  }
+
+  // Open gallery triggers (entire main hotel photo & "Смотреть фото" button)
+  document.querySelectorAll("[data-open-gallery]").forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      const idx = Number(trigger.getAttribute("data-hotel-index"));
+      const dataScript = document.getElementById(`hotel-gallery-${idx}`);
+      if (!dataScript) return;
+      try {
+        const hotelData = JSON.parse(dataScript.textContent);
+        openGallery(hotelData, trigger);
+      } catch (e) {
+        console.error("Failed to parse gallery data", e);
+      }
+    });
+  });
+
+  if (closeBtn) closeBtn.addEventListener("click", closeGallery);
+
+  function goPrev() {
+    if (currentIndex > 0) goToSlide(currentIndex - 1, true);
+  }
+
+  function goNext() {
+    if (currentIndex < currentPhotos.length - 1) goToSlide(currentIndex + 1, true);
+  }
+
+  if (prevBtn) prevBtn.addEventListener("click", goPrev);
+  if (nextBtn) nextBtn.addEventListener("click", goNext);
+  if (sidePrevBtn) sidePrevBtn.addEventListener("click", goPrev);
+  if (sideNextBtn) sideNextBtn.addEventListener("click", goNext);
+
+  if (zoomInBtn) {
+    zoomInBtn.addEventListener("click", () => {
+      zoomTowardPoint(scale + ZOOM_STEP, null, null, true);
+    });
+  }
+  if (zoomOutBtn) {
+    zoomOutBtn.addEventListener("click", () => {
+      zoomTowardPoint(scale - ZOOM_STEP, null, null, true);
+    });
+  }
+  if (zoomResetBtn) {
+    zoomResetBtn.addEventListener("click", () => resetZoom(true));
+  }
+
+  // Desktop mouse wheel zoom
+  if (viewportEl) {
+    viewportEl.addEventListener(
+      "wheel",
+      (e) => {
+        if (!modal.classList.contains("open") || currentPhotos.length === 0) return;
+        e.preventDefault();
+        const delta = e.deltaY < 0 ? 0.35 : -0.35;
+        zoomTowardPoint(scale + delta, e.clientX, e.clientY, false);
+      },
+      { passive: false }
+    );
+  }
+
+  // Touch swipe, pinch-to-zoom, pan & double-tap
+  let lastTouchTime = 0;
+  let lastTapTime = 0;
+  let lastTapX = 0;
+  let lastTapY = 0;
+
+  let touchMode = null; // "swipe" | "pan" | "pinch"
+  let touchStartX = 0;
+  let touchStartY = 0;
+  let touchStartTime = 0;
+  let swipeLockedAxis = null; // "x" | "y"
+  let currentSwipeDx = 0;
+
+  let panStartX = 0;
+  let panStartY = 0;
+
+  let pinchStartDist = 0;
+  let pinchStartScale = 1;
+  let pinchStartMidX = 0;
+  let pinchStartMidY = 0;
+  let pinchStartPanX = 0;
+  let pinchStartPanY = 0;
+
+  function touchDistance(t1, t2) {
+    return Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY);
+  }
+
+  if (viewportEl) {
+    viewportEl.addEventListener(
+      "touchstart",
+      (e) => {
+        if (!modal.classList.contains("open") || currentPhotos.length === 0) return;
+        lastTouchTime = Date.now();
+
+        if (e.touches.length === 2) {
+          touchMode = "pinch";
+          pinchStartDist = touchDistance(e.touches[0], e.touches[1]) || 1;
+          pinchStartScale = scale;
+          pinchStartMidX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+          pinchStartMidY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+          pinchStartPanX = panX;
+          pinchStartPanY = panY;
+          trackEl.classList.remove("is-dragging");
+          trackEl.style.transform = `translate3d(${-currentIndex * 100}%, 0, 0)`;
+          return;
+        }
+
+        if (e.touches.length === 1) {
+          const t = e.touches[0];
+          touchStartX = t.clientX;
+          touchStartY = t.clientY;
+          touchStartTime = Date.now();
+          swipeLockedAxis = null;
+          currentSwipeDx = 0;
+
+          if (scale > MIN_ZOOM + 0.01) {
+            touchMode = "pan";
+            panStartX = panX;
+            panStartY = panY;
+          } else {
+            touchMode = "swipe";
+          }
+        }
+      },
+      { passive: true }
+    );
+
+    viewportEl.addEventListener(
+      "touchmove",
+      (e) => {
+        if (!modal.classList.contains("open") || !touchMode) return;
+
+        if (touchMode === "pinch" && e.touches.length === 2) {
+          e.preventDefault();
+          const dist = touchDistance(e.touches[0], e.touches[1]);
+          const midX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+          const midY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+          const nextScale = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, pinchStartScale * (dist / pinchStartDist)));
+
+          const rect = viewportEl.getBoundingClientRect();
+          const cx = rect.left + rect.width / 2;
+          const cy = rect.top + rect.height / 2;
+          const ratio = nextScale / pinchStartScale;
+          const nextPanX = (midX - cx) - ((pinchStartMidX - cx) - pinchStartPanX) * ratio;
+          const nextPanY = (midY - cy) - ((pinchStartMidY - cy) - pinchStartPanY) * ratio;
+
+          applyZoom(nextScale, nextPanX, nextPanY, false);
+          return;
+        }
+
+        if (touchMode === "pan" && e.touches.length === 1) {
+          e.preventDefault();
+          const dx = e.touches[0].clientX - touchStartX;
+          const dy = e.touches[0].clientY - touchStartY;
+          applyZoom(scale, panStartX + dx, panStartY + dy, false);
+          return;
+        }
+
+        if (touchMode === "swipe" && e.touches.length === 1) {
+          const dx = e.touches[0].clientX - touchStartX;
+          const dy = e.touches[0].clientY - touchStartY;
+
+          if (!swipeLockedAxis && (Math.abs(dx) > 6 || Math.abs(dy) > 6)) {
+            swipeLockedAxis = Math.abs(dx) >= Math.abs(dy) ? "x" : "y";
+          }
+
+          if (swipeLockedAxis === "x") {
+            e.preventDefault();
+            currentSwipeDx = dx;
+            const atEdge =
+              (currentIndex === 0 && dx > 0) ||
+              (currentIndex === currentPhotos.length - 1 && dx < 0);
+            const effectiveDx = atEdge ? dx * 0.3 : dx;
+            trackEl.classList.add("is-dragging");
+            trackEl.style.transform = `translate3d(calc(${-currentIndex * 100}% + ${effectiveDx}px), 0, 0)`;
+          }
+        }
+      },
+      { passive: false }
+    );
+
+    viewportEl.addEventListener("touchend", (e) => {
+      if (!modal.classList.contains("open")) return;
+      lastTouchTime = Date.now();
+
+      if (touchMode === "pinch") {
+        if (e.touches.length < 2) {
+          const img = getActiveImage();
+          if (img) img.classList.remove("is-panning");
+          if (scale < 1.08) resetZoom(true);
+          touchMode = null;
+        }
+        return;
+      }
+
+      if (touchMode === "pan") {
+        const img = getActiveImage();
+        if (img) img.classList.remove("is-panning");
+        const moved = Math.hypot(
+          (e.changedTouches[0] ? e.changedTouches[0].clientX : touchStartX) - touchStartX,
+          (e.changedTouches[0] ? e.changedTouches[0].clientY : touchStartY) - touchStartY
+        );
+        if (moved < 10 && e.changedTouches[0]) {
+          handleTap(e.changedTouches[0], e.target);
+        }
+        touchMode = null;
+        return;
+      }
+
+      if (touchMode === "swipe") {
+        trackEl.classList.remove("is-dragging");
+        const elapsed = Math.max(1, Date.now() - touchStartTime);
+        const vpW = viewportEl.clientWidth || window.innerWidth;
+        const threshold = Math.min(vpW * 0.18, 60);
+        const velocity = Math.abs(currentSwipeDx) / elapsed;
+
+        if (swipeLockedAxis === "x" && (Math.abs(currentSwipeDx) > threshold || (Math.abs(currentSwipeDx) > 25 && velocity > 0.35))) {
+          if (currentSwipeDx < 0 && currentIndex < currentPhotos.length - 1) {
+            goToSlide(currentIndex + 1, true);
+          } else if (currentSwipeDx > 0 && currentIndex > 0) {
+            goToSlide(currentIndex - 1, true);
+          } else {
+            goToSlide(currentIndex, true);
+          }
+        } else {
+          goToSlide(currentIndex, true);
+          if (!swipeLockedAxis && e.changedTouches[0]) {
+            handleTap(e.changedTouches[0], e.target);
+          }
+        }
+        touchMode = null;
+        swipeLockedAxis = null;
+        currentSwipeDx = 0;
+      }
+    });
+
+    viewportEl.addEventListener("touchcancel", () => {
+      trackEl.classList.remove("is-dragging");
+      const img = getActiveImage();
+      if (img) img.classList.remove("is-panning");
+      if (touchMode === "swipe") {
+        goToSlide(currentIndex, true);
+      }
+      touchMode = null;
+      swipeLockedAxis = null;
+      currentSwipeDx = 0;
+    });
+  }
+
+  function handleTap(touch, target) {
+    const now = Date.now();
+    const dist = Math.hypot(touch.clientX - lastTapX, touch.clientY - lastTapY);
+    if (now - lastTapTime < 300 && dist < 32 && target && target.tagName === "IMG") {
+      toggleZoomAt(touch.clientX, touch.clientY);
+      lastTapTime = 0;
+    } else {
+      lastTapTime = now;
+      lastTapX = touch.clientX;
+      lastTapY = touch.clientY;
+    }
+  }
+
+  // Desktop mouse pan (when zoomed) + click to toggle zoom / click backdrop to close
+  let mouseDown = false;
+  let mouseMoved = false;
+  let mouseDownX = 0;
+  let mouseDownY = 0;
+  let mousePanStartX = 0;
+  let mousePanStartY = 0;
+  let mouseDownTarget = null;
+
+  if (viewportEl) {
+    viewportEl.addEventListener("mousedown", (e) => {
+      if (e.button !== 0 || Date.now() - lastTouchTime < 500) return;
+      if (!modal.classList.contains("open") || currentPhotos.length === 0) return;
+      mouseDown = true;
+      mouseMoved = false;
+      mouseDownX = e.clientX;
+      mouseDownY = e.clientY;
+      mousePanStartX = panX;
+      mousePanStartY = panY;
+      mouseDownTarget = e.target;
+    });
+
+    window.addEventListener("mousemove", (e) => {
+      if (!mouseDown) return;
+      const dx = e.clientX - mouseDownX;
+      const dy = e.clientY - mouseDownY;
+      if (Math.hypot(dx, dy) > 4) {
+        mouseMoved = true;
+      }
+      if (scale > MIN_ZOOM + 0.01 && mouseMoved) {
+        applyZoom(scale, mousePanStartX + dx, mousePanStartY + dy, false);
+      }
+    });
+
+    window.addEventListener("mouseup", (e) => {
+      if (!mouseDown) return;
+      mouseDown = false;
+      const img = getActiveImage();
+      if (img) img.classList.remove("is-panning");
+
+      if (!mouseMoved && Date.now() - lastTouchTime >= 500) {
+        if (mouseDownTarget && mouseDownTarget.tagName === "IMG") {
+          toggleZoomAt(e.clientX, e.clientY);
+        } else if (
+          scale <= MIN_ZOOM + 0.01 &&
+          mouseDownTarget &&
+          mouseDownTarget.classList &&
+          mouseDownTarget.classList.contains("gallery-slide")
+        ) {
+          closeGallery();
+        }
+      }
+      mouseDownTarget = null;
+    });
+  }
+
+  // Re-clamp zoom bounds on window resize / orientation change
+  window.addEventListener("resize", () => {
+    if (!modal.classList.contains("open")) return;
+    if (scale > MIN_ZOOM) {
+      applyZoom(scale, panX, panY, false);
+    }
+  });
+
+  // Keyboard navigation on desktop
+  document.addEventListener("keydown", (e) => {
+    if (!modal.classList.contains("open")) return;
+    if (e.key === "Escape") {
+      e.preventDefault();
+      closeGallery();
+    } else if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      goPrev();
+    } else if (e.key === "ArrowRight") {
+      e.preventDefault();
+      goNext();
+    } else if (e.key === "+" || e.key === "=") {
+      e.preventDefault();
+      zoomTowardPoint(scale + ZOOM_STEP, null, null, true);
+    } else if (e.key === "-" || e.key === "_") {
+      e.preventDefault();
+      zoomTowardPoint(scale - ZOOM_STEP, null, null, true);
+    } else if (e.key === "0") {
+      e.preventDefault();
+      resetZoom(true);
+    }
+  });
+
+  // Модальное окно отзывов и ИИ-сводки
+  const revModal = document.getElementById("reviewsModal");
+  const revTitle = document.getElementById("reviewsModalTitle");
+  const revBody = document.getElementById("reviewsModalBody");
+  const revClose = document.getElementById("reviewsModalClose");
+
+  function openReviewsModal(hotelData, triggerEl) {
+    if (!revModal || !hotelData || !hotelData.reviews) return;
+    const rev = hotelData.reviews;
+    revTitle.textContent = hotelData.name || "Отзывы об отеле";
+    revBody.innerHTML = "";
+
+    const hero = document.createElement("div");
+    hero.className = "reviews-hero-score";
+    const num = document.createElement("div");
+    num.className = "reviews-hero-num";
+    num.textContent = `${rev.score} / ${Math.round(rev.max_score || 10)}`;
+    const meta = document.createElement("div");
+    meta.className = "reviews-hero-meta";
+    const lbl = document.createElement("strong");
+    lbl.textContent = rev.score_label || "Оценка гостей";
+    const cnt = document.createElement("span");
+    cnt.textContent = rev.review_count
+      ? `На основе ${Number(rev.review_count).toLocaleString("ru-RU")} отзывов`
+      : "Оценка гостей";
+    meta.appendChild(lbl);
+    meta.appendChild(cnt);
+    hero.appendChild(num);
+    hero.appendChild(meta);
+    revBody.appendChild(hero);
+
+    if (rev.subscores && Object.keys(rev.subscores).length > 0) {
+      const grid = document.createElement("div");
+      grid.className = "subscores-grid";
+      Object.entries(rev.subscores).forEach(([k, v]) => {
+        const item = document.createElement("div");
+        item.className = "subscore-item";
+        const head = document.createElement("div");
+        head.className = "subscore-head";
+        const s1 = document.createElement("span");
+        s1.textContent = k;
+        const s2 = document.createElement("strong");
+        s2.textContent = String(v);
+        head.appendChild(s1);
+        head.appendChild(s2);
+        const bar = document.createElement("div");
+        bar.className = "subscore-bar";
+        const fill = document.createElement("div");
+        fill.className = "subscore-fill";
+        fill.style.width = `${Math.min(100, Math.round((Number(v) / (rev.max_score || 10)) * 100))}%`;
+        bar.appendChild(fill);
+        item.appendChild(head);
+        item.appendChild(bar);
+        grid.appendChild(item);
+      });
+      revBody.appendChild(grid);
+    }
+
+    if (rev.ai_summary_items && rev.ai_summary_items.length > 0) {
+      const box = document.createElement("div");
+      box.className = "ai-highlights";
+      const title = document.createElement("div");
+      title.className = "ai-highlights-title";
+      title.textContent = "✨ Что нравится гостям (сводка отзывов)";
+      const ul = document.createElement("ul");
+      rev.ai_summary_items.forEach((txt) => {
+        const li = document.createElement("li");
+        li.textContent = txt;
+        ul.appendChild(li);
+      });
+      box.appendChild(title);
+      box.appendChild(ul);
+      revBody.appendChild(box);
+    }
+
+    revModal.classList.add("open");
+    lockPageScroll(triggerEl);
+  }
+
+  function closeReviewsModal() {
+    if (!revModal || !revModal.classList.contains("open")) return;
+    revModal.classList.remove("open");
+    unlockPageScroll();
+  }
+
+  document.querySelectorAll("[data-open-reviews]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const idx = Number(btn.getAttribute("data-hotel-index"));
+      const dataScript = document.getElementById(`hotel-gallery-${idx}`);
+      if (!dataScript) return;
+      try {
+        const hotelData = JSON.parse(dataScript.textContent);
+        openReviewsModal(hotelData, btn);
+      } catch (e) {
+        console.error("Failed to parse reviews data", e);
+      }
+    });
+  });
+
+  if (revClose) revClose.addEventListener("click", closeReviewsModal);
+  if (revModal) {
+    revModal.addEventListener("click", (e) => {
+      if (e.target === revModal) closeReviewsModal();
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && revModal && revModal.classList.contains("open")) {
+      closeReviewsModal();
+    }
+  });
+
+  // Модальное окно карты отеля (зум, перетаскивание, pinch-to-zoom)
+  const mapModal = document.getElementById("mapModal");
+  const mapTitle = document.getElementById("mapModalTitle");
+  const mapImg = document.getElementById("mapModalImg");
+  const mapViewport = document.getElementById("mapModalViewport");
+  const mapClose = document.getElementById("mapModalClose");
+  const mapZoomIn = document.getElementById("mapZoomIn");
+  const mapZoomOut = document.getElementById("mapZoomOut");
+  const mapZoomReset = document.getElementById("mapZoomReset");
+
+  let mapScale = 1;
+  let mapPanX = 0;
+  let mapPanY = 0;
+  const MAP_MIN_SCALE = 1;
+  const MAP_MAX_SCALE = 4;
+
+  function clampMapPan() {
+    if (!mapViewport || mapScale <= 1) {
+      mapPanX = 0;
+      mapPanY = 0;
+      return;
+    }
+    const maxX = ((mapScale - 1) * mapViewport.clientWidth) / 2;
+    const maxY = ((mapScale - 1) * mapViewport.clientHeight) / 2;
+    mapPanX = Math.max(-maxX, Math.min(maxX, mapPanX));
+    mapPanY = Math.max(-maxY, Math.min(maxY, mapPanY));
+  }
+
+  function applyMapTransform(animate) {
+    if (!mapImg) return;
+    clampMapPan();
+    mapImg.style.transition = animate ? "transform 0.16s ease-out" : "none";
+    mapImg.style.transform = `translate3d(${mapPanX}px, ${mapPanY}px, 0) scale(${mapScale})`;
+    if (mapZoomReset) {
+      mapZoomReset.textContent = `${Math.round(mapScale * 100)}%`;
+    }
+  }
+
+  function setMapZoom(nextScale, animate) {
+    mapScale = Math.max(MAP_MIN_SCALE, Math.min(MAP_MAX_SCALE, nextScale));
+    applyMapTransform(animate);
+  }
+
+  function openMapModal(hotelData, triggerEl) {
+    if (!mapModal || !mapImg || !hotelData || !hotelData.map_image_url) return;
+    mapTitle.textContent = hotelData.name || "Карта расположения";
+    mapImg.src = hotelData.map_image_url;
+    mapImg.alt = `Карта: ${hotelData.name || "отель"}`;
+    mapScale = 1;
+    mapPanX = 0;
+    mapPanY = 0;
+    applyMapTransform(false);
+    mapModal.classList.add("open");
+    mapModal.setAttribute("aria-hidden", "false");
+    lockPageScroll(triggerEl);
+  }
+
+  function closeMapModal() {
+    if (!mapModal || !mapModal.classList.contains("open")) return;
+    mapModal.classList.remove("open");
+    mapModal.setAttribute("aria-hidden", "true");
+    unlockPageScroll();
+  }
+
+  document.querySelectorAll("[data-open-map]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const idx = Number(btn.getAttribute("data-hotel-index"));
+      const dataScript = document.getElementById(`hotel-gallery-${idx}`);
+      if (!dataScript) return;
+      try {
+        const hotelData = JSON.parse(dataScript.textContent);
+        openMapModal(hotelData, btn);
+      } catch (e) {
+        console.error("Failed to parse map data", e);
+      }
+    });
+  });
+
+  if (mapClose) mapClose.addEventListener("click", closeMapModal);
+  if (mapModal) {
+    mapModal.addEventListener("click", (e) => {
+      if (e.target === mapModal) closeMapModal();
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && mapModal && mapModal.classList.contains("open")) {
+      closeMapModal();
+    }
+  });
+
+  if (mapZoomIn) mapZoomIn.addEventListener("click", () => setMapZoom(mapScale + 0.5, true));
+  if (mapZoomOut) mapZoomOut.addEventListener("click", () => setMapZoom(mapScale - 0.5, true));
+  if (mapZoomReset) mapZoomReset.addEventListener("click", () => setMapZoom(1, true));
+
+  if (mapViewport) {
+    // Колесо мыши
+    mapViewport.addEventListener(
+      "wheel",
+      (e) => {
+        if (!mapModal || !mapModal.classList.contains("open")) return;
+        e.preventDefault();
+        setMapZoom(mapScale + (e.deltaY < 0 ? 0.35 : -0.35), false);
+      },
+      { passive: false }
+    );
+
+    // Перетаскивание мышью на ПК
+    let mapMouseDown = false;
+    let mapStartX = 0;
+    let mapStartY = 0;
+    let mapInitPanX = 0;
+    let mapInitPanY = 0;
+
+    mapViewport.addEventListener("mousedown", (e) => {
+      if (mapScale <= 1) return;
+      mapMouseDown = true;
+      mapStartX = e.clientX;
+      mapStartY = e.clientY;
+      mapInitPanX = mapPanX;
+      mapInitPanY = mapPanY;
+      mapViewport.classList.add("dragging");
+    });
+    window.addEventListener("mousemove", (e) => {
+      if (!mapMouseDown) return;
+      mapPanX = mapInitPanX + (e.clientX - mapStartX);
+      mapPanY = mapInitPanY + (e.clientY - mapStartY);
+      applyMapTransform(false);
+    });
+    window.addEventListener("mouseup", () => {
+      if (!mapMouseDown) return;
+      mapMouseDown = false;
+      mapViewport.classList.remove("dragging");
+    });
+
+    // Сенсорное управление: pinch-to-zoom двумя пальцами, pan одним пальцем, двойной тап
+    let mapTouchMode = null;
+    let mapPinchDist = 0;
+    let mapPinchScale = 1;
+    let mapTouchX = 0;
+    let mapTouchY = 0;
+    let mapTouchPanX = 0;
+    let mapTouchPanY = 0;
+    let mapLastTap = 0;
+
+    function touchDist(t1, t2) {
+      return Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY);
+    }
+
+    mapViewport.addEventListener(
+      "touchstart",
+      (e) => {
+        if (e.touches.length === 2) {
+          mapTouchMode = "pinch";
+          mapPinchDist = touchDist(e.touches[0], e.touches[1]) || 1;
+          mapPinchScale = mapScale;
+        } else if (e.touches.length === 1) {
+          const now = Date.now();
+          if (now - mapLastTap < 300) {
+            setMapZoom(mapScale > 1.2 ? 1 : 2.2, true);
+            mapLastTap = 0;
+            mapTouchMode = null;
+            return;
+          }
+          mapLastTap = now;
+          if (mapScale > 1) {
+            mapTouchMode = "pan";
+            mapTouchX = e.touches[0].clientX;
+            mapTouchY = e.touches[0].clientY;
+            mapTouchPanX = mapPanX;
+            mapTouchPanY = mapPanY;
+          }
+        }
+      },
+      { passive: true }
+    );
+
+    mapViewport.addEventListener(
+      "touchmove",
+      (e) => {
+        if (mapTouchMode === "pinch" && e.touches.length === 2) {
+          e.preventDefault();
+          const dist = touchDist(e.touches[0], e.touches[1]);
+          setMapZoom(mapPinchScale * (dist / mapPinchDist), false);
+        } else if (mapTouchMode === "pan" && e.touches.length === 1) {
+          e.preventDefault();
+          mapPanX = mapTouchPanX + (e.touches[0].clientX - mapTouchX);
+          mapPanY = mapTouchPanY + (e.touches[0].clientY - mapTouchY);
+          applyMapTransform(false);
+        }
+      },
+      { passive: false }
+    );
+
+    mapViewport.addEventListener("touchend", () => {
+      mapTouchMode = null;
+    });
+  }
+})();
+</script>
+  
+</body>
+</html>
