@@ -862,6 +862,39 @@ a {
   font-weight: 500;
 }
 
+.price-block-detailed {
+  flex: 1 1 100%;
+}
+
+.price-breakdown-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 10px 12px;
+  background: var(--surface-warm, #FFF9F2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.price-breakdown-list li {
+  position: relative;
+  padding-left: 14px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.price-breakdown-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--mango-dark);
+  font-weight: 800;
+}
+
 .hotel-actions {
   display: flex;
   flex-wrap: wrap;
