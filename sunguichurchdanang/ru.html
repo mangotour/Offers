@@ -883,6 +883,33 @@ a.ver-tab:focus-visible{ outline:3px solid var(--amber); outline-offset:2px; }
   line-height:1.6;
 }
 .flight-note strong{ color:var(--ink); font-weight:700; }
+
+/* ---------- флаг и переключатель языка в подвале ---------- */
+.lang-switch span, .lang-switch a{ gap:6px; padding:0 11px; height:32px; }
+.lang-flag{
+  width:20px;
+  height:14px;
+  border-radius:3px;
+  display:block;
+  flex:0 0 auto;
+  box-shadow:0 0 0 1px rgba(0,0,0,.18);
+}
+.foot-lang{
+  position:static;
+  display:inline-flex;
+  margin-top:16px;
+  padding:4px;
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:999px;
+}
+.foot-lang span, .foot-lang a{
+  height:36px;
+  padding:0 14px;
+  font-size:.82rem;
+  letter-spacing:.01em;
+}
+
 </style>
 </head>
 <body>
@@ -890,8 +917,8 @@ a.ver-tab:focus-visible{ outline:3px solid var(--amber); outline-offset:2px; }
 <header class="hero">
   <img class="hero-img" src="hero.jpg" alt="Вид с высоты на Золотой мост Бана-Хиллз, уходящий в облака на закате">
   <nav class="lang-switch" aria-label="Выбор языка">
-    <a href="index.html" hreflang="ko" lang="ko">KO</a>
-    <span class="active" aria-current="page">RU</span>
+    <a href="index.html" hreflang="ko" lang="ko"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><g transform="translate(15,10) rotate(-33.69)"><path d="M-5,0 A5,5 0 0,1 5,0 Z" fill="#CD2E3A"/><path d="M-5,0 A5,5 0 0,0 5,0 Z" fill="#0047A0"/><circle cx="-2.5" cy="0" r="2.5" fill="#CD2E3A"/><circle cx="2.5" cy="0" r="2.5" fill="#0047A0"/></g><g stroke="#000" stroke-width="0.9"><line x1="4.8" y1="3.4" x2="7.8" y2="5.4"/><line x1="4.0" y1="4.6" x2="7.0" y2="6.6"/><line x1="3.2" y1="5.8" x2="6.2" y2="7.8"/><line x1="22.2" y1="5.4" x2="25.2" y2="3.4"/><line x1="23.0" y1="6.6" x2="26.0" y2="4.6"/><line x1="23.8" y1="7.8" x2="26.8" y2="5.8"/><line x1="3.2" y1="14.2" x2="6.2" y2="12.2"/><line x1="4.0" y1="15.4" x2="7.0" y2="13.4"/><line x1="4.8" y1="16.6" x2="7.8" y2="14.6"/><line x1="22.2" y1="14.6" x2="25.2" y2="16.6"/><line x1="23.0" y1="13.4" x2="26.0" y2="15.4"/><line x1="23.8" y1="12.2" x2="26.8" y2="14.2"/></g></svg>한국어</a>
+    <span class="active" aria-current="page"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.67" y="0" fill="#fff"/><rect width="30" height="6.67" y="6.67" fill="#0039A6"/><rect width="30" height="6.67" y="13.33" fill="#D52B1E"/></svg>Русский</span>
   </nav>
   <div class="hero-inner">
     <p class="hero-kicker">Выезд служителей церкви Сунъи (Инчхон)</p>
@@ -1425,6 +1452,10 @@ a.ver-tab:focus-visible{ outline:3px solid var(--amber); outline-offset:2px; }
   <div class="foot-inner">
     <p class="foot-title">Дананг · Хойан 3 ночи / 5 дней</p>
     <p class="foot-sub">Выезд служителей церкви Сунъи (Инчхон) · 11.04 (вс) – 15.04.2027 (чт) · 30 чел.</p>
+    <nav class="lang-switch foot-lang" aria-label="Выбор языка">
+      <a href="index.html" hreflang="ko" lang="ko"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><g transform="translate(15,10) rotate(-33.69)"><path d="M-5,0 A5,5 0 0,1 5,0 Z" fill="#CD2E3A"/><path d="M-5,0 A5,5 0 0,0 5,0 Z" fill="#0047A0"/><circle cx="-2.5" cy="0" r="2.5" fill="#CD2E3A"/><circle cx="2.5" cy="0" r="2.5" fill="#0047A0"/></g><g stroke="#000" stroke-width="0.9"><line x1="4.8" y1="3.4" x2="7.8" y2="5.4"/><line x1="4.0" y1="4.6" x2="7.0" y2="6.6"/><line x1="3.2" y1="5.8" x2="6.2" y2="7.8"/><line x1="22.2" y1="5.4" x2="25.2" y2="3.4"/><line x1="23.0" y1="6.6" x2="26.0" y2="4.6"/><line x1="23.8" y1="7.8" x2="26.8" y2="5.8"/><line x1="3.2" y1="14.2" x2="6.2" y2="12.2"/><line x1="4.0" y1="15.4" x2="7.0" y2="13.4"/><line x1="4.8" y1="16.6" x2="7.8" y2="14.6"/><line x1="22.2" y1="14.6" x2="25.2" y2="16.6"/><line x1="23.0" y1="13.4" x2="26.0" y2="15.4"/><line x1="23.8" y1="12.2" x2="26.8" y2="14.2"/></g></svg>한국어</a>
+      <span class="active" aria-current="page"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.67" y="0" fill="#fff"/><rect width="30" height="6.67" y="6.67" fill="#0039A6"/><rect width="30" height="6.67" y="13.33" fill="#D52B1E"/></svg>Русский</span>
+    </nav>
     <details class="credits">
       <summary>Источники фотографий и лицензии</summary>
       <ul>
