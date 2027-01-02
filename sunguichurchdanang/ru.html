@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="ru" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Дананг · Хойан 3 ночи / 5 дней</title>
+<!-- Шрифт: Barlow Condensed (© Jeremy Tribby, SIL OFL 1.1) — только для латинских кодов и времени рейсов. Кириллица набрана системными шрифтами. -->
+<style>
+/* ------------------------------------------------------------------
+   Этот файл — русская версия страницы (index.html — корейская).
+   Тот же дизайн: кремовая бумага туристического журнала, бирюзовые
+   чернила моря, янтарные акценты фонарей; тёмная тема — тот же журнал
+   при свете фонарей.
+   Шрифты: текст и заголовки — системные (кириллица), время и коды
+   рейсов — Barlow Condensed.
+------------------------------------------------------------------ */
+:root{
+  --sans:system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  --serif:ui-serif, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, "Noto Serif", "Times New Roman", serif;
+  --paper:#F7F0E3;
+  --card:#FFFDF7;
+  --ink:#1D2B2B;
+  --ink-2:#3F5150;
+  --muted:#5A6964;
+  --line:rgba(29,43,43,.14);
+  --line-soft:rgba(29,43,43,.08);
+  --sea:#0E6068;
+  --sea-deep:#0B4046;
+  --sea-wash:#E2EFEA;
+  --amber:#C97C1E;
+  --amber-text:#8C5405;
+  --amber-wash:#FAEED6;
+  --board-bg:#0B4046;
+  --board-ink:#F8F3E7;
+  --board-muted:rgba(248,243,231,.74);
+  --board-line:rgba(248,243,231,.18);
+  --gold:#F3C271;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#0D1A1C;
+    --card:#15272A;
+    --ink:#F2EEE3;
+    --ink-2:#CBD6D2;
+    --muted:#95A6A2;
+    --line:rgba(255,255,255,.15);
+    --line-soft:rgba(255,255,255,.08);
+    --sea:#7ED4CB;
+    --sea-deep:#0B3237;
+    --sea-wash:rgba(126,212,203,.12);
+    --amber:#F0B55C;
+    --amber-text:#F0B55C;
+    --amber-wash:rgba(240,181,92,.13);
+    --board-bg:#123A3F;
+    --board-ink:#F5F0E4;
+    --board-muted:rgba(245,240,228,.72);
+    --board-line:rgba(245,240,228,.17);
+    --gold:#F6C97E;
+  }
+}
+@font-face{
+  font-family:"Barlow Condensed";
+  src:url("barlowcondensed-regular-subset.woff") format("woff");
+  font-weight:400;
+  font-style:normal;
+  font-display:swap;
+}
+@font-face{
+  font-family:"Barlow Condensed";
+  src:url("barlowcondensed-semibold-subset.woff") format("woff");
+  font-weight:500 700;
+  font-style:normal;
+  font-display:swap;
+}
+*{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.62;
+  letter-spacing:-0.005em;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+img{ display:block; max-width:100%; }
+figure{ margin:0; }
+.latin{ font-family:"Barlow Condensed", var(--sans); letter-spacing:.03em; }
+.display{ font-family:var(--serif); }
+
+/* ---------- обложка ---------- */
+.hero{
+  position:relative;
+  display:flex;
+  align-items:flex-end;
+  min-height:540px;
+  height:82vh;
+  height:82svh;
+  max-height:760px;
+  overflow:hidden;
+  isolation:isolate;
+}
+.hero-img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:60% 42%;
+  z-index:-2;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:
+    linear-gradient(180deg, rgba(7,24,26,.40) 0%, rgba(7,24,26,.05) 26%, rgba(7,24,26,.26) 54%, rgba(7,24,26,.92) 94%),
+    linear-gradient(90deg, rgba(6,22,25,.68) 0%, rgba(6,22,25,.34) 40%, rgba(6,22,25,0) 68%);
+}
+.hero-inner{
+  width:100%;
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px 18px 30px;
+  color:#FFFFFF;
+}
+.hero-kicker{
+  margin:0 0 12px;
+  font-size:.95rem;
+  font-weight:600;
+  letter-spacing:.02em;
+  color:rgba(255,255,255,.92);
+}
+.hero-title{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:clamp(2.1rem, 8vw, 4.1rem);
+  line-height:1.14;
+  letter-spacing:-0.02em;
+  text-wrap:balance;
+  text-shadow:0 2px 22px rgba(4,18,20,.35);
+}
+.hero-days{ color:var(--gold); }
+.hero-sub{
+  margin:14px 0 0;
+  font-size:clamp(.95rem, 2.6vw, 1.12rem);
+  font-weight:500;
+  color:rgba(255,255,255,.94);
+  text-shadow:0 1px 12px rgba(4,18,20,.4);
+}
+.hero-chips{
+  list-style:none;
+  margin:18px 0 0;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.hero-chips li{
+  font-size:.82rem;
+  font-weight:600;
+  padding:6px 12px;
+  border-radius:999px;
+  background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+}
+
+/* ---------- переключатель языка ---------- */
+.lang-switch{
+  position:absolute;
+  top:calc(env(safe-area-inset-top, 0px) + 14px);
+  right:18px;
+  z-index:5;
+  display:flex;
+  align-items:center;
+  gap:2px;
+  padding:3px;
+  border-radius:999px;
+  background:rgba(7,24,26,.62);
+  border:1px solid rgba(255,255,255,.45);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  box-shadow:0 2px 12px rgba(4,18,20,.28);
+  font-family:var(--sans);
+  font-size:.8rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  line-height:1;
+}
+.lang-switch span, .lang-switch a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:40px;
+  height:30px;
+  padding:0 11px;
+  border-radius:999px;
+  color:#FFFFFF;
+  text-decoration:none;
+}
+.lang-switch a:hover, .lang-switch a:focus-visible{ background:rgba(255,255,255,.18); }
+.lang-switch .active{ background:#FFFFFF; color:#0B4046; }
+
+/* ---------- каркас текста ---------- */
+.wrap{
+  width:100%;
+  max-width:1080px;
+  margin:0 auto;
+  padding:0 18px;
+}
+.lede{
+  margin:30px 0 0;
+  font-family:var(--serif);
+  font-weight:500;
+  font-size:clamp(1.14rem, 3.4vw, 1.45rem);
+  line-height:1.62;
+  letter-spacing:-0.01em;
+  color:var(--ink);
+  text-wrap:balance;
+}
+.block{ margin-top:46px; }
+.sec-head{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:4px 14px;
+  margin:0 0 18px;
+}
+.sec-title{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:clamp(1.5rem, 4.2vw, 2rem);
+  line-height:1.3;
+  letter-spacing:-0.02em;
+}
+.sec-note{
+  margin:0;
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+/* ---------- билеты ---------- */
+.flights{ display:grid; gap:12px; }
+.ticket{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:18px 20px 18px;
+}
+.ticket-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+.ticket-dir{
+  font-weight:700;
+  font-size:.98rem;
+  color:var(--sea);
+}
+.ticket-flight{
+  font-family:"Barlow Condensed", var(--sans);
+  font-size:1rem;
+  font-weight:600;
+  letter-spacing:.08em;
+  color:var(--muted);
+  text-transform:uppercase;
+}
+.ticket-route{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr);
+  align-items:end;
+  gap:6px;
+  margin-top:16px;
+}
+.port{ display:grid; gap:1px; min-width:0; }
+.port.end{ text-align:right; }
+.port-code{
+  font-family:"Barlow Condensed", var(--sans);
+  font-size:2.15rem;
+  font-weight:600;
+  line-height:1;
+  letter-spacing:.02em;
+}
+.port-city{
+  font-size:.86rem;
+  font-weight:600;
+  color:var(--muted);
+  margin-top:3px;
+}
+.port-time{
+  font-family:"Barlow Condensed", var(--sans);
+  font-size:1.95rem;
+  font-weight:600;
+  line-height:1.15;
+  font-variant-numeric:tabular-nums;
+  margin-top:6px;
+}
+.ticket-arrow{
+  width:54px;
+  height:22px;
+  color:var(--sea);
+  align-self:end;
+  margin-bottom:6px;
+}
+.ticket-date{
+  margin:14px 0 0;
+  padding-top:12px;
+  border-top:1px dashed var(--line);
+  font-size:.9rem;
+  font-weight:600;
+  color:var(--ink-2);
+}
+.ticket-note{
+  margin:8px 0 0;
+  font-size:.83rem;
+  color:var(--muted);
+  line-height:1.5;
+}
+
+/* ---------- отель · транспорт ---------- */
+.info-grid{ display:grid; gap:12px; margin-top:12px; }
+.info-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:20px;
+  min-width:0;
+}
+.info-label{
+  margin:0 0 6px;
+  font-size:.82rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  color:var(--sea);
+}
+.info-name{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:1.36rem;
+  line-height:1.35;
+  letter-spacing:-0.02em;
+}
+.info-en{
+  margin:3px 0 0;
+  font-size:.88rem;
+  color:var(--muted);
+}
+.facts{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px 18px;
+  margin:16px 0 0;
+}
+.facts div{ min-width:0; }
+.facts dt{
+  font-size:.78rem;
+  color:var(--muted);
+  font-weight:500;
+}
+.facts dd{
+  margin:2px 0 0;
+  font-size:.96rem;
+  font-weight:600;
+  line-height:1.45;
+}
+.info-desc{
+  margin:14px 0 0;
+  font-size:.93rem;
+  color:var(--ink-2);
+}
+
+/* ---------- программа ---------- */
+.day{
+  margin-top:36px;
+  padding-top:30px;
+  border-top:1px solid var(--line);
+}
+.day:first-of-type{ margin-top:8px; padding-top:0; border-top:0; }
+.day-head{ display:grid; gap:6px; }
+.day-date{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:clamp(2.4rem, 10vw, 3.3rem);
+  line-height:1;
+  letter-spacing:-0.03em;
+  color:var(--sea);
+}
+.day-date small{
+  font-family:var(--sans);
+  font-size:.4em;
+  font-weight:700;
+  letter-spacing:0;
+  color:var(--muted);
+  margin-left:7px;
+  vertical-align:middle;
+}
+.day-label{
+  margin:0;
+  font-size:.88rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  color:var(--amber-text);
+}
+.day-title{
+  margin:3px 0 0;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:clamp(1.5rem, 4.8vw, 2.15rem);
+  line-height:1.32;
+  letter-spacing:-0.02em;
+  text-wrap:balance;
+}
+.day-intro{
+  margin:10px 0 0;
+  color:var(--ink-2);
+  font-size:.97rem;
+  max-width:44em;
+}
+
+.stop{
+  display:grid;
+  gap:12px;
+  margin-top:24px;
+}
+.photo-col{ display:grid; gap:12px; min-width:0; }
+.duo{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+@media (max-width:560px){
+  .duo.stack{ grid-template-columns:1fr; }
+}
+.ph{
+  border-radius:18px;
+  overflow:hidden;
+  background:var(--sea-wash);
+}
+.ph img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.r43{ aspect-ratio:4/3; }
+.r32{ aspect-ratio:3/2; }
+.r21{ aspect-ratio:2/1; }
+.r169{ aspect-ratio:16/9; }
+.r45{ aspect-ratio:4/5; }
+.r34{ aspect-ratio:3/4; }
+figure.photo figcaption{
+  margin-top:8px;
+  padding:0 2px;
+  font-size:.82rem;
+  line-height:1.45;
+  color:var(--muted);
+}
+.stop-body{ min-width:0; }
+.stop-tag{
+  margin:0 0 5px;
+  font-size:.82rem;
+  font-weight:700;
+  letter-spacing:.03em;
+  color:var(--sea);
+}
+.stop-name{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:clamp(1.26rem, 4vw, 1.62rem);
+  line-height:1.35;
+  letter-spacing:-0.02em;
+  text-wrap:balance;
+}
+.stop-sub{
+  margin:4px 0 0;
+  font-size:.84rem;
+  color:var(--muted);
+  letter-spacing:.01em;
+}
+.stop-desc{
+  margin:10px 0 0;
+  color:var(--ink-2);
+  font-size:.96rem;
+}
+
+/* строка еды */
+.meal{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-top:20px;
+  padding:13px 16px;
+  border-radius:16px;
+  background:var(--amber-wash);
+}
+.meal-kind{
+  flex:none;
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  color:var(--amber-text);
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:3px 11px;
+}
+.meal-name{
+  margin:0;
+  font-weight:600;
+  font-size:.96rem;
+  line-height:1.45;
+}
+.meal-sub{
+  display:block;
+  margin-top:2px;
+  font-size:.84rem;
+  font-weight:500;
+  color:var(--amber-text);
+}
+
+/* строка без фото (переезд · вылет) */
+.plain{
+  margin-top:22px;
+  padding:16px 18px;
+  border-radius:18px;
+  background:var(--sea-wash);
+  display:grid;
+  gap:4px;
+}
+.plain-title{
+  margin:0;
+  font-weight:700;
+  font-size:1rem;
+  color:var(--sea);
+}
+.plain-line{
+  margin:0;
+  font-size:.95rem;
+  font-weight:500;
+  color:var(--ink);
+}
+.plain-line .t{
+  font-family:"Barlow Condensed", var(--sans);
+  font-size:1.3rem;
+  font-weight:600;
+  letter-spacing:.02em;
+  vertical-align:-1px;
+}
+.plain-desc{
+  margin:4px 0 0;
+  font-size:.92rem;
+  color:var(--ink-2);
+}
+
+/* ---------- питание ---------- */
+.board{
+  background:var(--board-bg);
+  color:var(--board-ink);
+  border-radius:26px;
+  padding:26px 20px 24px;
+}
+.board .sec-title{ color:var(--board-ink); }
+.board-top{ margin-bottom:18px; }
+.board-sub{
+  margin:6px 0 0;
+  color:var(--board-muted);
+  font-size:.93rem;
+}
+.menu-grid{ display:grid; gap:18px; }
+.menu-day h3{
+  margin:0 0 10px;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:1.24rem;
+  letter-spacing:-0.01em;
+  color:var(--gold);
+}
+.menu-day h3 small{
+  font-family:var(--sans);
+  font-size:.68em;
+  font-weight:600;
+  color:var(--board-muted);
+  margin-left:5px;
+}
+.menu-day dl{ margin:0; display:grid; gap:8px; }
+.menu-day dl div{
+  display:grid;
+  grid-template-columns:64px minmax(0,1fr);
+  gap:10px;
+  align-items:baseline;
+}
+.menu-day dt{
+  font-size:.78rem;
+  font-weight:600;
+  color:var(--board-muted);
+  letter-spacing:.02em;
+}
+.menu-day dd{
+  margin:0;
+  font-size:.94rem;
+  font-weight:600;
+  line-height:1.45;
+}
+.menu-day dd .per{
+  font-weight:500;
+  color:var(--board-muted);
+  font-size:.86em;
+  margin-left:0;
+}
+.board-note{
+  margin:20px 0 0;
+  padding-top:14px;
+  border-top:1px solid var(--board-line);
+  font-size:.86rem;
+  color:var(--board-muted);
+  line-height:1.6;
+}
+
+/* ---------- включено · не включено ---------- */
+.inout{ display:grid; gap:12px; }
+.inout-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:22px 20px;
+  min-width:0;
+}
+.inout-card .sec-title{ font-size:clamp(1.3rem, 3.8vw, 1.6rem); margin-bottom:14px; }
+.check-list, .plain-list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:grid;
+  gap:10px;
+}
+.check-list li{
+  display:grid;
+  grid-template-columns:20px minmax(0,1fr);
+  gap:10px;
+  align-items:start;
+  font-size:.95rem;
+  line-height:1.5;
+}
+.check-list svg{
+  width:20px;
+  height:20px;
+  margin-top:2px;
+  color:var(--sea);
+}
+.check-list .sub{
+  display:block;
+  color:var(--muted);
+  font-size:.86rem;
+  margin-top:2px;
+}
+.plain-list li{
+  display:grid;
+  grid-template-columns:20px minmax(0,1fr);
+  gap:10px;
+  align-items:start;
+  font-size:.95rem;
+  line-height:1.5;
+}
+.plain-list li::before{
+  content:"";
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:var(--muted);
+  margin:9px 0 0 7px;
+}
+.exc-note{
+  margin:14px 0 0;
+  font-size:.86rem;
+  color:var(--muted);
+  line-height:1.55;
+}
+
+/* ---------- подвал ---------- */
+.foot{
+  margin-top:52px;
+  padding:30px 18px calc(38px + env(safe-area-inset-bottom));
+  background:var(--sea-deep);
+  color:var(--board-ink);
+}
+.foot-inner{ max-width:1016px; margin:0 auto; }
+.foot-title{
+  margin:0;
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:1.3rem;
+  letter-spacing:-0.01em;
+}
+.foot-sub{
+  margin:6px 0 0;
+  font-size:.88rem;
+  color:var(--board-muted);
+}
+.credits{ margin-top:18px; }
+.credits summary{
+  cursor:pointer;
+  font-size:.82rem;
+  color:var(--board-muted);
+  min-height:44px;
+  display:flex;
+  align-items:center;
+  width:fit-content;
+  list-style:none;
+}
+.credits summary::-webkit-details-marker{ display:none; }
+.credits summary::after{
+  content:"+";
+  margin-left:8px;
+  font-size:1rem;
+  line-height:1;
+}
+.credits[open] summary::after{ content:"−"; }
+.credits ul{
+  list-style:none;
+  margin:2px 0 0;
+  padding:0;
+  display:grid;
+  gap:5px;
+  font-size:.78rem;
+  line-height:1.5;
+  color:var(--board-muted);
+}
+
+/* ---------- широкий экран ---------- */
+@media (min-width:820px){
+  .hero{ height:72vh; height:72svh; min-height:580px; max-height:720px; }
+  .hero-img{ object-position:50% 46%; }
+  .hero-inner{ padding:32px 32px 46px; }
+  .wrap{ padding:0 32px; }
+  .lede{ margin-top:40px; }
+  .block{ margin-top:64px; }
+  .flights{ grid-template-columns:1fr 1fr; }
+  .info-grid{ grid-template-columns:1.35fr 1fr; }
+
+  .day{ margin-top:52px; padding-top:40px; }
+  .day-head{
+    grid-template-columns:auto minmax(0,1fr);
+    align-items:center;
+    gap:6px 28px;
+  }
+  .day-date{ font-size:3.4rem; }
+  .day-intro{ font-size:1rem; }
+
+  .stop{
+    grid-template-columns:minmax(0, 7fr) minmax(0, 5fr);
+    gap:30px;
+    align-items:center;
+    margin-top:30px;
+  }
+  .stop.narrow{ grid-template-columns:minmax(0, 320px) minmax(0, 1fr); }
+  .stop.narrow .photo{ width:100%; }
+  .meal{ margin-top:26px; }
+  .plain{ margin-top:28px; }
+
+  .menu-grid{ grid-template-columns:repeat(3, 1fr); gap:0; }
+  .menu-day{ padding:0 22px; }
+  .menu-day:first-child{ padding-left:0; }
+  .menu-day:last-child{ padding-right:0; }
+  .menu-day + .menu-day{ border-left:1px solid var(--board-line); }
+  .board{ padding:34px 30px 30px; }
+
+  .inout{ grid-template-columns:1.45fr 1fr; }
+  .inout-card{ padding:26px; }
+  .foot{ padding:40px 32px calc(48px + env(safe-area-inset-bottom)); }
+  .lang-switch{ top:calc(env(safe-area-inset-top, 0px) + 18px); right:max(32px, calc((100vw - 1080px) / 2 + 32px)); }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero-img" src="hero.jpg" alt="Вид с высоты на Золотой мост Бана-Хиллз, уходящий в облака на закате">
+  <nav class="lang-switch" aria-label="Выбор языка">
+    <a href="index.html" hreflang="ko" lang="ko">KO</a>
+    <span class="active" aria-current="page">RU</span>
+  </nav>
+  <div class="hero-inner">
+    <p class="hero-kicker">Выезд служителей церкви Сунъи (Инчхон)</p>
+    <h1 class="hero-title">Дананг · Хойан <span class="hero-days">3 ночи / 5 дней</span></h1>
+    <p class="hero-sub">11.04 (вс) – 15.04.2027 (чт) · 30 чел. · 850 000 ₩ / чел.</p>
+    <ul class="hero-chips">
+      <li>850 000 ₩ / чел.</li>
+      <li>15 номеров</li>
+      <li>Автобус на 45 мест</li>
+      <li>Отель 5★</li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="lede">Лазурный пляж Микхе, Золотой мост над облаками и вечерний Хойан, где огни фонарей расплываются по воде. Пять дней путешествия — с фотографиями каждой остановки.</p>
+
+  <!-- ===== обзор поездки ===== -->
+  <section class="block" aria-labelledby="sec-overview">
+    <div class="sec-head">
+      <h2 class="sec-title" id="sec-overview">Обзор поездки</h2>
+    </div>
+
+    <div class="flights">
+      <article class="ticket">
+        <div class="ticket-top">
+          <span class="ticket-dir">Туда</span>
+          <span class="ticket-flight">Parata Air · WE201</span>
+        </div>
+        <div class="ticket-route">
+          <div class="port">
+            <span class="port-code">ICN</span>
+            <span class="port-city">Инчхон</span>
+            <span class="port-time">20:40</span>
+          </div>
+          <svg class="ticket-arrow" viewBox="0 0 64 24" aria-hidden="true">
+            <path d="M2 12h50" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 4" stroke-linecap="round"/>
+            <path d="M47 6l10 6-10 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="port end">
+            <span class="port-code">DAD</span>
+            <span class="port-city">Дананг</span>
+            <span class="port-time">23:20</span>
+          </div>
+        </div>
+        <p class="ticket-date">Вылет 11 апреля 2027 г. (вс)</p>
+      </article>
+
+      <article class="ticket">
+        <div class="ticket-top">
+          <span class="ticket-dir">Обратно</span>
+          <span class="ticket-flight">Parata Air · WE202</span>
+        </div>
+        <div class="ticket-route">
+          <div class="port">
+            <span class="port-code">DAD</span>
+            <span class="port-city">Дананг</span>
+            <span class="port-time">00:50</span>
+          </div>
+          <svg class="ticket-arrow" viewBox="0 0 64 24" aria-hidden="true">
+            <path d="M2 12h50" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 4" stroke-linecap="round"/>
+            <path d="M47 6l10 6-10 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="port end">
+            <span class="port-code">ICN</span>
+            <span class="port-city">Инчхон</span>
+            <span class="port-time">07:15</span>
+          </div>
+        </div>
+        <p class="ticket-date">Вылет 15 апреля 2027 г. (чт)</p>
+        <p class="ticket-note">Вечером 14 апреля (ср) программа заканчивается, группа выезжает в аэропорт и вылетает в 00:50 15 апреля (чт), сразу после полуночи.</p>
+      </article>
+    </div>
+    <p class="board-note" style="margin-top:12px;">※ Рейсы могут быть заменены на рейсы других авиакомпаний в близкое время. · Ориентировочная стоимость <strong>850 000 ₩ / чел.</strong> (при 30 чел.)</p>
+
+    <div class="info-grid">
+      <article class="info-card">
+        <p class="info-label">Отель</p>
+        <h3 class="info-name">The Nalod Da Nang</h3>
+        <p class="info-en">Дананг, Вьетнам</p>
+        <dl class="facts">
+          <div><dt>Категория</dt><dd>5★</dd></div>
+          <div><dt>Номер</dt><dd>Deluxe City View Twin</dd></div>
+          <div><dt>Площадь</dt><dd>38 м²</dd></div>
+          <div><dt>Номеров</dt><dd>15 номеров</dd></div>
+          <div><dt>Питание</dt><dd>Завтраки включены</dd></div>
+          <div><dt>Проживание</dt><dd>3 ночи</dd></div>
+        </dl>
+        <p class="info-desc">Три ночи в пятизвёздочном отеле недалеко от пляжа Микхе.</p>
+      </article>
+
+      <article class="info-card">
+        <p class="info-label">Транспорт</p>
+        <h3 class="info-name">Большой автобус на 45 мест</h3>
+        <p class="info-en">Только для группы, на всю программу</p>
+        <dl class="facts">
+          <div><dt>Группа</dt><dd>30 чел.</dd></div>
+          <div><dt>Период</dt><dd>На всю программу</dd></div>
+        </dl>
+        <p class="info-desc">От прибытия в аэропорт и до вылета домой группу возит отдельный автобус.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== программа ===== -->
+  <section class="block" aria-labelledby="sec-days">
+    <div class="sec-head">
+      <h2 class="sec-title" id="sec-days">Программа</h2>
+      <p class="sec-note">Из времени указано только время вылета и прилёта рейсов.</p>
+    </div>
+
+    <!-- 4/11 -->
+    <section class="day" aria-labelledby="day-0411">
+      <header class="day-head">
+        <p class="day-date">4.11<small>вс</small></p>
+        <div>
+          <p class="day-label">1-й день · вылет и прибытие</p>
+          <h3 class="day-title" id="day-0411">Ночной перелёт в Дананг</h3>
+        </div>
+      </header>
+      <p class="day-intro">Вылетаем из Инчхона и прилетаем в международный аэропорт Дананга. Отдельный автобус везёт группу в отель: заселение и спокойный отдых в первую ночь.</p>
+
+      <div class="plain">
+        <p class="plain-title">Вылет из Инчхона → прибытие в аэропорт Дананга</p>
+        <p class="plain-line">Международный аэропорт Инчхон, вылет <span class="t">20:40</span> · аэропорт Дананга, прилёт <span class="t">23:20</span> · <span class="latin">Parata Air WE201</span></p>
+      </div>
+
+      <div class="stop">
+        <div class="photo-col">
+          <div class="duo stack">
+            <figure class="photo">
+              <div class="ph r32"><img src="hotel.jpg" alt="Внешний вид отеля The Nalod Da Nang" loading="lazy"></div>
+              <figcaption>The Nalod Da Nang</figcaption>
+            </figure>
+            <figure class="photo">
+              <div class="ph r32"><img src="hotel_room.jpg" alt="Номер Deluxe City View Twin в отеле The Nalod Da Nang: две кровати и окно с видом на город" loading="lazy"></div>
+              <figcaption>Deluxe City View Twin (38 м²)</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="stop-body">
+          <p class="stop-tag">Прибытие · заселение</p>
+          <h4 class="stop-name">The Nalod Da Nang</h4>
+          <p class="stop-sub">The Nalod Da Nang · 5★</p>
+          <p class="stop-desc">Из аэропорта на отдельном автобусе приезжаем в отель и заселяемся. Три ночи в пятизвёздочном отеле с завтраком.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4/12 -->
+    <section class="day" aria-labelledby="day-0412">
+      <header class="day-head">
+        <p class="day-date">4.12<small>пн</small></p>
+        <div>
+          <p class="day-label">2-й день</p>
+          <h3 class="day-title" id="day-0412">Утро на Микхе, вечер в Хойане</h3>
+        </div>
+      </header>
+      <p class="day-intro">Утром свободно гуляем по пляжу Микхе, днём едем к Мраморным горам и в кокосовую рощу, а вечером — в Хойан, где зажигаются фонари.</p>
+
+      <div class="stop">
+        <figure class="photo">
+          <div class="ph r169"><img src="mykhe.jpg" alt="Пляж Микхе: пальмы и белый песок вдоль берега" loading="lazy"></div>
+          <figcaption>Пляж Микхе (My Khe Beach)</figcaption>
+        </figure>
+        <div class="stop-body">
+          <p class="stop-tag">Утро · свободное время</p>
+          <h4 class="stop-name">Пляж Микхе</h4>
+          <p class="stop-sub">My Khe Beach</p>
+          <p class="stop-desc">Главный пляж Дананга с белым песком — свободное утро на берегу моря.</p>
+        </div>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">Обед</span>
+        <p class="meal-name">Корейская кухня (самгёпсаль, чеюк поккым)</p>
+      </div>
+
+      <div class="stop">
+        <figure class="photo">
+          <div class="ph r32"><img src="marble.jpg" alt="Зелёные вершины Мраморных гор" loading="lazy"></div>
+          <figcaption>Мраморные горы (Marble Mountains)</figcaption>
+        </figure>
+        <div class="stop-body">
+          <p class="stop-tag">День</p>
+          <h4 class="stop-name">Мраморные горы</h4>
+          <p class="stop-sub">Marble Mountains · Ngũ Hành Sơn</p>
+          <p class="stop-desc">Гора из пяти мраморных вершин. Осматриваем храмы в пещерах и смотровые площадки.</p>
+        </div>
+      </div>
+
+      <div class="stop">
+        <figure class="photo">
+          <div class="ph r43"><img src="basket.jpg" alt="Прогулка на круглой лодке-корзине по протокам среди кокосовых пальм" loading="lazy"></div>
+          <figcaption>Лодки-корзины в кокосовой роще Камтхань</figcaption>
+        </figure>
+        <div class="stop-body">
+          <p class="stop-tag">День</p>
+          <h4 class="stop-name">Катание на лодках-корзинах</h4>
+          <p class="stop-sub">Cam Thanh Coconut Forest · кокосовая роща Камтхань</p>
+          <p class="stop-desc">Садимся в круглые лодки-корзины и вместе с местным гребцом плывём по протокам среди кокосовой рощи.</p>
+        </div>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">Ужин</span>
+        <p class="meal-name">Традиционный баньсео в Хойане</p>
+      </div>
+
+      <div class="stop">
+        <div class="photo-col">
+          <figure class="photo">
+            <div class="ph r169"><img src="hoian_boats.jpg" alt="Старый город Хойана на закате: река и лодки с зажжёнными фонарями" loading="lazy"></div>
+            <figcaption>Вечерние лодки с фонарями · набережная Старого города</figcaption>
+          </figure>
+          <div class="duo">
+            <figure class="photo">
+              <div class="ph r43"><img src="hoian_lanterns.jpg" alt="Улица ночного рынка Хойана: толпа под разноцветными фонарями" loading="lazy"></div>
+              <figcaption>Ночной рынок Хойана</figcaption>
+            </figure>
+            <figure class="photo">
+              <div class="ph r43"><img src="hoian_river.jpg" alt="Улица Старого города Хойана в сумерках: фонари и велорикши" loading="lazy"></div>
+              <figcaption>Улица Старого города · велорикши</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="stop-body">
+          <p class="stop-tag">Вечер</p>
+          <h4 class="stop-name">Старый город Хойана &amp; вечерние лодки с фонарями</h4>
+          <p class="stop-sub">Hoi An Old Town</p>
+          <p class="stop-desc">Неспешно гуляем по Старому городу, где зажигаются фонари, и завершаем день на реке Тхубон: спускаем на воду лодочки с фонарями-желаниями.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4/13 -->
+    <section class="day" aria-labelledby="day-0413">
+      <header class="day-head">
+        <p class="day-date">4.13<small>вт</small></p>
+        <div>
+          <p class="day-label">3-й день</p>
+          <h3 class="day-title" id="day-0413">Бана-Хиллз над облаками, Золотой мост</h3>
+        </div>
+      </header>
+      <p class="day-intro">На канатной дороге поднимаемся на Бана-Хиллз, осматриваем Золотой мост и Французскую деревню, а вечером ужинаем в Дананге.</p>
+
+      <div class="stop">
+        <div class="photo-col">
+          <figure class="photo">
+            <div class="ph r32"><img src="golden_bridge.jpg" alt="Золотой мост Бана-Хиллз, который держат две огромные руки" loading="lazy"></div>
+            <figcaption>Золотой мост (Golden Bridge)</figcaption>
+          </figure>
+          <figure class="photo">
+            <div class="ph r43"><img src="bana_clouds.jpg" alt="Замки и Золотой мост на вершине Бана-Хиллз в тумане и облаках" loading="lazy"></div>
+            <figcaption>Бана-Хиллз в облаках</figcaption>
+          </figure>
+        </div>
+        <div class="stop-body">
+          <p class="stop-tag">Утро</p>
+          <h4 class="stop-name">Бана-Хиллз · Золотой мост</h4>
+          <p class="stop-sub">Ba Na Hills · Golden Bridge</p>
+          <p class="stop-desc">Канатная дорога поднимается сквозь облака к Золотому мосту, который держат две гигантские руки. В ясный день под ногами расстилается море облаков.</p>
+        </div>
+      </div>
+
+      <div class="stop">
+        <div class="photo-col">
+          <figure class="photo">
+            <div class="ph r32"><img src="french_village.jpg" alt="Площадь Французской деревни на Бана-Хиллз, перенесённая из средневековой Франции" loading="lazy"></div>
+            <figcaption>Площадь Французской деревни</figcaption>
+          </figure>
+          <figure class="photo">
+            <div class="ph r32"><img src="french_castle.jpg" alt="Замок Французской деревни и канатная дорога в тумане" loading="lazy"></div>
+            <figcaption>Французская деревня в тумане</figcaption>
+          </figure>
+        </div>
+        <div class="stop-body">
+          <p class="stop-tag">Утро · день</p>
+          <h4 class="stop-name">Французская деревня</h4>
+          <p class="stop-sub">French Village</p>
+          <p class="stop-desc">Средневековая французская деревня, воссозданная почти в точности. Готический собор, площадь и сады — хорошее место для прогулки и фотографий.</p>
+        </div>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">Обед</span>
+        <p class="meal-name">Шведский стол на Ba Na Hills</p>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">Ужин</span>
+        <p class="meal-name">Безлимитный димсам</p>
+      </div>
+
+      <div class="plain">
+        <p class="plain-title">Возвращение в Дананг и отдых</p>
+        <p class="plain-desc">После ужина возвращаемся в отель и спокойно отдыхаем.</p>
+      </div>
+    </section>
+
+    <!-- 4/14 -->
+    <section class="day" aria-labelledby="day-0414">
+      <header class="day-head">
+        <p class="day-date">4.14<small>ср</small></p>
+        <div>
+          <p class="day-label">4-й день</p>
+          <h3 class="day-title" id="day-0414">Дневной и ночной Дананг, затем дорога домой</h3>
+        </div>
+      </header>
+      <p class="day-intro">На рынке Хан и у Розового собора знакомимся с повседневной жизнью Дананга, снимаем усталость на массаже, а вечером любуемся огнями реки Хан.</p>
+
+      <div class="stop">
+        <div class="photo-col">
+          <figure class="photo">
+            <div class="ph r169"><img src="han_market.jpg" alt="Внутри рынка Хан в Дананге: плотные ряды прилавков" loading="lazy"></div>
+            <figcaption>Внутри рынка Хан (Han Market)</figcaption>
+          </figure>
+          <figure class="photo">
+            <div class="ph r32"><img src="han_market_fabric.jpg" alt="Прилавки рынка Хан с сушёными морепродуктами, сладостями и сувенирами" loading="lazy"></div>
+            <figcaption>Уголок сушёных морепродуктов и сувениров</figcaption>
+          </figure>
+        </div>
+        <div class="stop-body">
+          <p class="stop-tag">Утро</p>
+          <h4 class="stop-name">Рынок Хан</h4>
+          <p class="stop-sub">Han Market · Chợ Hàn</p>
+          <p class="stop-desc">Кофе и орехи, сушёные морепродукты, сувениры — главный традиционный рынок, где идёт повседневная жизнь жителей Дананга.</p>
+        </div>
+      </div>
+
+      <div class="stop narrow">
+        <figure class="photo">
+          <div class="ph r34"><img src="cathedral.jpg" alt="Розовый собор Дананга под голубым небом" loading="lazy"></div>
+          <figcaption>Розовый собор Дананга (Da Nang Cathedral)</figcaption>
+        </figure>
+        <div class="stop-body">
+          <p class="stop-tag">Утро</p>
+          <h4 class="stop-name">Розовый собор Дананга</h4>
+          <p class="stop-sub">Da Nang Cathedral</p>
+          <p class="stop-desc">Католический собор с узнаваемыми розовыми стенами. Тихо любуемся старым обликом города.</p>
+        </div>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">Обед</span>
+        <p class="meal-name">Местная кухня · корейская кухня</p>
+      </div>
+
+      <div class="stop">
+        <figure class="photo">
+          <div class="ph r32"><img src="spa.jpg" alt="Тихий спа-кабинет с мягкими полотенцами и свечами" loading="lazy"></div>
+          <figcaption>Арома-массаж · спа</figcaption>
+        </figure>
+        <div class="stop-body">
+          <p class="stop-tag">День</p>
+          <h4 class="stop-name">Арома-массаж, 60 минут</h4>
+          <p class="stop-sub">Aroma Massage · 60 мин</p>
+          <p class="stop-desc">Расслабляющий арома-массаж всего тела на 60 минут. Чаевые включены.</p>
+        </div>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">Ужин</span>
+        <p class="meal-name">Шведский стол с морепродуктами и суши или корейская кухня (самгёпсаль)</p>
+      </div>
+
+      <div class="stop">
+        <div class="photo-col">
+          <figure class="photo">
+            <div class="ph r169"><img src="dragon_bridge.jpg" alt="Драконий мост в Дананге, сияющий золотом под ночным небом" loading="lazy"></div>
+            <figcaption>Ночной Драконий мост в Дананге</figcaption>
+          </figure>
+          <figure class="photo">
+            <div class="ph r169"><img src="danang_night.jpg" alt="Фиолетовое ночное небо и огни Дананга над рекой Хан" loading="lazy"></div>
+            <figcaption>Ночь на реке Хан</figcaption>
+          </figure>
+        </div>
+        <div class="stop-body">
+          <p class="stop-tag">Ночь</p>
+          <h4 class="stop-name">Ночная прогулка по реке Хан</h4>
+          <p class="stop-sub">Han River Cruise</p>
+          <p class="stop-desc">С борта теплохода любуемся огнями: подсветка Драконьего моста и мостов через реку Хан расплывается по воде.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 4/15 -->
+    <section class="day" aria-labelledby="day-0415">
+      <header class="day-head">
+        <p class="day-date">4.15<small>чт</small></p>
+        <div>
+          <p class="day-label">5-й день · возвращение</p>
+          <h3 class="day-title" id="day-0415">Вылет из Дананга, прибытие в Инчхон</h3>
+        </div>
+      </header>
+      <div class="plain">
+        <p class="plain-title">Вылет из аэропорта Дананга → прибытие в аэропорт Инчхон</p>
+        <p class="plain-line">15 апр. (чт) <span class="t">00:50</span> вылет из аэропорта Дананга · прибытие в Инчхон <span class="t">07:15</span> · <span class="latin">Parata Air WE202</span></p>
+        <p class="plain-desc">Вечером накануне заканчиваем программу, едем в аэропорт и поднимаемся на борт обратного рейса. Возвращаемся в Инчхон с самыми тёплыми воспоминаниями.</p>
+      </div>
+    </section>
+  </section>
+
+  <!-- ===== питание ===== -->
+  <section class="block" aria-labelledby="sec-meals">
+    <div class="board">
+      <div class="board-top">
+        <h2 class="sec-title" id="sec-meals">Питание</h2>
+        <p class="board-sub">Завтрак в отеле — 3 раза, обед — 3 раза, ужин — 3 раза. Все девять приёмов пищи включены.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-day">
+          <h3>4.12 <small>понедельник</small></h3>
+          <dl>
+            <div><dt>Завтрак</dt><dd>Завтрак в отеле</dd></div>
+            <div><dt>Обед</dt><dd>Корейская кухня<br><span class="per">самгёпсаль · чеюк поккым</span></dd></div>
+            <div><dt>Ужин</dt><dd>Традиционный баньсео в Хойане</dd></div>
+          </dl>
+        </article>
+        <article class="menu-day">
+          <h3>4.13 <small>вторник</small></h3>
+          <dl>
+            <div><dt>Завтрак</dt><dd>Завтрак в отеле</dd></div>
+            <div><dt>Обед</dt><dd>Шведский стол на Ba Na Hills</dd></div>
+            <div><dt>Ужин</dt><dd>Безлимитный димсам</dd></div>
+          </dl>
+        </article>
+        <article class="menu-day">
+          <h3>4.14 <small>среда</small></h3>
+          <dl>
+            <div><dt>Завтрак</dt><dd>Завтрак в отеле</dd></div>
+            <div><dt>Обед</dt><dd>Местная кухня · корейская кухня</dd></div>
+            <div><dt>Ужин</dt><dd>Шведский стол с морепродуктами и суши<br>или корейская кухня (самгёпсаль)</dd></div>
+          </dl>
+        </article>
+      </div>
+      <p class="board-note">Все завтраки проходят в отеле. Ужин 14 апреля (ср) — шведский стол с морепродуктами и суши или корейская кухня (самгёпсаль).</p>
+    </div>
+  </section>
+
+  <!-- ===== включено · не включено ===== -->
+  <section class="block" aria-labelledby="sec-inout">
+    <div class="inout">
+      <article class="inout-card">
+        <h2 class="sec-title" id="sec-inout">Входит в стоимость</h2>
+        <ul class="check-list">
+          <li>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Авиабилеты туда и обратно<span class="sub">Parata Air WE201 / WE202 · возможна замена на другой рейс в близкое время</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>3 ночи в отеле 5★ The Nalod Da Nang<span class="sub">Deluxe City View Twin, 15 номеров · с завтраком</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Отдельный автобус на 45 мест на всю программу</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Питание на всю программу<span class="sub">Завтраки в отеле — 3 · обеды — 3 · ужины — 3</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Входные билеты и развлечения по программе<span class="sub">Мраморные горы · лодки-корзины · лодки с фонарями в Хойане · канатная дорога Бана-Хиллз · прогулка по реке Хан</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Арома-массаж всего тела, 60 минут<span class="sub">чаевые включены</span></span>
+          </li>
+        </ul>
+      </article>
+
+      <article class="inout-card">
+        <h2 class="sec-title">Не входит в стоимость</h2>
+        <ul class="plain-list">
+          <li><span>Личные расходы</span></li>
+          <li><span>Чаевые и прочие услуги по желанию</span></li>
+        </ul>
+        <p class="exc-note">О туристической страховке и гиде сообщим отдельно.</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <p class="foot-title">Дананг · Хойан 3 ночи / 5 дней</p>
+    <p class="foot-sub">Выезд служителей церкви Сунъи (Инчхон) · 11.04 (вс) – 15.04.2027 (чт) · 30 чел.</p>
+    <details class="credits">
+      <summary>Источники фотографий и лицензии</summary>
+      <ul>
+        <li>Все фотографии, кроме снимка номера, взяты с Wikimedia Commons.</li>
+        <li>Золотой мост с высоты · Бана-Хиллз в облаках · Французская деревня в тумане: Vivu Vietnam (CC BY-SA 4.0)</li>
+        <li>The Nalod Da Nang: Linhcandng (CC BY-SA 3.0)</li>
+        <li>Пляж Микхе · фонари Старого города · Розовый собор Дананга: Christophe95 (CC BY-SA 4.0)</li>
+        <li>Мраморные горы: Kuroczynski (CC BY-SA 4.0)</li>
+        <li>Лодки-корзины: Chester Ho (CC0)</li>
+        <li>Ночная набережная Хойана: lumoplank (CC0)</li>
+        <li>Вечерние лодки с фонарями в Хойане: Andre Hospers (CC BY 4.0)</li>
+        <li>Золотой мост: DvTor8303 (CC0)</li>
+        <li>Площадь Французской деревни · ночной Драконий мост: Supanut Arunoprayote (CC BY 4.0)</li>
+        <li>Вход на рынок Хан: Dragfyre (CC BY-SA 3.0)</li>
+        <li>Магазин тканей на рынке Хан: Daderot (CC0)</li>
+        <li>Арома-массаж: Deepakyadav78626 (CC BY-SA 4.0)</li>
+        <li>Ночь на реке Хан: NGO TUNG (CC0)</li>
+        <li>Шрифт: Barlow Condensed (SIL Open Font License)</li>
+      </ul>
+    </details>
+  </div>
+</footer>
+
+</body>
+</html>

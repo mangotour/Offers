@@ -187,6 +187,42 @@ figure{ margin:0; }
   -webkit-backdrop-filter:blur(6px);
 }
 
+/* ---------- 언어 전환 ---------- */
+.lang-switch{
+  position:absolute;
+  top:calc(env(safe-area-inset-top, 0px) + 14px);
+  right:18px;
+  z-index:5;
+  display:flex;
+  align-items:center;
+  gap:2px;
+  padding:3px;
+  border-radius:999px;
+  background:rgba(7,24,26,.62);
+  border:1px solid rgba(255,255,255,.45);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  box-shadow:0 2px 12px rgba(4,18,20,.28);
+  font-family:Pretendard, system-ui, -apple-system, sans-serif;
+  font-size:.8rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  line-height:1;
+}
+.lang-switch span, .lang-switch a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:40px;
+  height:30px;
+  padding:0 11px;
+  border-radius:999px;
+  color:#FFFFFF;
+  text-decoration:none;
+}
+.lang-switch a:hover, .lang-switch a:focus-visible{ background:rgba(255,255,255,.18); }
+.lang-switch .active{ background:#FFFFFF; color:#0B4046; }
+
 /* ---------- 본문 틀 ---------- */
 .wrap{
   width:100%;
@@ -415,6 +451,9 @@ figure{ margin:0; }
 }
 .photo-col{ display:grid; gap:12px; min-width:0; }
 .duo{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+@media (max-width:560px){
+  .duo.stack{ grid-template-columns:1fr; }
+}
 .ph{
   border-radius:18px;
   overflow:hidden;
@@ -751,6 +790,7 @@ figure.photo figcaption{
   .inout{ grid-template-columns:1.45fr 1fr; }
   .inout-card{ padding:26px; }
   .foot{ padding:40px 32px calc(48px + env(safe-area-inset-bottom)); }
+  .lang-switch{ top:calc(env(safe-area-inset-top, 0px) + 18px); right:max(32px, calc((100vw - 1080px) / 2 + 32px)); }
 }
 </style>
 </head>
@@ -758,6 +798,10 @@ figure.photo figcaption{
 
 <header class="hero">
   <img class="hero-img" src="hero.jpg" alt="해 질 무렵 구름 위로 뻗은 바나힐 골든브릿지의 항공 전경">
+  <nav class="lang-switch" aria-label="언어 선택">
+    <span class="active" aria-current="page">KO</span>
+    <a href="ru.html" hreflang="ru" lang="ru">RU</a>
+  </nav>
   <div class="hero-inner">
     <p class="hero-kicker">인천 숭의교회 교역자 연수</p>
     <h1 class="hero-title">다낭 · 호이안 <span class="hero-days">3박 5일</span></h1>
@@ -885,11 +929,19 @@ figure.photo figcaption{
         <p class="plain-line">인천 국제공항 <span class="t">20:40</span> 출발 · 다낭 국제공항 <span class="t">23:20</span> 도착 · <span class="latin">Parata Air WE201</span></p>
       </div>
 
-      <div class="stop narrow">
-        <figure class="photo">
-          <div class="ph r32"><img src="hotel.jpg" alt="더 날로드 다낭 호텔 외관" loading="lazy"></div>
-          <figcaption>더 날로드 다낭 (The Nalod Da Nang)</figcaption>
-        </figure>
+      <div class="stop">
+        <div class="photo-col">
+          <div class="duo stack">
+            <figure class="photo">
+              <div class="ph r32"><img src="hotel.jpg" alt="더 날로드 다낭 호텔 외관" loading="lazy"></div>
+              <figcaption>더 날로드 다낭 (The Nalod Da Nang)</figcaption>
+            </figure>
+            <figure class="photo">
+              <div class="ph r32"><img src="hotel_room.jpg" alt="더 날로드 다낭 디럭스 시티뷰 트윈 객실: 트윈 베드와 창밖 도심 전경" loading="lazy"></div>
+              <figcaption>디럭스 시티뷰 트윈 (38㎡)</figcaption>
+            </figure>
+          </div>
+        </div>
         <div class="stop-body">
           <p class="stop-tag">도착 · 체크인</p>
           <h4 class="stop-name">더 날로드 다낭</h4>
@@ -1244,7 +1296,7 @@ figure.photo figcaption{
     <details class="credits">
       <summary>사진 출처 및 라이선스</summary>
       <ul>
-        <li>모든 사진은 Wikimedia Commons에서 가져왔습니다.</li>
+        <li>객실 사진을 제외한 모든 사진은 Wikimedia Commons에서 가져왔습니다.</li>
         <li>골든브릿지 항공 · 구름에 잠긴 바나힐 · 안개에 잠긴 프랑스 마을: Vivu Vietnam (CC BY-SA 4.0)</li>
         <li>더 날로드 다낭: Linhcandng (CC BY-SA 3.0)</li>
         <li>미케비치 해변 · 올드타운의 등불 · 다낭 핑크성당: Christophe95 (CC BY-SA 4.0)</li>
