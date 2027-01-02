@@ -1,0 +1,1446 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>다낭 · 호이안 3박 5일</title>
+<!-- 글꼴: Pretendard (© Kil Hyung-jin, SIL OFL 1.1) · Hahmlet (© Hanken Design Co., SIL OFL 1.1) · Barlow Condensed (© Jeremy Tribby, SIL OFL 1.1). 이 페이지에 쓰인 글자만 추려 담았습니다. -->
+<style>
+/* ------------------------------------------------------------------
+   이 페이지는 무엇일까: 세 가지 다른 재질과 색
+   1) 인쇄된 여행 잡지의 화보 면  - 크림색 종이, 잉크빛 활자, 가득 찬 사진
+   2) 베트남 가죽 공예의 대리석·자개 상자 - 차가운 청록과 금빛 박
+   3) 호이안 등불 야시장            - 짙은 남색 밤, 호박빛 등잔
+   고른 것: 1) 여행 잡지의 화보 면.
+   흙빛이 도는 따뜻한 크림색 종이(모래와 석회의 색) 위에 바다 청록 글씨,
+   등불빛 호박색 표시를 얹고, 사진은 잡지처럼 크게 재단해 싣는다.
+   제목은 Hahmlet, 본문은 Pretendard, 항공 시간·번호는 Barlow Condensed.
+   다크 모드는 같은 잡지를 등불 켜진 밤에 펼친 모습(짙은 청록 밤, 크림 활자).
+------------------------------------------------------------------ */
+:root{
+  --paper:#F7F0E3;
+  --card:#FFFDF7;
+  --ink:#1D2B2B;
+  --ink-2:#3F5150;
+  --muted:#5A6964;
+  --line:rgba(29,43,43,.14);
+  --line-soft:rgba(29,43,43,.08);
+  --sea:#0E6068;
+  --sea-deep:#0B4046;
+  --sea-wash:#E2EFEA;
+  --amber:#C97C1E;
+  --amber-text:#8C5405;
+  --amber-wash:#FAEED6;
+  --board-bg:#0B4046;
+  --board-ink:#F8F3E7;
+  --board-muted:rgba(248,243,231,.74);
+  --board-line:rgba(248,243,231,.18);
+  --gold:#F3C271;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#0D1A1C;
+    --card:#15272A;
+    --ink:#F2EEE3;
+    --ink-2:#CBD6D2;
+    --muted:#95A6A2;
+    --line:rgba(255,255,255,.15);
+    --line-soft:rgba(255,255,255,.08);
+    --sea:#7ED4CB;
+    --sea-deep:#0B3237;
+    --sea-wash:rgba(126,212,203,.12);
+    --amber:#F0B55C;
+    --amber-text:#F0B55C;
+    --amber-wash:rgba(240,181,92,.13);
+    --board-bg:#123A3F;
+    --board-ink:#F5F0E4;
+    --board-muted:rgba(245,240,228,.72);
+    --board-line:rgba(245,240,228,.17);
+    --gold:#F6C97E;
+  }
+}
+@font-face{
+  font-family:"Pretendard";
+  src:url("pretendard-subset.woff") format("woff");
+  font-weight:45 930;
+  font-style:normal;
+  font-display:swap;
+}
+@font-face{
+  font-family:"Hahmlet";
+  src:url("hahmlet-subset.woff") format("woff");
+  font-weight:100 900;
+  font-style:normal;
+  font-display:swap;
+}
+@font-face{
+  font-family:"Barlow Condensed";
+  src:url("barlowcondensed-regular-subset.woff") format("woff");
+  font-weight:400;
+  font-style:normal;
+  font-display:swap;
+}
+@font-face{
+  font-family:"Barlow Condensed";
+  src:url("barlowcondensed-semibold-subset.woff") format("woff");
+  font-weight:500 700;
+  font-style:normal;
+  font-display:swap;
+}
+*{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Pretendard, system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif;
+  font-size:16px;
+  line-height:1.62;
+  letter-spacing:-0.01em;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;
+}
+img{ display:block; max-width:100%; }
+figure{ margin:0; }
+.latin{ font-family:"Barlow Condensed", Pretendard, sans-serif; letter-spacing:.03em; }
+.display{ font-family:Hahmlet, "Noto Serif KR", serif; }
+
+/* ---------- 표지 ---------- */
+.hero{
+  position:relative;
+  display:flex;
+  align-items:flex-end;
+  min-height:540px;
+  height:82vh;
+  height:82svh;
+  max-height:760px;
+  overflow:hidden;
+  isolation:isolate;
+}
+.hero-img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:60% 42%;
+  z-index:-2;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:
+    linear-gradient(180deg, rgba(7,24,26,.40) 0%, rgba(7,24,26,.05) 26%, rgba(7,24,26,.26) 54%, rgba(7,24,26,.92) 94%),
+    linear-gradient(90deg, rgba(6,22,25,.68) 0%, rgba(6,22,25,.34) 40%, rgba(6,22,25,0) 68%);
+}
+.hero-inner{
+  width:100%;
+  max-width:1080px;
+  margin:0 auto;
+  padding:28px 18px 30px;
+  color:#FFFFFF;
+}
+.hero-kicker{
+  margin:0 0 12px;
+  font-size:.95rem;
+  font-weight:600;
+  letter-spacing:.02em;
+  color:rgba(255,255,255,.92);
+}
+.hero-title{
+  margin:0;
+  font-family:Hahmlet, "Noto Serif KR", serif;
+  font-weight:700;
+  font-size:clamp(2.1rem, 8vw, 4.1rem);
+  line-height:1.14;
+  letter-spacing:-0.02em;
+  text-wrap:balance;
+  text-shadow:0 2px 22px rgba(4,18,20,.35);
+}
+.hero-days{ color:var(--gold); }
+.hero-sub{
+  margin:14px 0 0;
+  font-size:clamp(.95rem, 2.6vw, 1.12rem);
+  font-weight:500;
+  color:rgba(255,255,255,.94);
+  text-shadow:0 1px 12px rgba(4,18,20,.4);
+}
+.hero-chips{
+  list-style:none;
+  margin:18px 0 0;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.hero-chips li{
+  font-size:.82rem;
+  font-weight:600;
+  padding:6px 12px;
+  border-radius:999px;
+  background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+}
+
+/* ---------- 언어 전환 ---------- */
+.lang-switch{
+  position:absolute;
+  top:calc(env(safe-area-inset-top, 0px) + 14px);
+  right:18px;
+  z-index:5;
+  display:flex;
+  align-items:center;
+  gap:2px;
+  padding:3px;
+  border-radius:999px;
+  background:rgba(7,24,26,.62);
+  border:1px solid rgba(255,255,255,.45);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  box-shadow:0 2px 12px rgba(4,18,20,.28);
+  font-family:Pretendard, system-ui, -apple-system, sans-serif;
+  font-size:.8rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  line-height:1;
+}
+.lang-switch span, .lang-switch a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:40px;
+  height:30px;
+  padding:0 11px;
+  border-radius:999px;
+  color:#FFFFFF;
+  text-decoration:none;
+}
+.lang-switch a:hover, .lang-switch a:focus-visible{ background:rgba(255,255,255,.18); }
+.lang-switch .active{ background:#FFFFFF; color:#0B4046; }
+
+/* ---------- 본문 틀 ---------- */
+.wrap{
+  width:100%;
+  max-width:1080px;
+  margin:0 auto;
+  padding:0 18px;
+}
+.lede{
+  margin:30px 0 0;
+  font-family:Hahmlet, "Noto Serif KR", serif;
+  font-weight:500;
+  font-size:clamp(1.14rem, 3.4vw, 1.45rem);
+  line-height:1.62;
+  letter-spacing:-0.02em;
+  color:var(--ink);
+  text-wrap:balance;
+}
+.block{ margin-top:46px; }
+.sec-head{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:4px 14px;
+  margin:0 0 18px;
+}
+.sec-title{
+  margin:0;
+  font-family:Hahmlet, "Noto Serif KR", serif;
+  font-weight:700;
+  font-size:clamp(1.5rem, 4.2vw, 2rem);
+  line-height:1.3;
+  letter-spacing:-0.02em;
+}
+.sec-note{
+  margin:0;
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+/* ---------- 항공권 ---------- */
+.flights{ display:grid; gap:12px; }
+.ticket{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:18px 20px 18px;
+}
+.ticket-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+.ticket-dir{
+  font-weight:700;
+  font-size:.98rem;
+  color:var(--sea);
+}
+.ticket-flight{
+  font-family:"Barlow Condensed", Pretendard, sans-serif;
+  font-size:1rem;
+  font-weight:600;
+  letter-spacing:.08em;
+  color:var(--muted);
+  text-transform:uppercase;
+}
+.ticket-route{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr);
+  align-items:end;
+  gap:6px;
+  margin-top:16px;
+}
+.port{ display:grid; gap:1px; min-width:0; }
+.port.end{ text-align:right; }
+.port-code{
+  font-family:"Barlow Condensed", Pretendard, sans-serif;
+  font-size:2.15rem;
+  font-weight:600;
+  line-height:1;
+  letter-spacing:.02em;
+}
+.port-city{
+  font-size:.86rem;
+  font-weight:600;
+  color:var(--muted);
+  margin-top:3px;
+}
+.port-time{
+  font-family:"Barlow Condensed", Pretendard, sans-serif;
+  font-size:1.95rem;
+  font-weight:600;
+  line-height:1.15;
+  font-variant-numeric:tabular-nums;
+  margin-top:6px;
+}
+.ticket-arrow{
+  width:54px;
+  height:22px;
+  color:var(--sea);
+  align-self:end;
+  margin-bottom:6px;
+}
+.ticket-date{
+  margin:14px 0 0;
+  padding-top:12px;
+  border-top:1px dashed var(--line);
+  font-size:.9rem;
+  font-weight:600;
+  color:var(--ink-2);
+}
+.ticket-note{
+  margin:8px 0 0;
+  font-size:.83rem;
+  color:var(--muted);
+  line-height:1.5;
+}
+
+/* ---------- 숙소 · 이동 ---------- */
+.info-grid{ display:grid; gap:12px; margin-top:12px; }
+.info-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:20px;
+  min-width:0;
+}
+.info-label{
+  margin:0 0 6px;
+  font-size:.82rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  color:var(--sea);
+}
+.info-name{
+  margin:0;
+  font-family:Hahmlet, "Noto Serif KR", serif;
+  font-weight:700;
+  font-size:1.36rem;
+  line-height:1.35;
+  letter-spacing:-0.02em;
+}
+.info-en{
+  margin:3px 0 0;
+  font-size:.88rem;
+  color:var(--muted);
+}
+.facts{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px 18px;
+  margin:16px 0 0;
+}
+.facts div{ min-width:0; }
+.facts dt{
+  font-size:.78rem;
+  color:var(--muted);
+  font-weight:500;
+}
+.facts dd{
+  margin:2px 0 0;
+  font-size:.96rem;
+  font-weight:600;
+  line-height:1.45;
+}
+.info-desc{
+  margin:14px 0 0;
+  font-size:.93rem;
+  color:var(--ink-2);
+}
+
+/* ---------- 일정 ---------- */
+.day{
+  margin-top:36px;
+  padding-top:30px;
+  border-top:1px solid var(--line);
+}
+.day:first-of-type{ margin-top:8px; padding-top:0; border-top:0; }
+.day-head{ display:grid; gap:6px; }
+.day-date{
+  margin:0;
+  font-family:Hahmlet, "Noto Serif KR", serif;
+  font-weight:700;
+  font-size:clamp(2.4rem, 10vw, 3.3rem);
+  line-height:1;
+  letter-spacing:-0.03em;
+  color:var(--sea);
+}
+.day-date small{
+  font-family:Pretendard, system-ui, sans-serif;
+  font-size:.4em;
+  font-weight:700;
+  letter-spacing:0;
+  color:var(--muted);
+  margin-left:7px;
+  vertical-align:middle;
+}
+.day-label{
+  margin:0;
+  font-size:.88rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  color:var(--amber-text);
+}
+.day-title{
+  margin:3px 0 0;
+  font-family:Hahmlet, "Noto Serif KR", serif;
+  font-weight:700;
+  font-size:clamp(1.5rem, 4.8vw, 2.15rem);
+  line-height:1.32;
+  letter-spacing:-0.02em;
+  text-wrap:balance;
+}
+.day-intro{
+  margin:10px 0 0;
+  color:var(--ink-2);
+  font-size:.97rem;
+  max-width:44em;
+}
+
+.stop{
+  display:grid;
+  gap:12px;
+  margin-top:24px;
+}
+.photo-col{ display:grid; gap:12px; min-width:0; }
+.duo{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+@media (max-width:560px){
+  .duo.stack{ grid-template-columns:1fr; }
+}
+.ph{
+  border-radius:18px;
+  overflow:hidden;
+  background:var(--sea-wash);
+}
+.ph img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.r43{ aspect-ratio:4/3; }
+.r32{ aspect-ratio:3/2; }
+.r21{ aspect-ratio:2/1; }
+.r169{ aspect-ratio:16/9; }
+.r45{ aspect-ratio:4/5; }
+.r34{ aspect-ratio:3/4; }
+figure.photo figcaption{
+  margin-top:8px;
+  padding:0 2px;
+  font-size:.82rem;
+  line-height:1.45;
+  color:var(--muted);
+}
+.stop-body{ min-width:0; }
+.stop-tag{
+  margin:0 0 5px;
+  font-size:.82rem;
+  font-weight:700;
+  letter-spacing:.03em;
+  color:var(--sea);
+}
+.stop-name{
+  margin:0;
+  font-family:Hahmlet, "Noto Serif KR", serif;
+  font-weight:700;
+  font-size:clamp(1.26rem, 4vw, 1.62rem);
+  line-height:1.35;
+  letter-spacing:-0.02em;
+  text-wrap:balance;
+}
+.stop-sub{
+  margin:4px 0 0;
+  font-size:.84rem;
+  color:var(--muted);
+  letter-spacing:.01em;
+}
+.stop-desc{
+  margin:10px 0 0;
+  color:var(--ink-2);
+  font-size:.96rem;
+}
+
+/* 식사 한 줄 */
+.meal{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-top:20px;
+  padding:13px 16px;
+  border-radius:16px;
+  background:var(--amber-wash);
+}
+.meal-kind{
+  flex:none;
+  font-size:.78rem;
+  font-weight:700;
+  letter-spacing:.04em;
+  color:var(--amber-text);
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:3px 11px;
+}
+.meal-name{
+  margin:0;
+  font-weight:600;
+  font-size:.96rem;
+  line-height:1.45;
+}
+.meal-sub{
+  display:block;
+  margin-top:2px;
+  font-size:.84rem;
+  font-weight:500;
+  color:var(--amber-text);
+}
+
+/* 사진 없는 한 줄 (이동 · 출발) */
+.plain{
+  margin-top:22px;
+  padding:16px 18px;
+  border-radius:18px;
+  background:var(--sea-wash);
+  display:grid;
+  gap:4px;
+}
+.plain-title{
+  margin:0;
+  font-weight:700;
+  font-size:1rem;
+  color:var(--sea);
+}
+.plain-line{
+  margin:0;
+  font-size:.95rem;
+  font-weight:500;
+  color:var(--ink);
+}
+.plain-line .t{
+  font-family:"Barlow Condensed", Pretendard, sans-serif;
+  font-size:1.3rem;
+  font-weight:600;
+  letter-spacing:.02em;
+  vertical-align:-1px;
+}
+.plain-desc{
+  margin:4px 0 0;
+  font-size:.92rem;
+  color:var(--ink-2);
+}
+
+/* ---------- 식사 안내 ---------- */
+.board{
+  background:var(--board-bg);
+  color:var(--board-ink);
+  border-radius:26px;
+  padding:26px 20px 24px;
+}
+.board .sec-title{ color:var(--board-ink); }
+.board-top{ margin-bottom:18px; }
+.board-sub{
+  margin:6px 0 0;
+  color:var(--board-muted);
+  font-size:.93rem;
+}
+.menu-grid{ display:grid; gap:18px; }
+.menu-day h3{
+  margin:0 0 10px;
+  font-family:Hahmlet, "Noto Serif KR", serif;
+  font-weight:700;
+  font-size:1.24rem;
+  letter-spacing:-0.01em;
+  color:var(--gold);
+}
+.menu-day h3 small{
+  font-family:Pretendard, system-ui, sans-serif;
+  font-size:.68em;
+  font-weight:600;
+  color:var(--board-muted);
+  margin-left:5px;
+}
+.menu-day dl{ margin:0; display:grid; gap:8px; }
+.menu-day dl div{
+  display:grid;
+  grid-template-columns:44px minmax(0,1fr);
+  gap:10px;
+  align-items:baseline;
+}
+.menu-day dt{
+  font-size:.78rem;
+  font-weight:600;
+  color:var(--board-muted);
+  letter-spacing:.02em;
+}
+.menu-day dd{
+  margin:0;
+  font-size:.94rem;
+  font-weight:600;
+  line-height:1.45;
+}
+.menu-day dd .per{
+  font-weight:500;
+  color:var(--board-muted);
+  font-size:.86em;
+  margin-left:0;
+}
+.board-note{
+  margin:20px 0 0;
+  padding-top:14px;
+  border-top:1px solid var(--board-line);
+  font-size:.86rem;
+  color:var(--board-muted);
+  line-height:1.6;
+}
+
+/* ---------- 포함 · 불포함 ---------- */
+.inout{ display:grid; gap:12px; }
+.inout-card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:22px 20px;
+  min-width:0;
+}
+.inout-card .sec-title{ font-size:clamp(1.3rem, 3.8vw, 1.6rem); margin-bottom:14px; }
+.check-list, .plain-list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:grid;
+  gap:10px;
+}
+.check-list li{
+  display:grid;
+  grid-template-columns:20px minmax(0,1fr);
+  gap:10px;
+  align-items:start;
+  font-size:.95rem;
+  line-height:1.5;
+}
+.check-list svg{
+  width:20px;
+  height:20px;
+  margin-top:2px;
+  color:var(--sea);
+}
+.check-list .sub{
+  display:block;
+  color:var(--muted);
+  font-size:.86rem;
+  margin-top:2px;
+}
+.plain-list li{
+  display:grid;
+  grid-template-columns:20px minmax(0,1fr);
+  gap:10px;
+  align-items:start;
+  font-size:.95rem;
+  line-height:1.5;
+}
+.plain-list li::before{
+  content:"";
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:var(--muted);
+  margin:9px 0 0 7px;
+}
+.exc-note{
+  margin:14px 0 0;
+  font-size:.86rem;
+  color:var(--muted);
+  line-height:1.55;
+}
+
+/* ---------- 꼬리말 ---------- */
+.foot{
+  margin-top:52px;
+  padding:30px 18px calc(38px + env(safe-area-inset-bottom));
+  background:var(--sea-deep);
+  color:var(--board-ink);
+}
+.foot-inner{ max-width:1016px; margin:0 auto; }
+.foot-title{
+  margin:0;
+  font-family:Hahmlet, "Noto Serif KR", serif;
+  font-weight:700;
+  font-size:1.3rem;
+  letter-spacing:-0.01em;
+}
+.foot-sub{
+  margin:6px 0 0;
+  font-size:.88rem;
+  color:var(--board-muted);
+}
+.credits{ margin-top:18px; }
+.credits summary{
+  cursor:pointer;
+  font-size:.82rem;
+  color:var(--board-muted);
+  min-height:44px;
+  display:flex;
+  align-items:center;
+  width:fit-content;
+  list-style:none;
+}
+.credits summary::-webkit-details-marker{ display:none; }
+.credits summary::after{
+  content:"+";
+  margin-left:8px;
+  font-size:1rem;
+  line-height:1;
+}
+.credits[open] summary::after{ content:"−"; }
+.credits ul{
+  list-style:none;
+  margin:2px 0 0;
+  padding:0;
+  display:grid;
+  gap:5px;
+  font-size:.78rem;
+  line-height:1.5;
+  color:var(--board-muted);
+}
+
+/* ---------- 넓은 화면 ---------- */
+@media (min-width:820px){
+  .hero{ height:72vh; height:72svh; min-height:580px; max-height:720px; }
+  .hero-img{ object-position:50% 46%; }
+  .hero-inner{ padding:32px 32px 46px; }
+  .wrap{ padding:0 32px; }
+  .lede{ margin-top:40px; }
+  .block{ margin-top:64px; }
+  .flights{ grid-template-columns:1fr 1fr; }
+  .info-grid{ grid-template-columns:1.35fr 1fr; }
+
+  .day{ margin-top:52px; padding-top:40px; }
+  .day-head{
+    grid-template-columns:auto minmax(0,1fr);
+    align-items:center;
+    gap:6px 28px;
+  }
+  .day-date{ font-size:3.4rem; }
+  .day-intro{ font-size:1rem; }
+
+  .stop{
+    grid-template-columns:minmax(0, 7fr) minmax(0, 5fr);
+    gap:30px;
+    align-items:center;
+    margin-top:30px;
+  }
+  .stop.narrow{ grid-template-columns:minmax(0, 320px) minmax(0, 1fr); }
+  .stop.narrow .photo{ width:100%; }
+  .meal{ margin-top:26px; }
+  .plain{ margin-top:28px; }
+
+  .menu-grid{ grid-template-columns:repeat(3, 1fr); gap:0; }
+  .menu-day{ padding:0 22px; }
+  .menu-day:first-child{ padding-left:0; }
+  .menu-day:last-child{ padding-right:0; }
+  .menu-day + .menu-day{ border-left:1px solid var(--board-line); }
+  .board{ padding:34px 30px 30px; }
+
+  .inout{ grid-template-columns:1.45fr 1fr; }
+  .inout-card{ padding:26px; }
+  .foot{ padding:40px 32px calc(48px + env(safe-area-inset-bottom)); }
+  .lang-switch{ top:calc(env(safe-area-inset-top, 0px) + 18px); right:max(32px, calc((100vw - 1080px) / 2 + 32px)); }
+}
+
+/* ---------- 추가: 4일 식사판 · 1안 링크 · 항공 메모 · +1 ---------- */
+.port-time .plus1{
+  font-size:.46em;
+  font-weight:600;
+  vertical-align:super;
+  margin-left:3px;
+  letter-spacing:.02em;
+  color:var(--sea);
+}
+.flight-note{
+  margin:14px 0 0;
+  font-size:.86rem;
+  color:var(--muted);
+  line-height:1.6;
+}
+.flight-note strong{ color:var(--ink); font-weight:700; }
+.ver-switch{
+  position:absolute;
+  top:calc(env(safe-area-inset-top, 0px) + 14px);
+  left:18px;
+  z-index:5;
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  height:36px;
+  padding:0 13px;
+  border-radius:999px;
+  background:rgba(7,24,26,.50);
+  border:1px solid rgba(255,255,255,.38);
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+  box-shadow:0 2px 12px rgba(4,18,20,.22);
+  color:#FFFFFF;
+  font-family:Pretendard, system-ui, -apple-system, sans-serif;
+  font-size:.78rem;
+  font-weight:600;
+  letter-spacing:.02em;
+  line-height:1;
+  text-decoration:none;
+  transition:background .15s ease;
+}
+.ver-switch:hover, .ver-switch:focus-visible{ background:rgba(7,24,26,.72); }
+.foot-alt{ margin:14px 0 0; }
+.foot-alt a{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  padding:7px 14px;
+  border-radius:999px;
+  border:1px solid var(--board-line);
+  color:var(--board-ink);
+  font-size:.84rem;
+  font-weight:600;
+  letter-spacing:.01em;
+  text-decoration:none;
+}
+.foot-alt a:hover, .foot-alt a:focus-visible{ background:rgba(255,255,255,.09); }
+@media (min-width:820px){
+  .menu-grid{ grid-template-columns:repeat(4, 1fr); }
+  .menu-day{ padding:0 18px; }
+  .ver-switch{ top:calc(env(safe-area-inset-top, 0px) + 18px); left:max(32px, calc((100vw - 1080px) / 2 + 32px)); }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero-img" src="hero.jpg" alt="해 질 무렵 구름 위로 뻗은 바나힐 골든브릿지의 항공 전경">
+  <nav class="lang-switch" aria-label="언어 선택">
+    <span class="active" aria-current="page">KO</span>
+    <a href="ru.html" hreflang="ru" lang="ru">RU</a>
+  </nav>
+  <a class="ver-switch" href="../sunguichurchdanang/">← 1안 (4.11~15) 보기</a>
+  <div class="hero-inner">
+    <p class="hero-kicker">인천 숭의교회 교역자 연수</p>
+    <h1 class="hero-title">다낭 · 호이안 <span class="hero-days">3박 5일</span></h1>
+    <p class="hero-sub">2027.04.12(월) ~ 04.16(금) · 30명 · 1인 900,000원</p>
+    <ul class="hero-chips">
+      <li>1인 900,000원</li>
+      <li>15객실</li>
+      <li>45인승 전용 버스</li>
+      <li>5성급 호텔</li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="lede">푸른 미케비치와 구름 위의 골든브릿지, 등불이 물결에 번지는 호이안의 밤까지. 낮 비행기로 떠나는 다섯 날의 여정을 사진과 함께 담았습니다.</p>
+
+  <!-- ===== 여행 개요 ===== -->
+  <section class="block" aria-labelledby="sec-overview">
+    <div class="sec-head">
+      <h2 class="sec-title" id="sec-overview">여행 개요</h2>
+    </div>
+
+    <div class="flights">
+      <article class="ticket">
+        <div class="ticket-top">
+          <span class="ticket-dir">가는 편</span>
+          <span class="ticket-flight">Sun PhuQuoc Airways · 9G421</span>
+        </div>
+        <div class="ticket-route">
+          <div class="port">
+            <span class="port-code">ICN</span>
+            <span class="port-city">인천</span>
+            <span class="port-time">06:45</span>
+          </div>
+          <svg class="ticket-arrow" viewBox="0 0 64 24" aria-hidden="true">
+            <path d="M2 12h50" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 4" stroke-linecap="round"/>
+            <path d="M47 6l10 6-10 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="port end">
+            <span class="port-code">DAD</span>
+            <span class="port-city">다낭</span>
+            <span class="port-time">09:40</span>
+          </div>
+        </div>
+        <p class="ticket-date">2027년 4월 12일 (월) 출발</p>
+      </article>
+
+      <article class="ticket">
+        <div class="ticket-top">
+          <span class="ticket-dir">귀국</span>
+          <span class="ticket-flight">Sun PhuQuoc Airways · 9G420</span>
+        </div>
+        <div class="ticket-route">
+          <div class="port">
+            <span class="port-code">DAD</span>
+            <span class="port-city">다낭</span>
+            <span class="port-time">22:55</span>
+          </div>
+          <svg class="ticket-arrow" viewBox="0 0 64 24" aria-hidden="true">
+            <path d="M2 12h50" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 4" stroke-linecap="round"/>
+            <path d="M47 6l10 6-10 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="port end">
+            <span class="port-code">ICN</span>
+            <span class="port-city">인천</span>
+            <span class="port-time">05:25<span class="plus1">+1</span></span>
+          </div>
+        </div>
+        <p class="ticket-date">2027년 4월 15일 (목) 출발 · 4월 16일 (금) 도착</p>
+        <p class="ticket-note">4월 15일(목) 밤 22:55에 다낭을 출발해, 다음 날인 4월 16일(금) 05:25 인천 국제공항에 도착합니다.</p>
+      </article>
+    </div>
+    <p class="flight-note">※ 항공편은 비슷한 시간대의 다른 항공사·항공편으로 변경될 수 있습니다. · 예상 경비 <strong>1인 900,000원</strong> (30명 기준)</p>
+
+    <div class="info-grid">
+      <article class="info-card">
+        <p class="info-label">숙소</p>
+        <h3 class="info-name">더 날로드 다낭</h3>
+        <p class="info-en">The Nalod Da Nang</p>
+        <dl class="facts">
+          <div><dt>등급</dt><dd>5성급</dd></div>
+          <div><dt>객실</dt><dd>디럭스 시티뷰 트윈</dd></div>
+          <div><dt>면적</dt><dd>38㎡</dd></div>
+          <div><dt>객실 수</dt><dd>15객실</dd></div>
+          <div><dt>식사</dt><dd>조식 포함</dd></div>
+          <div><dt>숙박</dt><dd>3박</dd></div>
+        </dl>
+        <p class="info-desc">미케비치가 가까운 5성급 호텔에서 3박을 머뭅니다.</p>
+      </article>
+
+      <article class="info-card">
+        <p class="info-label">이동</p>
+        <h3 class="info-name">45인승 전용 대형 버스</h3>
+        <p class="info-en">전 일정 전용</p>
+        <dl class="facts">
+          <div><dt>인원</dt><dd>30명</dd></div>
+          <div><dt>기간</dt><dd>전 일정</dd></div>
+        </dl>
+        <p class="info-desc">공항 도착부터 귀국길 출발까지, 전용 버스로 편안하게 이동합니다.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== 일정 ===== -->
+  <section class="block" aria-labelledby="sec-days">
+    <div class="sec-head">
+      <h2 class="sec-title" id="sec-days">일정</h2>
+      <p class="sec-note">시간은 항공편 출발·도착 시간만 적었습니다.</p>
+    </div>
+
+    <!-- 4/12 -->
+    <section class="day" aria-labelledby="day-0412">
+      <header class="day-head">
+        <p class="day-date">4.12<small>월</small></p>
+        <div>
+          <p class="day-label">1일차 · 도착 및 호이안</p>
+          <h3 class="day-title" id="day-0412">아침에 닿은 다낭, 등불의 호이안으로</h3>
+        </div>
+      </header>
+      <p class="day-intro">이른 아침 비행기로 다낭에 도착해 점심을 먹고, 오행산과 코코넛 숲을 지나 저녁에는 등불이 켜지는 호이안으로 향합니다. 하루를 알차게 보낸 뒤 늦은 저녁 호텔에 체크인합니다.</p>
+
+      <div class="plain">
+        <p class="plain-title">인천 출발 → 다낭 국제공항 도착</p>
+        <p class="plain-line">인천 국제공항 <span class="t">06:45</span> 출발 · 다낭 국제공항 <span class="t">09:40</span> 도착 · <span class="latin">Sun PhuQuoc Airways 9G421</span></p>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">점심</span>
+        <p class="meal-name">한식</p>
+      </div>
+
+      <div class="stop">
+        <figure class="photo">
+          <div class="ph r32"><img src="marble.jpg" alt="푸르게 솟아오른 오행산 대리석 봉우리 전경" loading="lazy"></div>
+          <figcaption>오행산 (Marble Mountains)</figcaption>
+        </figure>
+        <div class="stop-body">
+          <p class="stop-tag">오후</p>
+          <h4 class="stop-name">오행산</h4>
+          <p class="stop-sub">Marble Mountains · Ngũ Hành Sơn</p>
+          <p class="stop-desc">다섯 봉우리로 이루어진 대리석 산입니다. 동굴 속 사찰과 전망대를 둘러봅니다.</p>
+        </div>
+      </div>
+
+      <div class="stop">
+        <figure class="photo">
+          <div class="ph r43"><img src="basket.jpg" alt="코코넛 숲 사이 물길에서 바구니배를 타는 모습" loading="lazy"></div>
+          <figcaption>깜탄 코코넛 숲의 바구니배</figcaption>
+        </figure>
+        <div class="stop-body">
+          <p class="stop-tag">오후</p>
+          <h4 class="stop-name">코코넛 마을 바구니배</h4>
+          <p class="stop-sub">Cam Thanh Coconut Forest · 깜탄 코코넛 숲</p>
+          <p class="stop-desc">코코넛 숲 사이 수로를 누비는 동그란 바구니배에 올라, 현지 노잡이와 함께 물길을 따라갑니다.</p>
+        </div>
+      </div>
+
+      <div class="stop">
+        <figure class="photo">
+          <div class="ph r32"><img src="hoian_river.jpg" alt="해질녘 등불과 시클로가 어우러진 호이안 올드타운 거리" loading="lazy"></div>
+          <figcaption>호이안 올드타운 거리 · 시클로</figcaption>
+        </figure>
+        <div class="stop-body">
+          <p class="stop-tag">해질녘</p>
+          <h4 class="stop-name">호이안 올드타운</h4>
+          <p class="stop-sub">Hoi An Old Town</p>
+          <p class="stop-desc">등불이 하나둘 켜지는 올드타운을 천천히 걷습니다. 노란 벽과 오래된 기와집, 강변의 풍경이 이어집니다.</p>
+        </div>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">저녁</span>
+        <p class="meal-name">호이안 전통 반쎄오</p>
+      </div>
+
+      <div class="stop">
+        <div class="photo-col">
+          <figure class="photo">
+            <div class="ph r169"><img src="hoian_boats.jpg" alt="노을 지는 호이안 올드타운과 등불을 밝힌 소원배가 떠다니는 강" loading="lazy"></div>
+            <figcaption>호이안 야경 소원배 · 올드타운 강변</figcaption>
+          </figure>
+          <figure class="photo">
+            <div class="ph r43"><img src="hoian_lanterns.jpg" alt="알록달록한 등불 아래 인파가 거니는 호이안 야시장 거리" loading="lazy"></div>
+            <figcaption>호이안 야시장</figcaption>
+          </figure>
+        </div>
+        <div class="stop-body">
+          <p class="stop-tag">밤</p>
+          <h4 class="stop-name">호이안 야시장 · 소원배</h4>
+          <p class="stop-sub">Hoi An Night Market · Lantern Boat</p>
+          <p class="stop-desc">알록달록한 등불 아래 야시장을 거닐고, 투본강 위에서 소원을 담은 등불배를 띄우며 하루를 마무리합니다.</p>
+        </div>
+      </div>
+
+      <div class="stop">
+        <div class="photo-col">
+          <div class="duo stack">
+            <figure class="photo">
+              <div class="ph r32"><img src="hotel.jpg" alt="더 날로드 다낭 호텔 외관" loading="lazy"></div>
+              <figcaption>더 날로드 다낭 (The Nalod Da Nang)</figcaption>
+            </figure>
+            <figure class="photo">
+              <div class="ph r32"><img src="hotel_room.jpg" alt="더 날로드 다낭 디럭스 시티뷰 트윈 객실: 트윈 베드와 창밖 도심 전경" loading="lazy"></div>
+              <figcaption>디럭스 시티뷰 트윈 (38㎡)</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="stop-body">
+          <p class="stop-tag">도착 · 체크인</p>
+          <h4 class="stop-name">더 날로드 다낭</h4>
+          <p class="stop-sub">The Nalod Da Nang · 5성급</p>
+          <p class="stop-desc">하루 일정을 마치고 늦은 저녁 호텔에 도착해 체크인합니다. 조식이 포함된 5성급 호텔에서 3박을 머뭅니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4/13 -->
+    <section class="day" aria-labelledby="day-0413">
+      <header class="day-head">
+        <p class="day-date">4.13<small>화</small></p>
+        <div>
+          <p class="day-label">2일차</p>
+          <h3 class="day-title" id="day-0413">구름 위 바나힐, 골든브릿지</h3>
+        </div>
+      </header>
+      <p class="day-intro">케이블카를 타고 바나힐에 올라 골든브릿지와 프랑스 마을을 둘러본 뒤, 저녁에는 다낭 시내에서 특별한 석식을 즐깁니다.</p>
+
+      <div class="meal">
+        <span class="meal-kind">아침</span>
+        <p class="meal-name">호텔 조식</p>
+      </div>
+
+      <div class="stop">
+        <div class="photo-col">
+          <figure class="photo">
+            <div class="ph r32"><img src="golden_bridge.jpg" alt="거대한 두 손이 받치고 있는 바나힐 골든브릿지" loading="lazy"></div>
+            <figcaption>골든브릿지 (Golden Bridge)</figcaption>
+          </figure>
+          <figure class="photo">
+            <div class="ph r43"><img src="bana_clouds.jpg" alt="안개와 구름에 잠긴 바나힐 산정의 성과 골든브릿지" loading="lazy"></div>
+            <figcaption>구름에 잠긴 바나힐</figcaption>
+          </figure>
+        </div>
+        <div class="stop-body">
+          <p class="stop-tag">오전</p>
+          <h4 class="stop-name">바나힐 · 골든브릿지</h4>
+          <p class="stop-sub">Ba Na Hills · Golden Bridge</p>
+          <p class="stop-desc">구름을 뚫고 오르는 케이블카를 타고, 거대한 두 손이 다리를 받치는 골든브릿지에 섭니다. 날이 맑으면 발아래로 구름 바다가 펼쳐집니다.</p>
+        </div>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">점심</span>
+        <p class="meal-name">바나힐 뷔페</p>
+      </div>
+
+      <div class="stop">
+        <div class="photo-col">
+          <figure class="photo">
+            <div class="ph r32"><img src="french_village.jpg" alt="중세 프랑스 거리를 그대로 옮긴 바나힐 프랑스 마을 광장" loading="lazy"></div>
+            <figcaption>프랑스 마을 광장</figcaption>
+          </figure>
+          <figure class="photo">
+            <div class="ph r32"><img src="french_castle.jpg" alt="안개 속에 솟은 프랑스 마을의 성과 케이블카" loading="lazy"></div>
+            <figcaption>안개에 잠긴 프랑스 마을</figcaption>
+          </figure>
+        </div>
+        <div class="stop-body">
+          <p class="stop-tag">오전 · 오후</p>
+          <h4 class="stop-name">프랑스 마을</h4>
+          <p class="stop-sub">French Village</p>
+          <p class="stop-desc">중세 프랑스 마을을 그대로 옮겨 놓은 곳입니다. 고딕 성당과 광장, 정원을 거닐며 사진을 남기기 좋습니다.</p>
+        </div>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">저녁</span>
+        <p class="meal-name">딤섬 무제한</p>
+      </div>
+
+      <div class="plain">
+        <p class="plain-title">다낭 시내 귀환 및 휴식</p>
+        <p class="plain-desc">저녁 식사를 마치고 호텔로 돌아와 편안히 쉽니다.</p>
+      </div>
+    </section>
+
+    <!-- 4/14 -->
+    <section class="day" aria-labelledby="day-0414">
+      <header class="day-head">
+        <p class="day-date">4.14<small>수</small></p>
+        <div>
+          <p class="day-label">3일차</p>
+          <h3 class="day-title" id="day-0414">미케비치의 여유, 다낭의 밤</h3>
+        </div>
+      </header>
+      <p class="day-intro">미케비치와 수영장에서 여유로운 오전을 보내고 아로마 마사지로 피로를 풉니다. 현지식과 베트남 커피로 점심을 즐긴 뒤, 저녁에는 한강의 야경 위에서 하루를 마무리합니다.</p>
+
+      <div class="meal">
+        <span class="meal-kind">아침</span>
+        <p class="meal-name">호텔 조식</p>
+      </div>
+
+      <div class="stop">
+        <figure class="photo">
+          <div class="ph r169"><img src="mykhe.jpg" alt="야자수와 하얀 모래가 이어진 미케비치 해변" loading="lazy"></div>
+          <figcaption>미케비치 해변 (My Khe Beach)</figcaption>
+        </figure>
+        <div class="stop-body">
+          <p class="stop-tag">오전 · 자유 시간</p>
+          <h4 class="stop-name">미케비치 · 수영장 자유시간</h4>
+          <p class="stop-sub">My Khe Beach · Pool</p>
+          <p class="stop-desc">호텔 수영장과 하얀 모래의 미케비치 해변을 오가며 자유로운 오전을 보냅니다.</p>
+        </div>
+      </div>
+
+      <div class="stop">
+        <figure class="photo">
+          <div class="ph r32"><img src="spa.jpg" alt="포근한 수건과 캔들이 준비된 차분한 아로마 스파 공간" loading="lazy"></div>
+          <figcaption>아로마 마사지 · 스파</figcaption>
+        </figure>
+        <div class="stop-body">
+          <p class="stop-tag">오전</p>
+          <h4 class="stop-name">아로마 마사지 60분</h4>
+          <p class="stop-sub">Aroma Massage · 60분 · 팁 포함</p>
+          <p class="stop-desc">여행의 피로를 풀어 주는 아로마 전신 마사지 60분입니다. 팁이 포함되어 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">점심</span>
+        <p class="meal-name">베트남 현지식</p>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">커피</span>
+        <p class="meal-name">베트남 커피</p>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">저녁</span>
+        <p class="meal-name">한식 (삼겹살)</p>
+      </div>
+
+      <div class="stop">
+        <div class="photo-col">
+          <figure class="photo">
+            <div class="ph r169"><img src="dragon_bridge.jpg" alt="밤하늘 아래 금빛으로 빛나는 다낭 용다리" loading="lazy"></div>
+            <figcaption>다낭 용다리 야경</figcaption>
+          </figure>
+          <figure class="photo">
+            <div class="ph r169"><img src="danang_night.jpg" alt="보랏빛 밤하늘과 한강 너머 불빛이 켜진 다낭 시내" loading="lazy"></div>
+            <figcaption>한강의 밤</figcaption>
+          </figure>
+        </div>
+        <div class="stop-body">
+          <p class="stop-tag">밤</p>
+          <h4 class="stop-name">한강 야간 유람선</h4>
+          <p class="stop-sub">Han River Cruise</p>
+          <p class="stop-desc">용다리와 한강의 다리 조명이 물결에 번지는 야경을 유람선 위에서 바라봅니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4/15 -->
+    <section class="day" aria-labelledby="day-0415">
+      <header class="day-head">
+        <p class="day-date">4.15<small>목</small></p>
+        <div>
+          <p class="day-label">4일차</p>
+          <h3 class="day-title" id="day-0415">다낭의 낮과 밤, 그리고 귀국길</h3>
+        </div>
+      </header>
+      <p class="day-intro">아침을 마치고 호텔을 떠나 다낭 시내로 향합니다. 한시장과 핑크성당에서 다낭의 일상을 만나고, 저녁 식사 뒤 밤 비행기로 귀국길에 오릅니다.</p>
+
+      <div class="meal">
+        <span class="meal-kind">아침</span>
+        <p class="meal-name">호텔 조식</p>
+      </div>
+
+      <div class="plain">
+        <p class="plain-title">호텔 체크아웃</p>
+        <p class="plain-desc">아침 식사를 마치고 짐을 정리해 체크아웃한 뒤, 전용 버스로 다낭 시내로 이동합니다.</p>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">점심</span>
+        <p class="meal-name">중식</p>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">커피</span>
+        <p class="meal-name">베트남 커피</p>
+      </div>
+
+      <div class="stop">
+        <div class="photo-col">
+          <figure class="photo">
+            <div class="ph r169"><img src="han_market.jpg" alt="다낭 한시장 내부 전경과 빽빽한 상점들" loading="lazy"></div>
+            <figcaption>한시장 내부 전경 (Han Market)</figcaption>
+          </figure>
+          <figure class="photo">
+            <div class="ph r32"><img src="han_market_fabric.jpg" alt="건어물과 간식, 기념품이 가득한 한시장 매대" loading="lazy"></div>
+            <figcaption>건어물 · 기념품 코너</figcaption>
+          </figure>
+        </div>
+        <div class="stop-body">
+          <p class="stop-tag">오후</p>
+          <h4 class="stop-name">한시장</h4>
+          <p class="stop-sub">Han Market · Chợ Hàn</p>
+          <p class="stop-desc">커피와 견과류, 건어물, 기념품까지. 다낭 사람들의 살림이 오가는 대표 재래시장입니다.</p>
+        </div>
+      </div>
+
+      <div class="stop narrow">
+        <figure class="photo">
+          <div class="ph r34"><img src="cathedral.jpg" alt="푸른 하늘 아래 분홍빛 다낭 성당" loading="lazy"></div>
+          <figcaption>다낭 핑크성당 (Da Nang Cathedral)</figcaption>
+        </figure>
+        <div class="stop-body">
+          <p class="stop-tag">오후</p>
+          <h4 class="stop-name">다낭 대성당 (핑크 성당) · 시내 산책</h4>
+          <p class="stop-sub">Da Nang Cathedral</p>
+          <p class="stop-desc">분홍빛 외벽이 눈에 띄는 다낭 대성당을 둘러본 뒤, 한시장 주변 도심을 천천히 산책합니다.</p>
+        </div>
+      </div>
+
+      <div class="meal">
+        <span class="meal-kind">저녁</span>
+        <p class="meal-name">씨푸드·초밥 뷔페</p>
+      </div>
+
+      <div class="plain">
+        <p class="plain-title">다낭 국제공항 출발 → 인천 국제공항 도착</p>
+        <p class="plain-line">4월 15일(목) <span class="t">22:55</span> 다낭 국제공항 출발 · 4월 16일(금) 인천 국제공항 <span class="t">05:25</span> 도착 · <span class="latin">Sun PhuQuoc Airways 9G420</span></p>
+        <p class="plain-desc">저녁 식사를 마치고 공항으로 이동해 귀국편에 오릅니다. 소중한 추억을 안고 다음 날 새벽 인천에 도착합니다.</p>
+      </div>
+    </section>
+
+    <!-- 4/16 -->
+    <section class="day" aria-labelledby="day-0416">
+      <header class="day-head">
+        <p class="day-date">4.16<small>금</small></p>
+        <div>
+          <p class="day-label">5일차 · 귀국</p>
+          <h3 class="day-title" id="day-0416">인천에 닿다, 여정의 끝</h3>
+        </div>
+      </header>
+      <div class="plain">
+        <p class="plain-title">인천 국제공항 도착</p>
+        <p class="plain-line">4월 16일(금) <span class="t">05:25</span> 인천 국제공항 도착 · <span class="latin">Sun PhuQuoc Airways 9G420</span></p>
+        <p class="plain-desc">새벽 인천 국제공항에 도착하며 3박 5일의 여정을 마칩니다.</p>
+      </div>
+    </section>
+  </section>
+
+  <!-- ===== 식사 안내 ===== -->
+  <section class="block" aria-labelledby="sec-meals">
+    <div class="board">
+      <div class="board-top">
+        <h2 class="sec-title" id="sec-meals">식사 안내</h2>
+        <p class="board-sub">호텔 조식 3회, 중식 4회, 석식 4회, 베트남 커피 2회. 열한 끼의 식사와 커피 두 번을 모두 포함합니다.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-day">
+          <h3>4.12 <small>월요일</small></h3>
+          <dl>
+            <div><dt>점심</dt><dd>한식</dd></div>
+            <div><dt>저녁</dt><dd>호이안 전통 반쎄오</dd></div>
+          </dl>
+        </article>
+        <article class="menu-day">
+          <h3>4.13 <small>화요일</small></h3>
+          <dl>
+            <div><dt>아침</dt><dd>호텔 조식</dd></div>
+            <div><dt>점심</dt><dd>바나힐 뷔페</dd></div>
+            <div><dt>저녁</dt><dd>딤섬 무제한</dd></div>
+          </dl>
+        </article>
+        <article class="menu-day">
+          <h3>4.14 <small>수요일</small></h3>
+          <dl>
+            <div><dt>아침</dt><dd>호텔 조식</dd></div>
+            <div><dt>점심</dt><dd>베트남 현지식</dd></div>
+            <div><dt>커피</dt><dd>베트남 커피</dd></div>
+            <div><dt>저녁</dt><dd>한식 (삼겹살)</dd></div>
+          </dl>
+        </article>
+        <article class="menu-day">
+          <h3>4.15 <small>목요일</small></h3>
+          <dl>
+            <div><dt>아침</dt><dd>호텔 조식</dd></div>
+            <div><dt>점심</dt><dd>중식</dd></div>
+            <div><dt>커피</dt><dd>베트남 커피</dd></div>
+            <div><dt>저녁</dt><dd>씨푸드·초밥 뷔페</dd></div>
+          </dl>
+        </article>
+      </div>
+      <p class="board-note">모든 조식은 호텔에서 제공됩니다. 4월 12일(월)은 공항 도착 후 점심부터 식사가 시작됩니다.</p>
+    </div>
+  </section>
+
+  <!-- ===== 포함 · 불포함 ===== -->
+  <section class="block" aria-labelledby="sec-inout">
+    <div class="inout">
+      <article class="inout-card">
+        <h2 class="sec-title" id="sec-inout">포함 사항</h2>
+        <ul class="check-list">
+          <li>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>왕복 항공권<span class="sub">Sun PhuQuoc Airways 9G421 / 9G420 · 비슷한 시간대의 다른 항공편으로 변경 가능</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>5성급 호텔 더 날로드 다낭 3박<span class="sub">디럭스 시티뷰 트윈 15객실 · 조식 포함</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>전 일정 45인승 전용 대형 버스</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>전 일정 식사<span class="sub">호텔 조식 3회 · 중식 4회 · 석식 4회 · 베트남 커피 2회</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>전 일정 관광지 입장료 및 체험<span class="sub">오행산 · 바구니배 · 호이안 소원배 · 바나힐 케이블카 · 한강 유람선</span></span>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>아로마 전신 마사지 60분<span class="sub">팁 포함</span></span>
+          </li>
+        </ul>
+      </article>
+
+      <article class="inout-card">
+        <h2 class="sec-title">불포함 사항</h2>
+        <ul class="plain-list">
+          <li><span>개인 경비</span></li>
+          <li><span>매너 팁 및 기타 선택 항목</span></li>
+        </ul>
+        <p class="exc-note">여행자 보험과 가이드는 별도 안내입니다.</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <p class="foot-title">다낭 · 호이안 3박 5일</p>
+    <p class="foot-sub">인천 숭의교회 교역자 연수 · 2027.04.12(월) ~ 04.16(금) · 30명</p>
+    <p class="foot-alt"><a href="../sunguichurchdanang/">← 1안 (4.11~15) 보기</a></p>
+    <details class="credits">
+      <summary>사진 출처 및 라이선스</summary>
+      <ul>
+        <li>객실 사진을 제외한 모든 사진은 Wikimedia Commons에서 가져왔습니다.</li>
+        <li>골든브릿지 항공 · 구름에 잠긴 바나힐 · 안개에 잠긴 프랑스 마을: Vivu Vietnam (CC BY-SA 4.0)</li>
+        <li>더 날로드 다낭: Linhcandng (CC BY-SA 3.0)</li>
+        <li>미케비치 해변 · 올드타운의 등불 · 다낭 핑크성당: Christophe95 (CC BY-SA 4.0)</li>
+        <li>오행산: Kuroczynski (CC BY-SA 4.0)</li>
+        <li>바구니배: Chester Ho (CC0)</li>
+        <li>호이안의 밤 강변: lumoplank (CC0)</li>
+        <li>호이안 야경 소원배: Andre Hospers (CC BY 4.0)</li>
+        <li>골든브릿지: DvTor8303 (CC0)</li>
+        <li>프랑스 마을 광장 · 다낭 용다리 야경: Supanut Arunoprayote (CC BY 4.0)</li>
+        <li>한시장 입구: Dragfyre (CC BY-SA 3.0)</li>
+        <li>한시장 옷감 가게: Daderot (CC0)</li>
+        <li>아로마 마사지: Deepakyadav78626 (CC BY-SA 4.0)</li>
+        <li>한강의 밤: NGO TUNG (CC0)</li>
+        <li>글꼴: Pretendard, Hahmlet, Barlow Condensed (SIL Open Font License)</li>
+      </ul>
+    </details>
+  </div>
+</footer>
+
+</body>
+</html>
